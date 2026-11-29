@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-11-29T20:54:11.233Z",
+ "generatedAt": "2026-11-29T21:50:44.480Z",
  "sources": {
   "facades": "2026-11-29",
   "permits": "2026-11-29",
-  "jobs": "2026-11-27",
-  "elevators": "2026-11-28",
+  "jobs": "2026-11-29",
+  "elevators": "2026-11-29",
   "mandates": "2026-11-29",
   "ecb": "2026-11-28",
   "hpd": "2026-11-04",
   "awards": "2026-11-29",
   "dohmh": "2026-11-27",
   "sla": "2026-11-29",
-  "elevatorCompliance": "2026-11-28",
+  "elevatorCompliance": "2026-11-29",
   "acrisThrough": "2026-10-30"
  },
  "sourcesAt": {
   "facades": 1795977168000,
   "permits": 1795981539000,
-  "jobs": 1795814829000,
-  "elevators": 1795901562000,
+  "jobs": 1795988603000,
+  "elevators": 1795988011000,
   "mandates": 1795979225000,
   "ecb": 1795888743000,
   "hpd": 1793812585000,
@@ -26,8 +26,8 @@
   "dohmh": 1795820989000,
   "sla": 1795916033000
  },
- "cityAt": 1795981539000,
- "cityBy": "permits",
+ "cityAt": 1795988603000,
+ "cityBy": "jobs",
  "whatsNew": {
   "windowHours": 168,
   "buildings": 0,
@@ -5002,7 +5002,7 @@
     "filing": {
      "filed": "2026-11-24",
      "daysSince": 6,
-     "status": "Plan Examiner Review",
+     "status": "Chief Plan Examiner/ Assistant Chief Plan Examiner Review",
      "permitted": false,
      "stalled": false,
      "cost": 1228700,
@@ -33931,11 +33931,11 @@
     ]
    },
    {
-    "bin": "1061192",
-    "address": "40 SAINT NICHOLAS PLACE",
+    "bin": "1046251",
+    "address": "1134 YORK AVENUE",
     "borough": "Manhattan",
-    "block": "2054",
-    "lot": "96",
+    "block": "1474",
+    "lot": "31",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -33949,57 +33949,34 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
-     },
-     {
-      "kind": "ELEV_DUE",
-      "urgency": 2,
-      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-11-28",
-    "priorQewi": "PVE ENGINEERING",
-    "owner": "40 ST. NICHOLAS PLACE LIMITED LIABILITY COMPANY c/o Friedman Management Corp.;",
-    "finesOwed": 35500,
+    "lastFiling": "2020-09-30",
+    "priorQewi": "ENGINEERING GROUP ASSOCIATES, PC",
+    "owner": "PLAZA EAST LLC",
+    "finesOwed": 54000,
     "mgmtChange": null,
     "ownerChange": null,
-    "elevator": {
-     "devices": 1,
-     "cat1Missing": 1,
-     "cat1Overdue": 0,
-     "cat5Due": 0
-    },
+    "elevator": null,
     "shed": null,
-    "filing": {
-     "filed": "2026-09-17",
-     "daysSince": 74,
-     "status": "Permit Issued",
-     "permitted": true,
-     "stalled": false,
-     "cost": 159900,
-     "who": "ZORIA CONSTRUCTION NY INC"
-    },
+    "filing": null,
     "height": null,
-    "occupied": true,
+    "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 625,
-    "freshHaz": {
-     "daysAgo": 41,
-     "hazardous": false,
-     "severity": "CLASS - 2",
-     "desc": "CLASS 2 ITEMS: 6TH-FLOOR ELEVATOR HOISTWAY SWING DOOR BECOMES OBSTRUCTED BY THE FLOOR WHEN OPENED, PREVENTING THE DOOR FROM SELF-CLOSING. CORRECT AND"
-    },
-    "nextHearing": "2026-12-24",
+    "ecbBalance": 1250,
+    "freshHaz": null,
+    "nextHearing": "2027-03-05",
     "urgencyScore": 9,
-    "zip": "10031",
+    "zip": "10065",
     "multifamily": true,
     "agent": {
-     "company": "FRIEDMAN MGT CORP",
+     "company": "Plaza East LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "225 WEST 34TH ST, 2010, New York NY 10122",
+     "address": "500 E 62 ST, NEW YORK NY 10065",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -34008,8 +33985,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8284,
-     -73.9411
+     40.7601,
+     -73.9583
     ]
    },
    {
@@ -34079,137 +34056,6 @@
     "ll": [
      40.6735,
      -73.9717
-    ]
-   },
-   {
-    "bin": "1046251",
-    "address": "1134 YORK AVENUE",
-    "borough": "Manhattan",
-    "block": "1474",
-    "lot": "31",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2020-09-30",
-    "priorQewi": "ENGINEERING GROUP ASSOCIATES, PC",
-    "owner": "PLAZA EAST LLC",
-    "finesOwed": 54000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 1250,
-    "freshHaz": null,
-    "nextHearing": "2027-03-05",
-    "urgencyScore": 9,
-    "zip": "10065",
-    "multifamily": true,
-    "agent": {
-     "company": "Plaza East LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "500 E 62 ST, NEW YORK NY 10065",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7601,
-     -73.9583
-    ]
-   },
-   {
-    "bin": "3060966",
-    "address": "23 HEYWARD  STREET",
-    "borough": "Brooklyn",
-    "block": "2224",
-    "lot": "7505",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "CHRONIC_NON_FILER",
-      "urgency": 2,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "ELEV_DUE",
-      "urgency": 2,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 6,
-    "lastStatus": "No Report Filed",
-    "lastCycle": "9",
-    "lastFiling": null,
-    "priorQewi": null,
-    "owner": null,
-    "finesOwed": 298000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": {
-     "devices": 3,
-     "cat1Missing": 0,
-     "cat1Overdue": 0,
-     "cat5Due": 2
-    },
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 9,
-    "zip": "11249",
-    "multifamily": true,
-    "agent": {
-     "company": "SEM NY CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "670 FLUSHING AVENUE, 313, Brooklyn NY 11206",
-     "confidence": "affiliate",
-     "contactSource": "sem.twa.rentmanager.com (Stone Edge Management tenant portal)",
-     "via": "Stone Edge Management",
-     "lapsed": false,
-     "portfolio": 10,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7,
-     -73.9592
     ]
    },
    {
@@ -34292,6 +34138,78 @@
     "ll": [
      40.7928,
      -73.9706
+    ]
+   },
+   {
+    "bin": "3060966",
+    "address": "23 HEYWARD  STREET",
+    "borough": "Brooklyn",
+    "block": "2224",
+    "lot": "7505",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "CHRONIC_NON_FILER",
+      "urgency": 2,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "ELEV_DUE",
+      "urgency": 2,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 6,
+    "lastStatus": "No Report Filed",
+    "lastCycle": "9",
+    "lastFiling": null,
+    "priorQewi": null,
+    "owner": null,
+    "finesOwed": 298000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": {
+     "devices": 3,
+     "cat1Missing": 0,
+     "cat1Overdue": 0,
+     "cat5Due": 2
+    },
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 9,
+    "zip": "11249",
+    "multifamily": true,
+    "agent": {
+     "company": "SEM NY CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "670 FLUSHING AVENUE, 313, Brooklyn NY 11206",
+     "confidence": "affiliate",
+     "contactSource": "sem.twa.rentmanager.com (Stone Edge Management tenant portal)",
+     "via": "Stone Edge Management",
+     "lapsed": false,
+     "portfolio": 10,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7,
+     -73.9592
     ]
    },
    {
@@ -37882,67 +37800,6 @@
     ]
    },
    {
-    "bin": "3348862",
-    "address": "99 VANDALIA AVENUE",
-    "borough": "Brooklyn",
-    "block": "4434",
-    "lot": "75",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2022-02-14",
-    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
-    "owner": "COUNCIL TOWERS III HDFC",
-    "finesOwed": 1250,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "11239",
-    "multifamily": true,
-    "agent": {
-     "company": "METROPOLITAN COUNCIL ON JEWISH POVERTY",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "ONE STATE STREET PLAZA, 24TH F, NEW YORK NY 10004",
-     "confidence": "verified",
-     "contactSource": "metcouncil.org/contact",
-     "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.6509,
-     -73.8856
-    ]
-   },
-   {
     "bin": "1039662",
     "address": "336 EAST 52 STREET",
     "borough": "Manhattan",
@@ -38002,11 +37859,11 @@
     ]
    },
    {
-    "bin": "3059801",
-    "address": "475 KENT AVENUE",
+    "bin": "3348862",
+    "address": "99 VANDALIA AVENUE",
     "borough": "Brooklyn",
-    "block": "2159",
-    "lot": "1",
+    "block": "4434",
+    "lot": "75",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38025,10 +37882,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2024-02-09",
-    "priorQewi": "PVE ENGINEERING",
-    "owner": "475 Kent Owner LLC, c/o Copperline Partners",
-    "finesOwed": 115200,
+    "lastFiling": "2022-02-14",
+    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
+    "owner": "COUNCIL TOWERS III HDFC",
+    "finesOwed": 1250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38041,23 +37898,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11249",
+    "zip": "11239",
     "multifamily": true,
     "agent": {
-     "company": "TENERE MANAGEMENT",
+     "company": "METROPOLITAN COUNCIL ON JEWISH POVERTY",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "475 KENT AVENUE, Brooklyn NY 11249",
+     "address": "ONE STATE STREET PLAZA, 24TH F, NEW YORK NY 10004",
+     "confidence": "verified",
+     "contactSource": "metcouncil.org/contact",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 3,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7074,
-     -73.9681
+     40.6509,
+     -73.8856
     ]
    },
    {
@@ -38151,11 +38010,11 @@
     ]
    },
    {
-    "bin": "3397165",
-    "address": "3047 BRIGHTON 6 STREET",
+    "bin": "3059801",
+    "address": "475 KENT AVENUE",
     "borough": "Brooklyn",
-    "block": "8676",
-    "lot": "7501",
+    "block": "2159",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38174,10 +38033,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-21",
-    "priorQewi": "STONE ENGINEERING & ARCHITECTURE DP",
-    "owner": "PR",
-    "finesOwed": 1500,
+    "lastFiling": "2024-02-09",
+    "priorQewi": "PVE ENGINEERING",
+    "owner": "475 Kent Owner LLC, c/o Copperline Partners",
+    "finesOwed": 115200,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38190,13 +38049,13 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11235",
+    "zip": "11249",
     "multifamily": true,
     "agent": {
-     "company": "THE BRIGHTON TOWER 1 CONDOMINIUM",
+     "company": "TENERE MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "3047 BRIGHTON 6 STREET, BROOKLYN NY 11235",
+     "address": "475 KENT AVENUE, Brooklyn NY 11249",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -38205,8 +38064,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.5784,
-     -73.9615
+     40.7074,
+     -73.9681
     ]
    },
    {
@@ -38279,11 +38138,11 @@
     ]
    },
    {
-    "bin": "3348308",
-    "address": "570 WYTHE AVENUE",
+    "bin": "3397165",
+    "address": "3047 BRIGHTON 6 STREET",
     "borough": "Brooklyn",
-    "block": "2165",
-    "lot": "7503",
+    "block": "8676",
+    "lot": "7501",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38302,10 +38161,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2024-09-06",
-    "priorQewi": "SCOPE ENGINEERING CONSULTANTS, P.C.",
-    "owner": "Kent-Rush Realty Corp.",
-    "finesOwed": 132000,
+    "lastFiling": "2022-02-21",
+    "priorQewi": "STONE ENGINEERING & ARCHITECTURE DP",
+    "owner": "PR",
+    "finesOwed": 1500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38318,26 +38177,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11249",
+    "zip": "11235",
     "multifamily": true,
     "agent": {
-     "company": "SEM NY CORP",
+     "company": "THE BRIGHTON TOWER 1 CONDOMINIUM",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "670 FLUSHING AVE, 313, Brooklyn NY 11206",
-     "confidence": "affiliate",
-     "contactSource": "sem.twa.rentmanager.com (Stone Edge Management tenant portal)",
-     "via": "Stone Edge Management",
+     "address": "3047 BRIGHTON 6 STREET, BROOKLYN NY 11235",
      "lapsed": false,
-     "portfolio": 10,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7059,
-     -73.9671
+     40.5784,
+     -73.9615
     ]
    },
    {
@@ -38402,11 +38258,11 @@
     ]
    },
    {
-    "bin": "3180730",
-    "address": "1233 EAST 19 STREET",
+    "bin": "3348308",
+    "address": "570 WYTHE AVENUE",
     "borough": "Brooklyn",
-    "block": "6739",
-    "lot": "30",
+    "block": "2165",
+    "lot": "7503",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38425,10 +38281,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-12-22",
-    "priorQewi": "SPAR UNLIMITED LLC",
-    "owner": "PR",
-    "finesOwed": 1500,
+    "lastFiling": "2024-09-06",
+    "priorQewi": "SCOPE ENGINEERING CONSULTANTS, P.C.",
+    "owner": "Kent-Rush Realty Corp.",
+    "finesOwed": 132000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38441,25 +38297,26 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11230",
+    "zip": "11249",
     "multifamily": true,
     "agent": {
-     "company": "ADOR HOUSING & DEVELOPMENT",
+     "company": "SEM NY CORP",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "5318 NEW UTRECHT AVE, BROOKLYN NY 11219",
-     "confidence": "verified",
-     "contactSource": "adorhousing.com/contact",
+     "address": "670 FLUSHING AVE, 313, Brooklyn NY 11206",
+     "confidence": "affiliate",
+     "contactSource": "sem.twa.rentmanager.com (Stone Edge Management tenant portal)",
+     "via": "Stone Edge Management",
      "lapsed": false,
-     "portfolio": 1,
+     "portfolio": 10,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6203,
-     -73.9563
+     40.7059,
+     -73.9671
     ]
    },
    {
@@ -38525,11 +38382,11 @@
     ]
    },
    {
-    "bin": "3054892",
-    "address": "185 HALL STREET",
+    "bin": "3180730",
+    "address": "1233 EAST 19 STREET",
     "borough": "Brooklyn",
-    "block": "1905",
-    "lot": "1",
+    "block": "6739",
+    "lot": "30",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38548,10 +38405,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-08-31",
-    "priorQewi": "THORNTON TOMASETTI, INC",
-    "owner": "WILLOUGHBY WALK CO-OP APARTMENTS",
-    "finesOwed": 10000,
+    "lastFiling": "2021-12-22",
+    "priorQewi": "SPAR UNLIMITED LLC",
+    "owner": "PR",
+    "finesOwed": 1500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38564,25 +38421,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11205",
+    "zip": "11230",
     "multifamily": true,
     "agent": {
-     "company": "RY MANAGEMENT CO INC",
+     "company": "ADOR HOUSING & DEVELOPMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "185 HALL STREET, 101, Brooklyn NY 11205",
+     "address": "5318 NEW UTRECHT AVE, BROOKLYN NY 11219",
      "confidence": "verified",
-     "contactSource": "rymanagement.com/official-locations; corroborated by nyc.gov HPD Qualified Mitchell-Lama Property Managers page",
+     "contactSource": "adorhousing.com/contact",
      "lapsed": false,
-     "portfolio": 2,
+     "portfolio": 1,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6926,
-     -73.9652
+     40.6203,
+     -73.9563
     ]
    },
    {
@@ -38644,6 +38501,126 @@
     "ll": [
      40.7523,
      -73.9708
+    ]
+   },
+   {
+    "bin": "3054892",
+    "address": "185 HALL STREET",
+    "borough": "Brooklyn",
+    "block": "1905",
+    "lot": "1",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2023-08-31",
+    "priorQewi": "THORNTON TOMASETTI, INC",
+    "owner": "WILLOUGHBY WALK CO-OP APARTMENTS",
+    "finesOwed": 10000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "11205",
+    "multifamily": true,
+    "agent": {
+     "company": "RY MANAGEMENT CO INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "185 HALL STREET, 101, Brooklyn NY 11205",
+     "confidence": "verified",
+     "contactSource": "rymanagement.com/official-locations; corroborated by nyc.gov HPD Qualified Mitchell-Lama Property Managers page",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.6926,
+     -73.9652
+    ]
+   },
+   {
+    "bin": "1015300",
+    "address": "42 WEST 15 STREET",
+    "borough": "Manhattan",
+    "block": "816",
+    "lot": "7502",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2023-12-22",
+    "priorQewi": "EDWARD MADOCKS, ARCHITECT",
+    "owner": "Quarante Deux",
+    "finesOwed": 500,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10011",
+    "multifamily": true,
+    "agent": {
+     "company": "WASHINGTON SQUARE MGMT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "387 SECOND AV, 327, NEW YORK NY 10010",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7373,
+     -73.9953
     ]
    },
    {
@@ -38709,11 +38686,11 @@
     ]
    },
    {
-    "bin": "1015300",
-    "address": "42 WEST 15 STREET",
+    "bin": "1056659",
+    "address": "200 WEST 108 STREET",
     "borough": "Manhattan",
-    "block": "816",
-    "lot": "7502",
+    "block": "1879",
+    "lot": "36",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38732,10 +38709,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-12-22",
-    "priorQewi": "EDWARD MADOCKS, ARCHITECT",
-    "owner": "Quarante Deux",
-    "finesOwed": 500,
+    "lastFiling": "2025-03-17",
+    "priorQewi": "ROCK ARCH ENG CORP",
+    "owner": "200 West 108 Housing Corp.",
+    "finesOwed": 11000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38748,23 +38725,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10011",
+    "zip": "10025",
     "multifamily": true,
     "agent": {
-     "company": "WASHINGTON SQUARE MGMT",
+     "company": "AKAM ASSOCIATES, INC.",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "387 SECOND AV, 327, NEW YORK NY 10010",
+     "address": "99 PARK AVENUE, 14TH F, New York NY 10016",
+     "confidence": "verified",
+     "contactSource": "akam.com",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 33,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7373,
-     -73.9953
+     40.8017,
+     -73.9652
     ]
    },
    {
@@ -38827,11 +38806,11 @@
     ]
    },
    {
-    "bin": "1056659",
-    "address": "200 WEST 108 STREET",
+    "bin": "1064185",
+    "address": "12 SICKLES STREET",
     "borough": "Manhattan",
-    "block": "1879",
-    "lot": "36",
+    "block": "2174",
+    "lot": "93",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38850,10 +38829,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2025-03-17",
-    "priorQewi": "ROCK ARCH ENG CORP",
-    "owner": "200 West 108 Housing Corp.",
-    "finesOwed": 11000,
+    "lastFiling": "2022-02-21",
+    "priorQewi": "THE FALCON GROUP",
+    "owner": "92-98 LLC",
+    "finesOwed": 137960,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38862,29 +38841,27 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 4375,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10025",
+    "zip": "10040",
     "multifamily": true,
     "agent": {
-     "company": "AKAM ASSOCIATES, INC.",
+     "company": "NJB MANAGEMENT CORP.",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "99 PARK AVENUE, 14TH F, New York NY 10016",
-     "confidence": "verified",
-     "contactSource": "akam.com",
+     "address": "26 AVE C, New York NY 10009",
      "lapsed": false,
-     "portfolio": 33,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8017,
-     -73.9652
+     40.8608,
+     -73.9278
     ]
    },
    {
@@ -38949,11 +38926,11 @@
     ]
    },
    {
-    "bin": "1064185",
-    "address": "12 SICKLES STREET",
+    "bin": "1056562",
+    "address": "2701 BROADWAY",
     "borough": "Manhattan",
-    "block": "2174",
-    "lot": "93",
+    "block": "1875",
+    "lot": "10",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -38972,10 +38949,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-21",
-    "priorQewi": "THE FALCON GROUP",
-    "owner": "92-98 LLC",
-    "finesOwed": 137960,
+    "lastFiling": "2021-06-16",
+    "priorQewi": "GEIGER ENGINEER, PC",
+    "owner": "2701 BROADWAY REALTY",
+    "finesOwed": 37000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -38984,17 +38961,17 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 4375,
+    "ecbBalance": 12500,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10040",
+    "zip": "10025",
     "multifamily": true,
     "agent": {
-     "company": "NJB MANAGEMENT CORP.",
+     "company": "2701 BROADWAY REALTY",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "26 AVE C, New York NY 10009",
+     "address": "235 WEST 103 STREET, BASEME, New York NY 10025",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -39003,8 +38980,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8608,
-     -73.9278
+     40.7994,
+     -73.9688
     ]
    },
    {
@@ -39069,11 +39046,11 @@
     ]
    },
    {
-    "bin": "1056562",
-    "address": "2701 BROADWAY",
+    "bin": "1088132",
+    "address": "620 WEST 143 STREET",
     "borough": "Manhattan",
-    "block": "1875",
-    "lot": "10",
+    "block": "2089",
+    "lot": "45",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -39092,10 +39069,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-06-16",
-    "priorQewi": "GEIGER ENGINEER, PC",
-    "owner": "2701 BROADWAY REALTY",
-    "finesOwed": 37000,
+    "lastFiling": "2024-02-16",
+    "priorQewi": "MAYTA + SEBASTIAN ARCHITECTURE",
+    "owner": "601 ASSOCIATES LLC",
+    "finesOwed": 34750,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -39104,17 +39081,17 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 12500,
+    "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10025",
+    "zip": "10031",
     "multifamily": true,
     "agent": {
-     "company": "2701 BROADWAY REALTY",
+     "company": "SUTTON MANAGEMENT CORP",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "235 WEST 103 STREET, BASEME, New York NY 10025",
+     "address": "14 WALL STREET, 3002, New York NY 10005",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -39123,8 +39100,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7994,
-     -73.9688
+     40.8255,
+     -73.9528
     ]
    },
    {
@@ -39187,126 +39164,6 @@
     "ll": [
      40.666,
      -73.9518
-    ]
-   },
-   {
-    "bin": "1088132",
-    "address": "620 WEST 143 STREET",
-    "borough": "Manhattan",
-    "block": "2089",
-    "lot": "45",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2024-02-16",
-    "priorQewi": "MAYTA + SEBASTIAN ARCHITECTURE",
-    "owner": "601 ASSOCIATES LLC",
-    "finesOwed": 34750,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10031",
-    "multifamily": true,
-    "agent": {
-     "company": "SUTTON MANAGEMENT CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "14 WALL STREET, 3002, New York NY 10005",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.8255,
-     -73.9528
-    ]
-   },
-   {
-    "bin": "3205069",
-    "address": "3025 OCEAN AVENUE",
-    "borough": "Brooklyn",
-    "block": "7465",
-    "lot": "52",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2022-02-21",
-    "priorQewi": "CHRIS TEETER, RA",
-    "owner": "907135783865",
-    "finesOwed": 96000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "11235",
-    "multifamily": true,
-    "agent": {
-     "company": "Narrows Management",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "8027 third avenue, Brooklyn NY 11209",
-     "confidence": "verified",
-     "contactSource": "narrowsnyc.com",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.5874,
-     -73.9488
     ]
    },
    {
@@ -39379,11 +39236,11 @@
     ]
    },
    {
-    "bin": "3348500",
-    "address": "555 FLUSHING AVENUE",
+    "bin": "3205069",
+    "address": "3025 OCEAN AVENUE",
     "borough": "Brooklyn",
-    "block": "2264",
-    "lot": "7511",
+    "block": "7465",
+    "lot": "52",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -39402,10 +39259,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-04-20",
-    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
-    "owner": "THE 555 557 FLUSHING AVE CONDOMINIUM",
-    "finesOwed": 126000,
+    "lastFiling": "2022-02-21",
+    "priorQewi": "CHRIS TEETER, RA",
+    "owner": "907135783865",
+    "finesOwed": 96000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -39418,23 +39275,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11206",
+    "zip": "11235",
     "multifamily": true,
     "agent": {
-     "company": "WILLIAMSBURG PROPERTY MANAGEMENT LLC",
+     "company": "Narrows Management",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "455 PARK AVE, Brooklyn NY 11205",
+     "address": "8027 third avenue, Brooklyn NY 11209",
+     "confidence": "verified",
+     "contactSource": "narrowsnyc.com",
      "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": false,
+     "portfolio": 2,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6997,
-     -73.9527
+     40.5874,
+     -73.9488
     ]
    },
    {
@@ -39499,11 +39358,11 @@
     ]
    },
    {
-    "bin": "3121630",
-    "address": "2604 FARRAGUT ROAD",
+    "bin": "3348500",
+    "address": "555 FLUSHING AVENUE",
     "borough": "Brooklyn",
-    "block": "5249",
-    "lot": "35",
+    "block": "2264",
+    "lot": "7511",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -39522,10 +39381,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-11-01",
-    "priorQewi": "KAZI ASSOCIATES",
-    "owner": "RHBC MANAGEMENT",
-    "finesOwed": 9000,
+    "lastFiling": "2022-04-20",
+    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
+    "owner": "THE 555 557 FLUSHING AVE CONDOMINIUM",
+    "finesOwed": 126000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -39534,29 +39393,27 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 5000,
+    "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11210",
+    "zip": "11206",
     "multifamily": true,
     "agent": {
-     "company": "NEW BROOKLYN DEVELOPMENT LLC",
+     "company": "WILLIAMSBURG PROPERTY MANAGEMENT LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "99 Wall Street, 5533, New York NY 10005",
-     "confidence": "verified",
-     "contactSource": "a810-lmpaca.nyc.gov",
+     "address": "455 PARK AVE, Brooklyn NY 11205",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": true,
+     "portfolio": 3,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6358,
-     -73.9517
+     40.6997,
+     -73.9527
     ]
    },
    {
@@ -39621,11 +39478,11 @@
     ]
    },
    {
-    "bin": "3182905",
-    "address": "1735 EAST 13 STREET",
+    "bin": "3121630",
+    "address": "2604 FARRAGUT ROAD",
     "borough": "Brooklyn",
-    "block": "6796",
-    "lot": "75",
+    "block": "5249",
+    "lot": "35",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -39644,9 +39501,9 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-21",
-    "priorQewi": "PE",
-    "owner": "SHOREFRONTAPTS",
+    "lastFiling": "2022-11-01",
+    "priorQewi": "KAZI ASSOCIATES",
+    "owner": "RHBC MANAGEMENT",
     "finesOwed": 9000,
     "mgmtChange": null,
     "ownerChange": null,
@@ -39656,27 +39513,29 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 5000,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11229",
+    "zip": "11210",
     "multifamily": true,
     "agent": {
-     "company": "SHOREFRONT APTS, LLC",
+     "company": "NEW BROOKLYN DEVELOPMENT LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1735 EAST 13TH ST, Brooklyn NY 11229",
+     "address": "99 Wall Street, 5533, New York NY 10005",
+     "confidence": "verified",
+     "contactSource": "a810-lmpaca.nyc.gov",
      "lapsed": false,
      "portfolio": 1,
-     "contactKnown": false,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6072,
-     -73.9596
+     40.6358,
+     -73.9517
     ]
    },
    {
@@ -39741,11 +39600,11 @@
     ]
    },
    {
-    "bin": "3193853",
-    "address": "2250 EAST 4 STREET",
+    "bin": "3182905",
+    "address": "1735 EAST 13 STREET",
     "borough": "Brooklyn",
-    "block": "7155",
-    "lot": "4",
+    "block": "6796",
+    "lot": "75",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -39764,10 +39623,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-11-11",
+    "lastFiling": "2022-02-21",
     "priorQewi": "PE",
     "owner": "SHOREFRONTAPTS",
-    "finesOwed": 6000,
+    "finesOwed": 9000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -39780,13 +39639,13 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11223",
+    "zip": "11229",
     "multifamily": true,
     "agent": {
-     "company": "SHOREFRONT APTS LLC",
+     "company": "SHOREFRONT APTS, LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1735 EAST 13TH ST, BROOKLYN NY 11229",
+     "address": "1735 EAST 13TH ST, Brooklyn NY 11229",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -39795,8 +39654,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.595,
-     -73.9677
+     40.6072,
+     -73.9596
     ]
    },
    {
@@ -39877,11 +39736,11 @@
     ]
    },
    {
-    "bin": "3054896",
-    "address": "195 WILLOUGHBY AVENUE",
+    "bin": "3193853",
+    "address": "2250 EAST 4 STREET",
     "borough": "Brooklyn",
-    "block": "1905",
-    "lot": "80",
+    "block": "7155",
+    "lot": "4",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -39900,10 +39759,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-08-31",
-    "priorQewi": "THORNTON TOMASETTI, INC",
-    "owner": "WILLOUGHBY WALK CO-OP APARTMENTS",
-    "finesOwed": 11000,
+    "lastFiling": "2022-11-11",
+    "priorQewi": "PE",
+    "owner": "SHOREFRONTAPTS",
+    "finesOwed": 6000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -39916,25 +39775,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11205",
+    "zip": "11223",
     "multifamily": true,
     "agent": {
-     "company": "RY MANAGEMENT CO INC",
+     "company": "SHOREFRONT APTS LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "185 HALL STREET, 101, Brooklyn NY 11205",
-     "confidence": "verified",
-     "contactSource": "rymanagement.com/official-locations; corroborated by nyc.gov HPD Qualified Mitchell-Lama Property Managers page",
+     "address": "1735 EAST 13TH ST, BROOKLYN NY 11229",
      "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6927,
-     -73.9643
+     40.595,
+     -73.9677
     ]
    },
    {
@@ -39996,6 +39853,128 @@
     "ll": [
      40.7374,
      -74.0061
+    ]
+   },
+   {
+    "bin": "3054896",
+    "address": "195 WILLOUGHBY AVENUE",
+    "borough": "Brooklyn",
+    "block": "1905",
+    "lot": "80",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2023-08-31",
+    "priorQewi": "THORNTON TOMASETTI, INC",
+    "owner": "WILLOUGHBY WALK CO-OP APARTMENTS",
+    "finesOwed": 11000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "11205",
+    "multifamily": true,
+    "agent": {
+     "company": "RY MANAGEMENT CO INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "185 HALL STREET, 101, Brooklyn NY 11205",
+     "confidence": "verified",
+     "contactSource": "rymanagement.com/official-locations; corroborated by nyc.gov HPD Qualified Mitchell-Lama Property Managers page",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.6927,
+     -73.9643
+    ]
+   },
+   {
+    "bin": "1048901",
+    "address": "240 EAST 90 STREET",
+    "borough": "Manhattan",
+    "block": "1535",
+    "lot": "31",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2022-02-19",
+    "priorQewi": "GEORGE J. XERAKIAS",
+    "owner": "KEYAH GRANDE LLC",
+    "finesOwed": 11750,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10128",
+    "multifamily": true,
+    "agent": {
+     "company": "MARIN MANAGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "157 EAST 25TH STREET, New York NY 10010",
+     "confidence": "verified",
+     "contactSource": "marin-mgmt.com/contact-us.php",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7805,
+     -73.9507
     ]
    },
    {
@@ -40081,126 +40060,6 @@
     ]
    },
    {
-    "bin": "1048901",
-    "address": "240 EAST 90 STREET",
-    "borough": "Manhattan",
-    "block": "1535",
-    "lot": "31",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2022-02-19",
-    "priorQewi": "GEORGE J. XERAKIAS",
-    "owner": "KEYAH GRANDE LLC",
-    "finesOwed": 11750,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10128",
-    "multifamily": true,
-    "agent": {
-     "company": "MARIN MANAGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "157 EAST 25TH STREET, New York NY 10010",
-     "confidence": "verified",
-     "contactSource": "marin-mgmt.com/contact-us.php",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7805,
-     -73.9507
-    ]
-   },
-   {
-    "bin": "3118661",
-    "address": "390 RUGBY ROAD",
-    "borough": "Brooklyn",
-    "block": "5156",
-    "lot": "15",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2024-02-13",
-    "priorQewi": "INSITE DESIGN STUDIO",
-    "owner": "RUGBY ROAD OWNERS CORP",
-    "finesOwed": 58000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "11226",
-    "multifamily": true,
-    "agent": {
-     "company": "ABSTRACT MANAGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1378 EAST 28TH STREET, Brooklyn NY 11210",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.64,
-     -73.9654
-    ]
-   },
-   {
     "bin": "1033817",
     "address": "323 WEST 83 STREET",
     "borough": "Manhattan",
@@ -40268,11 +40127,11 @@
     ]
    },
    {
-    "bin": "3024466",
-    "address": "207 LINCOLN PLACE",
+    "bin": "3118661",
+    "address": "390 RUGBY ROAD",
     "borough": "Brooklyn",
-    "block": "1059",
-    "lot": "61",
+    "block": "5156",
+    "lot": "15",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -40291,10 +40150,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2025-01-06",
-    "priorQewi": "MERRITT ENGINEERING CONSULTANT. DPC",
-    "owner": "209 LINCOLN PL HSG CO",
-    "finesOwed": 18180,
+    "lastFiling": "2024-02-13",
+    "priorQewi": "INSITE DESIGN STUDIO",
+    "owner": "RUGBY ROAD OWNERS CORP",
+    "finesOwed": 58000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -40307,25 +40166,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11217",
+    "zip": "11226",
     "multifamily": true,
     "agent": {
-     "company": "SOLSTICE RESIDENTIAL GROUP, LLC",
+     "company": "ABSTRACT MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "120 BROADWAY, SUITE, New York NY 10271",
-     "confidence": "verified",
-     "contactSource": "solsticeus.com/contact/",
+     "address": "1378 EAST 28TH STREET, Brooklyn NY 11210",
      "lapsed": false,
-     "portfolio": 5,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6755,
-     -73.9732
+     40.64,
+     -73.9654
     ]
    },
    {
@@ -40398,11 +40255,11 @@
     ]
    },
    {
-    "bin": "3114663",
-    "address": "315 OCEAN AVENUE",
+    "bin": "3024466",
+    "address": "207 LINCOLN PLACE",
     "borough": "Brooklyn",
-    "block": "5026",
-    "lot": "313",
+    "block": "1059",
+    "lot": "61",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -40421,10 +40278,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-12-07",
-    "priorQewi": "MOORE ASSOCIATES, LLC",
-    "owner": "JS 305 LLC",
-    "finesOwed": 30000,
+    "lastFiling": "2025-01-06",
+    "priorQewi": "MERRITT ENGINEERING CONSULTANT. DPC",
+    "owner": "209 LINCOLN PL HSG CO",
+    "finesOwed": 18180,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -40437,25 +40294,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11225",
+    "zip": "11217",
     "multifamily": true,
     "agent": {
-     "company": "SMRC MGMT",
+     "company": "SOLSTICE RESIDENTIAL GROUP, LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "39 BROADWAY, 1740, New York NY 10006",
+     "address": "120 BROADWAY, SUITE, New York NY 10271",
      "confidence": "verified",
-     "contactSource": "safer.fmcsa.dot.gov",
+     "contactSource": "solsticeus.com/contact/",
      "lapsed": false,
-     "portfolio": 1,
+     "portfolio": 5,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6556,
-     -73.9617
+     40.6755,
+     -73.9732
     ]
    },
    {
@@ -40541,11 +40398,11 @@
     ]
    },
    {
-    "bin": "3001767",
-    "address": "128 WILLOW STREET",
+    "bin": "3114663",
+    "address": "315 OCEAN AVENUE",
     "borough": "Brooklyn",
-    "block": "234",
-    "lot": "59",
+    "block": "5026",
+    "lot": "313",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -40564,10 +40421,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-18",
-    "priorQewi": "LPE ENGINEERING, PC",
-    "owner": "128 Willow Residence Corp",
-    "finesOwed": 7500,
+    "lastFiling": "2022-12-07",
+    "priorQewi": "MOORE ASSOCIATES, LLC",
+    "owner": "JS 305 LLC",
+    "finesOwed": 30000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -40580,25 +40437,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11201",
+    "zip": "11225",
     "multifamily": true,
     "agent": {
-     "company": "ARGO REAL ESTATE, LLC",
+     "company": "SMRC MGMT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "50 WEST 17TH STREET, New York NY 10011",
+     "address": "39 BROADWAY, 1740, New York NY 10006",
      "confidence": "verified",
-     "contactSource": "argo.com",
+     "contactSource": "safer.fmcsa.dot.gov",
      "lapsed": false,
-     "portfolio": 6,
+     "portfolio": 1,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6971,
-     -73.9962
+     40.6556,
+     -73.9617
     ]
    },
    {
@@ -40663,11 +40520,11 @@
     ]
    },
    {
-    "bin": "3038261",
-    "address": "712 CROWN STREET",
+    "bin": "3001767",
+    "address": "128 WILLOW STREET",
     "borough": "Brooklyn",
-    "block": "1419",
-    "lot": "6",
+    "block": "234",
+    "lot": "59",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -40686,10 +40543,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-04-05",
-    "priorQewi": "ANDREW KATZ ENGINEERS",
-    "owner": "DIRA REALTY LLC",
-    "finesOwed": 71000,
+    "lastFiling": "2022-02-18",
+    "priorQewi": "LPE ENGINEERING, PC",
+    "owner": "128 Willow Residence Corp",
+    "finesOwed": 7500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -40702,23 +40559,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11213",
+    "zip": "11201",
     "multifamily": true,
     "agent": {
-     "company": "5712 REALTY LLC",
+     "company": "ARGO REAL ESTATE, LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "438 KINGSTON AVE, BKLYN NY 11225",
+     "address": "50 WEST 17TH STREET, New York NY 10011",
+     "confidence": "verified",
+     "contactSource": "argo.com",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 6,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6651,
-     -73.9338
+     40.6971,
+     -73.9962
     ]
    },
    {
@@ -40784,11 +40643,11 @@
     ]
    },
    {
-    "bin": "3346033",
-    "address": "1170 PENNSYLVANIA AVENUE",
+    "bin": "3038261",
+    "address": "712 CROWN STREET",
     "borough": "Brooklyn",
-    "block": "4434",
-    "lot": "60",
+    "block": "1419",
+    "lot": "6",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -40807,10 +40666,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-14",
-    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
-    "owner": "METROPOLITAN COUNCIL ON JEWISH POVE",
-    "finesOwed": 2250,
+    "lastFiling": "2022-04-05",
+    "priorQewi": "ANDREW KATZ ENGINEERS",
+    "owner": "DIRA REALTY LLC",
+    "finesOwed": 71000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -40823,25 +40682,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "11239",
+    "zip": "11213",
     "multifamily": true,
     "agent": {
-     "company": "METROPOLITAN COUNCIL ON JEWISH POVERTY",
+     "company": "5712 REALTY LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "ONE STATE STREET PLAZA, 24TH F, NEW YORK NY 10004",
-     "confidence": "verified",
-     "contactSource": "metcouncil.org/contact",
+     "address": "438 KINGSTON AVE, BKLYN NY 11225",
      "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6514,
-     -73.8861
+     40.6651,
+     -73.9338
     ]
    },
    {
@@ -40903,6 +40760,126 @@
     "ll": [
      40.7626,
      -73.9581
+    ]
+   },
+   {
+    "bin": "3346033",
+    "address": "1170 PENNSYLVANIA AVENUE",
+    "borough": "Brooklyn",
+    "block": "4434",
+    "lot": "60",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2022-02-14",
+    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
+    "owner": "METROPOLITAN COUNCIL ON JEWISH POVE",
+    "finesOwed": 2250,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "11239",
+    "multifamily": true,
+    "agent": {
+     "company": "METROPOLITAN COUNCIL ON JEWISH POVERTY",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "ONE STATE STREET PLAZA, 24TH F, NEW YORK NY 10004",
+     "confidence": "verified",
+     "contactSource": "metcouncil.org/contact",
+     "lapsed": false,
+     "portfolio": 3,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.6514,
+     -73.8861
+    ]
+   },
+   {
+    "bin": "1005660",
+    "address": "169 BOWERY",
+    "borough": "Manhattan",
+    "block": "424",
+    "lot": "10",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2023-04-16",
+    "priorQewi": "PROJECT TACTICAL SOLUTIONS, LLC",
+    "owner": "LAU MANAGEMENT LLC",
+    "finesOwed": 19000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10002",
+    "multifamily": true,
+    "agent": {
+     "company": "LAU MANAGEMENT LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "57 KENMARE, FRNT A, New York NY 10012",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7199,
+     -73.9938
     ]
    },
    {
@@ -40975,11 +40952,11 @@
     ]
    },
    {
-    "bin": "1005660",
-    "address": "169 BOWERY",
+    "bin": "1028605",
+    "address": "59 WEST 71 STREET",
     "borough": "Manhattan",
-    "block": "424",
-    "lot": "10",
+    "block": "1124",
+    "lot": "5",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -40998,10 +40975,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-04-16",
-    "priorQewi": "PROJECT TACTICAL SOLUTIONS, LLC",
-    "owner": "LAU MANAGEMENT LLC",
-    "finesOwed": 19000,
+    "lastFiling": "2022-02-17",
+    "priorQewi": "COWLEY ENGINEERING, PC",
+    "owner": "Terris Realty",
+    "finesOwed": 11400,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -41014,13 +40991,13 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10002",
+    "zip": "10023",
     "multifamily": true,
     "agent": {
-     "company": "LAU MANAGEMENT LLC",
+     "company": "TERRIS REALTY LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "57 KENMARE, FRNT A, New York NY 10012",
+     "address": "55 WEST 39TH STREET, 804, New York NY 10018",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -41029,8 +41006,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7199,
-     -73.9938
+     40.7766,
+     -73.9785
     ]
    },
    {
@@ -41154,11 +41131,11 @@
     ]
    },
    {
-    "bin": "1028605",
-    "address": "59 WEST 71 STREET",
+    "bin": "1063850",
+    "address": "515 WEST 187 STREET",
     "borough": "Manhattan",
-    "block": "1124",
-    "lot": "5",
+    "block": "2159",
+    "lot": "25",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -41177,10 +41154,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-17",
-    "priorQewi": "COWLEY ENGINEERING, PC",
-    "owner": "Terris Realty",
-    "finesOwed": 11400,
+    "lastFiling": "2022-04-25",
+    "priorQewi": "STEVEN KAPLAN CONSULTING ENGINEER",
+    "owner": "West 187th Street Associates",
+    "finesOwed": 9500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -41193,23 +41170,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10023",
+    "zip": "10033",
     "multifamily": true,
     "agent": {
-     "company": "TERRIS REALTY LLC",
+     "company": "LEMLE & WOLFF, INC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "55 WEST 39TH STREET, 804, New York NY 10018",
+     "address": "5925 BROADWAY, BRONX NY 10463",
+     "confidence": "verified",
+     "contactSource": "lemlewolff.com",
      "lapsed": false,
      "portfolio": 1,
-     "contactKnown": false,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7766,
-     -73.9785
+     40.8523,
+     -73.9286
     ]
    },
    {
@@ -41335,11 +41314,11 @@
     ]
    },
    {
-    "bin": "1063850",
-    "address": "515 WEST 187 STREET",
+    "bin": "1010341",
+    "address": "481 WASHINGTON STREET",
     "borough": "Manhattan",
-    "block": "2159",
-    "lot": "25",
+    "block": "595",
+    "lot": "7507",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -41358,10 +41337,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-04-25",
-    "priorQewi": "STEVEN KAPLAN CONSULTING ENGINEER",
-    "owner": "West 187th Street Associates",
-    "finesOwed": 9500,
+    "lastFiling": "2022-02-17",
+    "priorQewi": "SETH P. ROYE ARCHITECT, P.C.",
+    "owner": "SPICE WAREHOUSE CONDOMINIUM",
+    "finesOwed": 3000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -41374,25 +41353,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10033",
+    "zip": "10013",
     "multifamily": true,
     "agent": {
-     "company": "LEMLE & WOLFF, INC",
+     "company": "SYNOPTIC MANAGEMENT CORP",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "5925 BROADWAY, BRONX NY 10463",
+     "address": "6 EAST 39TH STREET, 1204, New York NY 10016",
      "confidence": "verified",
-     "contactSource": "lemlewolff.com",
+     "contactSource": "synopticnyc.com",
      "lapsed": false,
-     "portfolio": 1,
+     "portfolio": 2,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8523,
-     -73.9286
+     40.7256,
+     -74.0097
     ]
    },
    {
@@ -41516,11 +41495,11 @@
     ]
    },
    {
-    "bin": "1010341",
-    "address": "481 WASHINGTON STREET",
+    "bin": "1057633",
+    "address": "100 WEST 121 STREET",
     "borough": "Manhattan",
-    "block": "595",
-    "lot": "7507",
+    "block": "1905",
+    "lot": "36",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -41539,10 +41518,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-17",
-    "priorQewi": "SETH P. ROYE ARCHITECT, P.C.",
-    "owner": "SPICE WAREHOUSE CONDOMINIUM",
-    "finesOwed": 3000,
+    "lastFiling": "2022-02-21",
+    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
+    "owner": "100 WEST 121 ST HDFC",
+    "finesOwed": 8500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -41555,25 +41534,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10013",
+    "zip": "10027",
     "multifamily": true,
     "agent": {
-     "company": "SYNOPTIC MANAGEMENT CORP",
+     "company": "IMANI MANAGEMENT, INC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "6 EAST 39TH STREET, 1204, New York NY 10016",
-     "confidence": "verified",
-     "contactSource": "synopticnyc.com",
+     "address": "412 MALCOLM X BLVD, NEW YORK NY 10037",
      "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7256,
-     -74.0097
+     40.8052,
+     -73.9478
     ]
    },
    {
@@ -41695,11 +41672,11 @@
     ]
    },
    {
-    "bin": "1057633",
-    "address": "100 WEST 121 STREET",
+    "bin": "1014733",
+    "address": "120 WEST 20 STREET",
     "borough": "Manhattan",
-    "block": "1905",
-    "lot": "36",
+    "block": "795",
+    "lot": "54",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -41718,9 +41695,9 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-21",
-    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
-    "owner": "100 WEST 121 ST HDFC",
+    "lastFiling": "2022-01-13",
+    "priorQewi": "GEIGER ENGINEER, PC",
+    "owner": "120 W 20 ST APT CORP",
     "finesOwed": 8500,
     "mgmtChange": null,
     "ownerChange": null,
@@ -41730,27 +41707,29 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 10000,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10027",
+    "zip": "10011",
     "multifamily": true,
     "agent": {
-     "company": "IMANI MANAGEMENT, INC",
+     "company": "HOFFMAN MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "412 MALCOLM X BLVD, NEW YORK NY 10037",
+     "address": "300 WEST 55TH STREET, 2S, New York NY 10019",
+     "confidence": "verified",
+     "contactSource": "hoffmgt.com/contact-us",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 2,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8052,
-     -73.9478
+     40.7413,
+     -73.9953
     ]
    },
    {
@@ -41876,11 +41855,11 @@
     ]
    },
    {
-    "bin": "1014733",
-    "address": "120 WEST 20 STREET",
+    "bin": "1087647",
+    "address": "330 EAST 57 STREET",
     "borough": "Manhattan",
-    "block": "795",
-    "lot": "54",
+    "block": "1349",
+    "lot": "7502",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -41899,41 +41878,47 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-01-13",
-    "priorQewi": "GEIGER ENGINEER, PC",
-    "owner": "120 W 20 ST APT CORP",
-    "finesOwed": 8500,
+    "lastFiling": "2022-07-21",
+    "priorQewi": "FIRM ENGINEERING, P.C.",
+    "owner": "330 EAST 57TH STREET CONDO ASSOCIAT",
+    "finesOwed": 7000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
-    "shed": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 24,
+     "since": "2026-11-06",
+     "until": "2027-02-04",
+     "type": "Sidewalk Shed",
+     "who": "NEW YORK CITY PRIME CORP",
+     "longStanding": false
+    },
     "filing": null,
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 10000,
+    "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10011",
+    "zip": "10022",
     "multifamily": true,
     "agent": {
-     "company": "HOFFMAN MANAGEMENT",
+     "company": "330 East 57th Street Condo Association Inc",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "300 WEST 55TH STREET, 2S, New York NY 10019",
-     "confidence": "verified",
-     "contactSource": "hoffmgt.com/contact-us",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": true,
+     "regEnd": "2026-09-01",
+     "address": "330 EAST 57TH ST., #7, NYC NY 10022",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7413,
-     -73.9953
+     40.7586,
+     -73.9643
     ]
    },
    {
@@ -42143,11 +42128,11 @@
     ]
    },
    {
-    "bin": "1087647",
-    "address": "330 EAST 57 STREET",
+    "bin": "1040561",
+    "address": "420 EAST 58 STREET",
     "borough": "Manhattan",
-    "block": "1349",
-    "lot": "7502",
+    "block": "1369",
+    "lot": "7501",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -42161,52 +42146,69 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
+     },
+     {
+      "kind": "FILING_STALLED",
+      "urgency": 3,
+      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-07-21",
-    "priorQewi": "FIRM ENGINEERING, P.C.",
-    "owner": "330 EAST 57TH STREET CONDO ASSOCIAT",
-    "finesOwed": 7000,
+    "lastFiling": "2022-02-18",
+    "priorQewi": "PACE ENGINEERING P.C.",
+    "owner": "VINTAGE REAL ESTATE SERVICES LTD.",
+    "finesOwed": 16000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": {
      "state": "active",
-     "ageDays": 24,
-     "since": "2026-11-06",
-     "until": "2027-02-04",
-     "type": "Sidewalk Shed",
-     "who": "NEW YORK CITY PRIME CORP",
+     "ageDays": 284,
+     "since": "2026-02-19",
+     "until": "2027-01-01",
+     "type": "Suspended Scaffold",
+     "who": "VIK XS SERVICES INC",
      "longStanding": false
     },
-    "filing": null,
+    "filing": {
+     "filed": "2026-09-15",
+     "daysSince": 76,
+     "status": "Approved",
+     "permitted": false,
+     "stalled": true,
+     "cost": 212800,
+     "who": "KAPLINSKI ARCHITECTURAL DESIGN"
+    },
     "height": null,
-    "occupied": false,
+    "occupied": true,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 8750,
     "freshHaz": null,
-    "nextHearing": null,
+    "nextHearing": "2027-01-26",
     "urgencyScore": 8,
     "zip": "10022",
     "multifamily": true,
     "agent": {
-     "company": "330 East 57th Street Condo Association Inc",
+     "company": "VINTAGE REAL ESTATE SERVICES",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "330 EAST 57TH ST., #7, NYC NY 10022",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "3000 Marcus Avenue, 2.00E+06, New Hyde Park NY 11042",
+     "confidence": "verified",
+     "contactSource": "vintageresl.com",
+     "lapsed": false,
      "portfolio": 1,
-     "contactKnown": false,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
-    "fresh": [],
+    "fresh": [
+     "FILING_STALLED"
+    ],
     "ll": [
-     40.7586,
-     -73.9643
+     40.7584,
+     -73.9617
     ]
    },
    {
@@ -42395,11 +42397,11 @@
     ]
    },
    {
-    "bin": "1040561",
-    "address": "420 EAST 58 STREET",
+    "bin": "1086487",
+    "address": "444 MANHATTAN AVENUE",
     "borough": "Manhattan",
-    "block": "1369",
-    "lot": "7501",
+    "block": "1945",
+    "lot": "7503",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -42413,69 +42415,44 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
-     },
-     {
-      "kind": "FILING_STALLED",
-      "urgency": 3,
-      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-18",
-    "priorQewi": "PACE ENGINEERING P.C.",
-    "owner": "VINTAGE REAL ESTATE SERVICES LTD.",
-    "finesOwed": 16000,
+    "lastFiling": "2021-08-31",
+    "priorQewi": "LPE ENGINEERING, PC",
+    "owner": "SOHA RETAIL EQUITIES LLC",
+    "finesOwed": 3000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
-    "shed": {
-     "state": "active",
-     "ageDays": 284,
-     "since": "2026-02-19",
-     "until": "2027-01-01",
-     "type": "Suspended Scaffold",
-     "who": "VIK XS SERVICES INC",
-     "longStanding": false
-    },
-    "filing": {
-     "filed": "2026-09-15",
-     "daysSince": 76,
-     "status": "Approved",
-     "permitted": false,
-     "stalled": true,
-     "cost": 212800,
-     "who": "KAPLINSKI ARCHITECTURAL DESIGN"
-    },
+    "shed": null,
+    "filing": null,
     "height": null,
-    "occupied": true,
+    "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 8750,
+    "ecbBalance": 0,
     "freshHaz": null,
-    "nextHearing": "2027-01-26",
+    "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10022",
+    "zip": "10026",
     "multifamily": true,
     "agent": {
-     "company": "VINTAGE REAL ESTATE SERVICES",
+     "company": "K & R REALTY, INC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "3000 Marcus Avenue, 2.00E+06, New Hyde Park NY 11042",
-     "confidence": "verified",
-     "contactSource": "vintageresl.com",
+     "address": "316 W 118 ST, FLOOR, NEW YORK NY 10026",
      "lapsed": false,
      "portfolio": 1,
-     "contactKnown": true,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
-    "fresh": [
-     "FILING_STALLED"
-    ],
+    "fresh": [],
     "ll": [
-     40.7584,
-     -73.9617
+     40.8065,
+     -73.9554
     ]
    },
    {
@@ -42660,11 +42637,11 @@
     ]
    },
    {
-    "bin": "1086487",
-    "address": "444 MANHATTAN AVENUE",
+    "bin": "1008100",
+    "address": "2 KING STREET",
     "borough": "Manhattan",
-    "block": "1945",
-    "lot": "7503",
+    "block": "519",
+    "lot": "36",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -42683,10 +42660,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-08-31",
-    "priorQewi": "LPE ENGINEERING, PC",
-    "owner": "SOHA RETAIL EQUITIES LLC",
-    "finesOwed": 3000,
+    "lastFiling": "2022-01-13",
+    "priorQewi": "MAYTA + SEBASTIAN ARCHITECTURE DPC",
+    "owner": "2 KING ST APARTMENTS CORP.",
+    "finesOwed": 7000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -42699,23 +42676,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10026",
+    "zip": "10012",
     "multifamily": true,
     "agent": {
-     "company": "K & R REALTY, INC",
+     "company": "DERMER MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "316 W 118 ST, FLOOR, NEW YORK NY 10026",
+     "address": "336 LEXINGTON, 2, New York NY 10016",
      "lapsed": false,
-     "portfolio": 1,
+     "portfolio": 2,
      "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8065,
-     -73.9554
+     40.7274,
+     -74.0029
     ]
    },
    {
@@ -42908,11 +42885,11 @@
     ]
    },
    {
-    "bin": "1008100",
-    "address": "2 KING STREET",
+    "bin": "1087060",
+    "address": "115 ALLEN STREET",
     "borough": "Manhattan",
-    "block": "519",
-    "lot": "36",
+    "block": "415",
+    "lot": "7502",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -42931,10 +42908,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-01-13",
-    "priorQewi": "MAYTA + SEBASTIAN ARCHITECTURE DPC",
-    "owner": "2 KING ST APARTMENTS CORP.",
-    "finesOwed": 7000,
+    "lastFiling": "2021-05-10",
+    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
+    "owner": "The 115 Allen Street Condominium",
+    "finesOwed": 5250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -42947,23 +42924,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10012",
+    "zip": "10002",
     "multifamily": true,
     "agent": {
-     "company": "DERMER MANAGEMENT",
+     "company": "SIREN MANAGEMENT CORP",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "336 LEXINGTON, 2, New York NY 10016",
+     "address": "11 Hanover Square, 2400, New York NY 10005",
+     "confidence": "verified",
+     "contactSource": "sirenmgt.com",
      "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
+     "portfolio": 4,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7274,
-     -74.0029
+     40.7196,
+     -73.9906
     ]
    },
    {
@@ -43181,11 +43160,11 @@
     ]
    },
    {
-    "bin": "1087060",
-    "address": "115 ALLEN STREET",
+    "bin": "1004549",
+    "address": "424 EAST 10 STREET",
     "borough": "Manhattan",
-    "block": "415",
-    "lot": "7502",
+    "block": "379",
+    "lot": "21",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -43204,10 +43183,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-05-10",
-    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
-    "owner": "The 115 Allen Street Condominium",
-    "finesOwed": 5250,
+    "lastFiling": "2023-03-21",
+    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
+    "owner": "698 TITAN PROPERTIES LLC",
+    "finesOwed": 24250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -43220,25 +43199,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10002",
+    "zip": "10009",
     "multifamily": true,
     "agent": {
-     "company": "SIREN MANAGEMENT CORP",
+     "company": "WEST TITAN MGT LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "11 Hanover Square, 2400, New York NY 10005",
-     "confidence": "verified",
-     "contactSource": "sirenmgt.com",
+     "address": "424 EAST 10TH ST, OFFICE, NEW YORK NY 10009",
      "lapsed": false,
-     "portfolio": 4,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7196,
-     -73.9906
+     40.7252,
+     -73.9765
     ]
    },
    {
@@ -43463,11 +43440,11 @@
     ]
    },
    {
-    "bin": "1004549",
-    "address": "424 EAST 10 STREET",
+    "bin": "1080689",
+    "address": "1941 THIRD AVENUE",
     "borough": "Manhattan",
-    "block": "379",
-    "lot": "21",
+    "block": "1656",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -43486,10 +43463,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-03-21",
-    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
-    "owner": "698 TITAN PROPERTIES LLC",
-    "finesOwed": 24250,
+    "lastFiling": "2022-04-21",
+    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
+    "owner": "FRANKLIN PLAZA APARTMENT INC.",
+    "finesOwed": 3250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -43502,23 +43479,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10009",
+    "zip": "10029",
     "multifamily": true,
     "agent": {
-     "company": "WEST TITAN MGT LLC",
+     "company": "PRESTIGE MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "424 EAST 10TH ST, OFFICE, NEW YORK NY 10009",
+     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
+     "confidence": "verified",
+     "contactSource": "prestigemgt.com (company's own site, contact page)",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 6,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7252,
-     -73.9765
+     40.7918,
+     -73.9431
     ]
    },
    {
@@ -43746,11 +43725,11 @@
     ]
    },
    {
-    "bin": "1080689",
-    "address": "1941 THIRD AVENUE",
+    "bin": "1026402",
+    "address": "451 WEST 44 STREET",
     "borough": "Manhattan",
-    "block": "1656",
-    "lot": "1",
+    "block": "1054",
+    "lot": "7",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -43769,10 +43748,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-04-21",
-    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
-    "owner": "FRANKLIN PLAZA APARTMENT INC.",
-    "finesOwed": 3250,
+    "lastFiling": "2021-12-15",
+    "priorQewi": "WLA ENGINEERING, P.C.",
+    "owner": "OTS REALTY CORP.",
+    "finesOwed": 43000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -43785,25 +43764,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10029",
+    "zip": "10036",
     "multifamily": true,
     "agent": {
-     "company": "PRESTIGE MANAGEMENT",
+     "company": "OTS REALTY CORP",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
-     "confidence": "verified",
-     "contactSource": "prestigemgt.com (company's own site, contact page)",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": true,
+     "regEnd": "2026-09-01",
+     "address": "446 WEST 46 ST, 1R, New York NY 10036",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7918,
-     -73.9431
+     40.7608,
+     -73.9937
     ]
    },
    {
@@ -43999,11 +43976,11 @@
     ]
    },
    {
-    "bin": "1026402",
-    "address": "451 WEST 44 STREET",
+    "bin": "1064632",
+    "address": "108 WEST 227 STREET",
     "borough": "Manhattan",
-    "block": "1054",
-    "lot": "7",
+    "block": "2215",
+    "lot": "442",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -44022,10 +43999,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-12-15",
-    "priorQewi": "WLA ENGINEERING, P.C.",
-    "owner": "OTS REALTY CORP.",
-    "finesOwed": 43000,
+    "lastFiling": "2023-10-21",
+    "priorQewi": "PVE ENGINEERING",
+    "owner": "MILBROOK PROPERTIES LTD",
+    "finesOwed": 25500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -44038,23 +44015,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10036",
+    "zip": "10463",
     "multifamily": true,
     "agent": {
-     "company": "OTS REALTY CORP",
+     "company": "MILBROOK PROPERTIES LTD",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "446 WEST 46 ST, 1R, New York NY 10036",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
+     "regEnd": "2027-09-01",
+     "address": "2820 BAILEY AVE, BRONX NY 10463",
+     "confidence": "verified",
+     "contactSource": "milbrookproperties.com/contact",
+     "lapsed": false,
+     "portfolio": 6,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7608,
-     -73.9937
+     40.8765,
+     -73.9098
     ]
    },
    {
@@ -44247,11 +44226,11 @@
     ]
    },
    {
-    "bin": "1064632",
-    "address": "108 WEST 227 STREET",
+    "bin": "1044707",
+    "address": "312 EAST 65 STREET",
     "borough": "Manhattan",
-    "block": "2215",
-    "lot": "442",
+    "block": "1439",
+    "lot": "46",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -44270,10 +44249,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-10-21",
-    "priorQewi": "PVE ENGINEERING",
-    "owner": "MILBROOK PROPERTIES LTD",
-    "finesOwed": 25500,
+    "lastFiling": "2022-09-09",
+    "priorQewi": "THOMAS A FENNIMAN ARCHITECT",
+    "owner": "CAPRICE MANAGEMENT CORPORATION",
+    "finesOwed": 7000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -44286,25 +44265,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10463",
+    "zip": "10065",
     "multifamily": true,
     "agent": {
-     "company": "MILBROOK PROPERTIES LTD",
+     "company": "Caprice Management Corp",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "2820 BAILEY AVE, BRONX NY 10463",
-     "confidence": "verified",
-     "contactSource": "milbrookproperties.com/contact",
+     "address": "320 East 58th, 1F, New York NY 10022",
      "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8765,
-     -73.9098
+     40.7639,
+     -73.9611
     ]
    },
    {
@@ -44495,11 +44472,11 @@
     "fresh": []
    },
    {
-    "bin": "1044707",
-    "address": "312 EAST 65 STREET",
+    "bin": "1080688",
+    "address": "1945 THIRD AVENUE",
     "borough": "Manhattan",
-    "block": "1439",
-    "lot": "46",
+    "block": "1656",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -44518,10 +44495,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-09-09",
-    "priorQewi": "THOMAS A FENNIMAN ARCHITECT",
-    "owner": "CAPRICE MANAGEMENT CORPORATION",
-    "finesOwed": 7000,
+    "lastFiling": "2022-04-21",
+    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
+    "owner": "FRANKLIN PLAZA APARTMENT",
+    "finesOwed": 3250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -44534,23 +44511,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10065",
+    "zip": "10029",
     "multifamily": true,
     "agent": {
-     "company": "Caprice Management Corp",
+     "company": "PRESTIGE MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "320 East 58th, 1F, New York NY 10022",
+     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
+     "confidence": "verified",
+     "contactSource": "prestigemgt.com (company's own site, contact page)",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 6,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7639,
-     -73.9611
+     40.7918,
+     -73.9431
     ]
    },
    {
@@ -44741,11 +44720,11 @@
     "fresh": []
    },
    {
-    "bin": "1080688",
-    "address": "1945 THIRD AVENUE",
+    "bin": "1010303",
+    "address": "22 RENWICK STREET",
     "borough": "Manhattan",
-    "block": "1656",
-    "lot": "1",
+    "block": "594",
+    "lot": "7509",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -44764,10 +44743,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-04-21",
-    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
-    "owner": "FRANKLIN PLAZA APARTMENT",
-    "finesOwed": 3250,
+    "lastFiling": "2022-06-21",
+    "priorQewi": "VIDARIS, INC.",
+    "owner": "PR",
+    "finesOwed": 4000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -44780,25 +44759,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10029",
+    "zip": "10013",
     "multifamily": true,
     "agent": {
-     "company": "PRESTIGE MANAGEMENT",
+     "company": "Monarch Realty Group",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
-     "confidence": "verified",
-     "contactSource": "prestigemgt.com (company's own site, contact page)",
+     "address": "244 Water Street, C1, Brooklyn NY 11201",
      "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7918,
-     -73.9431
+     40.725,
+     -74.0083
     ]
    },
    {
@@ -44991,11 +44968,11 @@
     ]
    },
    {
-    "bin": "1010303",
-    "address": "22 RENWICK STREET",
+    "bin": "1080690",
+    "address": "221 EAST  106 STREET",
     "borough": "Manhattan",
-    "block": "594",
-    "lot": "7509",
+    "block": "1656",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -45014,10 +44991,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-06-21",
-    "priorQewi": "VIDARIS, INC.",
-    "owner": "PR",
-    "finesOwed": 4000,
+    "lastFiling": "2022-04-21",
+    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
+    "owner": "FRANKLIN PLAZA APARTMENT INC.",
+    "finesOwed": 3250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -45030,23 +45007,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10013",
+    "zip": "10029",
     "multifamily": true,
     "agent": {
-     "company": "Monarch Realty Group",
+     "company": "PRESTIGE MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "244 Water Street, C1, Brooklyn NY 11201",
+     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
+     "confidence": "verified",
+     "contactSource": "prestigemgt.com (company's own site, contact page)",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 6,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.725,
-     -74.0083
+     40.7918,
+     -73.9431
     ]
    },
    {
@@ -45241,11 +45220,11 @@
     ]
    },
    {
-    "bin": "1080690",
-    "address": "221 EAST  106 STREET",
+    "bin": "1013584",
+    "address": "348 WEST 36 STREET",
     "borough": "Manhattan",
-    "block": "1656",
-    "lot": "1",
+    "block": "759",
+    "lot": "68",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -45264,14 +45243,22 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-04-21",
-    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
-    "owner": "FRANKLIN PLAZA APARTMENT INC.",
-    "finesOwed": 3250,
+    "lastFiling": "2022-02-19",
+    "priorQewi": "WAYPOINT CONSULTING GROUP",
+    "owner": "BONAPART PROPERTY MANAGEMENT",
+    "finesOwed": 22750,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
-    "shed": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 18,
+     "since": "2026-11-12",
+     "until": "2027-02-10",
+     "type": "Sidewalk Shed",
+     "who": "AXIS BUILDERS INC",
+     "longStanding": false
+    },
     "filing": null,
     "height": null,
     "occupied": false,
@@ -45280,25 +45267,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10029",
+    "zip": "10018",
     "multifamily": true,
     "agent": {
-     "company": "PRESTIGE MANAGEMENT",
+     "company": "BONAPART PROPERTY MGT",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
-     "confidence": "verified",
-     "contactSource": "prestigemgt.com (company's own site, contact page)",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": true,
+     "regEnd": "2026-09-01",
+     "address": "348 W 36TH ST, 7S, NEW YORK NY 10018",
+     "lapsed": true,
+     "portfolio": 2,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7918,
-     -73.9431
+     40.7541,
+     -73.9945
     ]
    },
    {
@@ -45489,11 +45474,11 @@
     ]
    },
    {
-    "bin": "1013584",
-    "address": "348 WEST 36 STREET",
+    "bin": "1056576",
+    "address": "242 WEST 104 STREET",
     "borough": "Manhattan",
-    "block": "759",
-    "lot": "68",
+    "block": "1875",
+    "lot": "56",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -45512,22 +45497,14 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-19",
-    "priorQewi": "WAYPOINT CONSULTING GROUP",
-    "owner": "BONAPART PROPERTY MANAGEMENT",
-    "finesOwed": 22750,
+    "lastFiling": "2023-04-21",
+    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
+    "owner": "242 WEST 104 OWNERS INC",
+    "finesOwed": 16150,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
-    "shed": {
-     "state": "active",
-     "ageDays": 18,
-     "since": "2026-11-12",
-     "until": "2027-02-10",
-     "type": "Sidewalk Shed",
-     "who": "AXIS BUILDERS INC",
-     "longStanding": false
-    },
+    "shed": null,
     "filing": null,
     "height": null,
     "occupied": false,
@@ -45536,13 +45513,13 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10018",
+    "zip": "10025",
     "multifamily": true,
     "agent": {
-     "company": "BONAPART PROPERTY MGT",
+     "company": "JORDAN COOPER LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2026-09-01",
-     "address": "348 W 36TH ST, 7S, NEW YORK NY 10018",
+     "address": "108-50 108-50 71ST AVE, LL2, Forest Hills NY 11375",
      "lapsed": true,
      "portfolio": 2,
      "contactKnown": false,
@@ -45551,8 +45528,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7541,
-     -73.9945
+     40.7998,
+     -73.9687
     ]
    },
    {
@@ -45769,11 +45746,11 @@
     ]
    },
    {
-    "bin": "1056576",
-    "address": "242 WEST 104 STREET",
+    "bin": "1062464",
+    "address": "631 WEST  152 STREET",
     "borough": "Manhattan",
-    "block": "1875",
-    "lot": "56",
+    "block": "2099",
+    "lot": "11",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -45792,10 +45769,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-04-21",
-    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
-    "owner": "242 WEST 104 OWNERS INC",
-    "finesOwed": 16150,
+    "lastFiling": "2021-08-05",
+    "priorQewi": "STEVEN KAPLAN CONSULTING ENGINEER",
+    "owner": "631 Associates LLC",
+    "finesOwed": 9500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -45804,27 +45781,29 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 3125,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10025",
+    "zip": "10031",
     "multifamily": true,
     "agent": {
-     "company": "JORDAN COOPER LLC",
+     "company": "LEMLE & WOLFF INC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "108-50 108-50 71ST AVE, LL2, Forest Hills NY 11375",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "5925 BROADWAY, BRONX NY 10463",
+     "confidence": "verified",
+     "contactSource": "lemlewolff.com/contact-us",
+     "lapsed": false,
      "portfolio": 2,
-     "contactKnown": false,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7998,
-     -73.9687
+     40.8318,
+     -73.9488
     ]
    },
    {
@@ -46019,11 +45998,11 @@
     ]
    },
    {
-    "bin": "1062464",
-    "address": "631 WEST  152 STREET",
+    "bin": "1024858",
+    "address": "1724 BROADWAY",
     "borough": "Manhattan",
-    "block": "2099",
-    "lot": "11",
+    "block": "1026",
+    "lot": "41",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -46042,10 +46021,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-08-05",
-    "priorQewi": "STEVEN KAPLAN CONSULTING ENGINEER",
-    "owner": "631 Associates LLC",
-    "finesOwed": 9500,
+    "lastFiling": "2022-07-21",
+    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
+    "owner": "Surrey Hotel Association LLC",
+    "finesOwed": 19400,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -46054,29 +46033,27 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 3125,
+    "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10031",
+    "zip": "10019",
     "multifamily": true,
     "agent": {
-     "company": "LEMLE & WOLFF INC",
+     "company": "SURREY HOTEL MGMT CORP",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "5925 BROADWAY, BRONX NY 10463",
-     "confidence": "verified",
-     "contactSource": "lemlewolff.com/contact-us",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": true,
+     "regEnd": "2026-09-01",
+     "address": "200 WEST 55 STREET, 53, NEW YORK NY 10019",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8318,
-     -73.9488
+     40.7644,
+     -73.982
     ]
    },
    {
@@ -46267,11 +46244,11 @@
     ]
    },
    {
-    "bin": "1024858",
-    "address": "1724 BROADWAY",
+    "bin": "1010967",
+    "address": "227 WEST 11 STREET",
     "borough": "Manhattan",
-    "block": "1026",
-    "lot": "41",
+    "block": "614",
+    "lot": "32",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -46290,10 +46267,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-07-21",
-    "priorQewi": "KOENIGSBERG ENGINEERING, P.C.",
-    "owner": "Surrey Hotel Association LLC",
-    "finesOwed": 19400,
+    "lastFiling": "2022-02-15",
+    "priorQewi": "GEORGE J. XERAKIAS",
+    "owner": "227 W11th St Owners Corp",
+    "finesOwed": 2250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -46306,14 +46283,14 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10019",
+    "zip": "10014",
     "multifamily": true,
     "agent": {
-     "company": "SURREY HOTEL MGMT CORP",
+     "company": "BLOCK MANAGEMENT INC.",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "200 WEST 55 STREET, 53, NEW YORK NY 10019",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "23-25 31ST STREET, 600, Astoria NY 11105",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -46321,8 +46298,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7644,
-     -73.982
+     40.7365,
+     -74.0025
     ]
    },
    {
@@ -46517,11 +46494,11 @@
     ]
    },
    {
-    "bin": "1010967",
-    "address": "227 WEST 11 STREET",
+    "bin": "1028818",
+    "address": "20 WEST 77 STREET",
     "borough": "Manhattan",
-    "block": "614",
-    "lot": "32",
+    "block": "1129",
+    "lot": "45",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -46540,10 +46517,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-15",
-    "priorQewi": "GEORGE J. XERAKIAS",
-    "owner": "227 W11th St Owners Corp",
-    "finesOwed": 2250,
+    "lastFiling": "2022-01-03",
+    "priorQewi": "ILYA SHTULBERG, PE",
+    "owner": "20 W 77TH ST CORP",
+    "finesOwed": 8500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -46556,23 +46533,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10014",
+    "zip": "10024",
     "multifamily": true,
     "agent": {
-     "company": "BLOCK MANAGEMENT INC.",
+     "company": "FirstService Residential",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "23-25 31ST STREET, 600, Astoria NY 11105",
+     "address": "575 Fifth Avenue, 9th FL, New York NY 10017",
+     "confidence": "verified",
+     "contactSource": "fsresidential.com/new-york/contact-us",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 20,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7365,
-     -74.0025
+     40.7797,
+     -73.9749
     ]
    },
    {
@@ -46704,11 +46683,11 @@
     ]
    },
    {
-    "bin": "1028818",
-    "address": "20 WEST 77 STREET",
+    "bin": "1022617",
+    "address": "130 WEST 44 STREET",
     "borough": "Manhattan",
-    "block": "1129",
-    "lot": "45",
+    "block": "996",
+    "lot": "46",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -46727,10 +46706,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-01-03",
-    "priorQewi": "ILYA SHTULBERG, PE",
-    "owner": "20 W 77TH ST CORP",
-    "finesOwed": 8500,
+    "lastFiling": "2025-02-04",
+    "priorQewi": "SAGHARI ARCHITECTURAL SERVICES P.C.",
+    "owner": "MANHATTAN INITIATIVE, INC.",
+    "finesOwed": 51000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -46743,25 +46722,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10024",
+    "zip": "10036",
     "multifamily": true,
     "agent": {
-     "company": "FirstService Residential",
+     "company": "MANHATTAN INITIATIVE INC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "575 Fifth Avenue, 9th FL, New York NY 10017",
-     "confidence": "verified",
-     "contactSource": "fsresidential.com/new-york/contact-us",
-     "lapsed": false,
-     "portfolio": 20,
-     "contactKnown": true,
+     "regEnd": "2026-09-01",
+     "address": "200 WEST 55 STREET, New York NY 10019",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7797,
-     -73.9749
+     40.7565,
+     -73.9846
     ]
    },
    {
@@ -46887,11 +46864,11 @@
     ]
    },
    {
-    "bin": "1022617",
-    "address": "130 WEST 44 STREET",
+    "bin": "1030037",
+    "address": "164 WEST 74 STREET",
     "borough": "Manhattan",
-    "block": "996",
-    "lot": "46",
+    "block": "1145",
+    "lot": "59",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -46910,10 +46887,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2025-02-04",
-    "priorQewi": "SAGHARI ARCHITECTURAL SERVICES P.C.",
-    "owner": "MANHATTAN INITIATIVE, INC.",
-    "finesOwed": 51000,
+    "lastFiling": "2022-02-19",
+    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
+    "owner": "WEBER-FARHAT REALTY",
+    "finesOwed": 17000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -46926,24 +46903,20 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10036",
+    "zip": "10023",
     "multifamily": true,
     "agent": {
-     "company": "MANHATTAN INITIATIVE INC",
+     "company": "FARHAT REALTY MANAGEMENT LLC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "200 WEST 55 STREET, New York NY 10019",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "236 WEST 26TH STREET, 805, New York NY 10001",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7565,
-     -73.9846
-    ]
+    "fresh": []
    },
    {
     "bin": "4308859",
@@ -47064,11 +47037,11 @@
     ]
    },
    {
-    "bin": "1030037",
-    "address": "164 WEST 74 STREET",
+    "bin": "1019492",
+    "address": "118 EAST 40 STREET",
     "borough": "Manhattan",
-    "block": "1145",
-    "lot": "59",
+    "block": "895",
+    "lot": "79",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -47087,15 +47060,23 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-19",
-    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
-    "owner": "WEBER-FARHAT REALTY",
-    "finesOwed": 17000,
+    "lastFiling": "2024-09-19",
+    "priorQewi": "LEO Y LEE ASSOCIATES",
+    "owner": "BEDFORD-WCR LLC",
+    "finesOwed": 42600,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": null,
-    "filing": null,
+    "filing": {
+     "filed": "2026-11-25",
+     "daysSince": 5,
+     "status": "Plan Examiner Review",
+     "permitted": false,
+     "stalled": false,
+     "cost": 185700,
+     "who": "AZARKIAN ARCHITECTURE P.C."
+    },
     "height": null,
     "occupied": false,
     "payingForNothing": false,
@@ -47103,20 +47084,24 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10023",
+    "zip": "10016",
     "multifamily": true,
     "agent": {
-     "company": "FARHAT REALTY MANAGEMENT LLC",
+     "company": "Rebel Hotel Company New York LLC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "236 WEST 26TH STREET, 805, New York NY 10001",
-     "lapsed": false,
+     "regEnd": "2026-09-01",
+     "address": "10 west 18th Street, New York NY 10011",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
-    "fresh": []
+    "fresh": [],
+    "ll": [
+     40.7502,
+     -73.9776
+    ]
    },
    {
     "bin": "4072485",
@@ -47237,11 +47222,11 @@
     ]
    },
    {
-    "bin": "1019492",
-    "address": "118 EAST 40 STREET",
+    "bin": "1031626",
+    "address": "320 CENTRAL PARK WEST",
     "borough": "Manhattan",
-    "block": "895",
-    "lot": "79",
+    "block": "1205",
+    "lot": "34",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -47260,23 +47245,15 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2024-09-19",
-    "priorQewi": "LEO Y LEE ASSOCIATES",
-    "owner": "BEDFORD-WCR LLC",
-    "finesOwed": 42600,
+    "lastFiling": "2021-09-22",
+    "priorQewi": "HOWARD L. ZIMMERMAN ARCHITECTS, PC",
+    "owner": "ARDSLEY TENANTS CORP",
+    "finesOwed": 500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": null,
-    "filing": {
-     "filed": "2026-11-25",
-     "daysSince": 5,
-     "status": "Pending CPE/ACPE Assignment",
-     "permitted": false,
-     "stalled": false,
-     "cost": 185700,
-     "who": "AZARKIAN ARCHITECTURE P.C."
-    },
+    "filing": null,
     "height": null,
     "occupied": false,
     "payingForNothing": false,
@@ -47284,23 +47261,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10016",
+    "zip": "10025",
     "multifamily": true,
     "agent": {
-     "company": "Rebel Hotel Company New York LLC",
+     "company": "ORSID NY",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "10 west 18th Street, New York NY 10011",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
+     "regEnd": "2027-09-01",
+     "address": "156 WEST 56 STREET, 6TH FL, New York NY 10019",
+     "confidence": "verified",
+     "contactSource": "orsidny.com",
+     "lapsed": false,
+     "portfolio": 19,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7502,
-     -73.9776
+     40.7892,
+     -73.9673
     ]
    },
    {
@@ -47424,11 +47403,11 @@
     ]
    },
    {
-    "bin": "1031626",
-    "address": "320 CENTRAL PARK WEST",
+    "bin": "1023461",
+    "address": "130 WEST 57 STREET",
     "borough": "Manhattan",
-    "block": "1205",
-    "lot": "34",
+    "block": "1009",
+    "lot": "46",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -47447,15 +47426,23 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-09-22",
-    "priorQewi": "HOWARD L. ZIMMERMAN ARCHITECTS, PC",
-    "owner": "ARDSLEY TENANTS CORP",
-    "finesOwed": 500,
+    "lastFiling": "2022-03-20",
+    "priorQewi": "MVN ARCHITECT LLC",
+    "owner": "130 WEST 57 CO., LLC",
+    "finesOwed": 2000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": null,
-    "filing": null,
+    "filing": {
+     "filed": "2026-09-10",
+     "daysSince": 81,
+     "status": "Objections",
+     "permitted": false,
+     "stalled": false,
+     "cost": 432005,
+     "who": "MVN ARCHITECT LLC"
+    },
     "height": null,
     "occupied": false,
     "payingForNothing": false,
@@ -47463,25 +47450,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10025",
+    "zip": "10019",
     "multifamily": true,
     "agent": {
-     "company": "ORSID NY",
+     "company": "RUDD MANAGEMENT, LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "156 WEST 56 STREET, 6TH FL, New York NY 10019",
+     "address": "641 LEXINGTON AVENUE, FL 10, New York NY 10022",
      "confidence": "verified",
-     "contactSource": "orsidny.com",
+     "contactSource": "erudd.com (ruddrealty.com 301-redirects here)",
      "lapsed": false,
-     "portfolio": 19,
+     "portfolio": 1,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7892,
-     -73.9673
+     40.7646,
+     -73.9787
     ]
    },
    {
@@ -47607,11 +47594,11 @@
     ]
    },
    {
-    "bin": "1023461",
-    "address": "130 WEST 57 STREET",
+    "bin": "1089837",
+    "address": "15 RENWICK STREET",
     "borough": "Manhattan",
-    "block": "1009",
-    "lot": "46",
+    "block": "594",
+    "lot": "7510",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -47630,23 +47617,15 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-03-20",
-    "priorQewi": "MVN ARCHITECT LLC",
-    "owner": "130 WEST 57 CO., LLC",
-    "finesOwed": 2000,
+    "lastFiling": "2022-06-13",
+    "priorQewi": "THORNTON TOMASETTI",
+    "owner": "Metro Management Development, Inc.",
+    "finesOwed": 4000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": null,
-    "filing": {
-     "filed": "2026-09-10",
-     "daysSince": 81,
-     "status": "Objections",
-     "permitted": false,
-     "stalled": false,
-     "cost": 432005,
-     "who": "MVN ARCHITECT LLC"
-    },
+    "filing": null,
     "height": null,
     "occupied": false,
     "payingForNothing": false,
@@ -47654,15 +47633,15 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10019",
+    "zip": "10013",
     "multifamily": true,
     "agent": {
-     "company": "RUDD MANAGEMENT, LLC",
+     "company": "METRO MANAGEMENT DEVELOPMENT, INC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "641 LEXINGTON AVENUE, FL 10, New York NY 10022",
+     "address": "15 RENWICK STREET, New York NY 10013",
      "confidence": "verified",
-     "contactSource": "erudd.com (ruddrealty.com 301-redirects here)",
+     "contactSource": "metromanagement.com",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": true,
@@ -47671,8 +47650,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7646,
-     -73.9787
+     40.7249,
+     -74.0087
     ]
    },
    {
@@ -47798,11 +47777,11 @@
     ]
    },
    {
-    "bin": "1089837",
-    "address": "15 RENWICK STREET",
+    "bin": "1090593",
+    "address": "71 EAST 110 STREET",
     "borough": "Manhattan",
-    "block": "594",
-    "lot": "7510",
+    "block": "1616",
+    "lot": "30",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -47821,10 +47800,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-06-13",
-    "priorQewi": "THORNTON TOMASETTI",
-    "owner": "Metro Management Development, Inc.",
-    "finesOwed": 4000,
+    "lastFiling": "2022-03-07",
+    "priorQewi": "KAZI ASSOCIATES",
+    "owner": "MY FRIEND CONSTRUCTION LLC",
+    "finesOwed": 1000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -47837,25 +47816,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10013",
+    "zip": "10029",
     "multifamily": true,
     "agent": {
-     "company": "METRO MANAGEMENT DEVELOPMENT, INC",
+     "company": "PECORA 110TH STREET LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "15 RENWICK STREET, New York NY 10013",
-     "confidence": "verified",
-     "contactSource": "metromanagement.com",
+     "address": "1374 1ST AVE, 1A, New York NY 10021",
      "lapsed": false,
      "portfolio": 1,
-     "contactKnown": true,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7249,
-     -74.0087
+     40.796,
+     -73.9466
     ]
    },
    {
@@ -47981,11 +47958,11 @@
     ]
    },
    {
-    "bin": "1090593",
-    "address": "71 EAST 110 STREET",
+    "bin": "1038674",
+    "address": "303 EAST 43 STREET",
     "borough": "Manhattan",
-    "block": "1616",
-    "lot": "30",
+    "block": "1336",
+    "lot": "7501",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -48004,10 +47981,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-03-07",
-    "priorQewi": "KAZI ASSOCIATES",
-    "owner": "MY FRIEND CONSTRUCTION LLC",
-    "finesOwed": 1000,
+    "lastFiling": "2023-07-19",
+    "priorQewi": "GEORGE J. XERAKIAS",
+    "owner": "INTERNATIONAL PLAZA CONDOMINIUM",
+    "finesOwed": 35550,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -48020,23 +47997,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10029",
+    "zip": "10017",
     "multifamily": true,
     "agent": {
-     "company": "PECORA 110TH STREET LLC",
+     "company": "FIRSTSERVICE RESIDENTIAL",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1374 1ST AVE, 1A, New York NY 10021",
+     "address": "575 Fifth Avenue, 9th Fl, New York NY 10017",
+     "confidence": "verified",
+     "contactSource": "fsresidential.com/new-york/contact-us",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 5,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.796,
-     -73.9466
+     40.7506,
+     -73.9713
     ]
    },
    {
@@ -48162,11 +48141,11 @@
     ]
    },
    {
-    "bin": "1038674",
-    "address": "303 EAST 43 STREET",
+    "bin": "1063251",
+    "address": "779 RIVERSIDE DRIVE",
     "borough": "Manhattan",
-    "block": "1336",
-    "lot": "7501",
+    "block": "2134",
+    "lot": "7502",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -48185,10 +48164,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-07-19",
-    "priorQewi": "GEORGE J. XERAKIAS",
-    "owner": "INTERNATIONAL PLAZA CONDOMINIUM",
-    "finesOwed": 35550,
+    "lastFiling": "2024-02-19",
+    "priorQewi": "PARADIGM ARCHITECTURE",
+    "owner": "CRILLON COURT CONDOMINIUM CORP.",
+    "finesOwed": 97700,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -48197,29 +48176,29 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 3894,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10017",
+    "zip": "10032",
     "multifamily": true,
     "agent": {
-     "company": "FIRSTSERVICE RESIDENTIAL",
+     "company": "AKAM ASSOCIATES, INC.",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "575 Fifth Avenue, 9th Fl, New York NY 10017",
+     "regEnd": "2026-09-01",
+     "address": "99 Park Avenue, 14th F, New York NY 10016",
      "confidence": "verified",
-     "contactSource": "fsresidential.com/new-york/contact-us",
-     "lapsed": false,
-     "portfolio": 5,
+     "contactSource": "akam.com",
+     "lapsed": true,
+     "portfolio": 33,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7506,
-     -73.9713
+     40.8352,
+     -73.9475
     ]
    },
    {
@@ -48349,11 +48328,11 @@
     ]
    },
    {
-    "bin": "1063251",
-    "address": "779 RIVERSIDE DRIVE",
+    "bin": "1080691",
+    "address": "225 EAST  106 STREET",
     "borough": "Manhattan",
-    "block": "2134",
-    "lot": "7502",
+    "block": "1656",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -48372,10 +48351,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2024-02-19",
-    "priorQewi": "PARADIGM ARCHITECTURE",
-    "owner": "CRILLON COURT CONDOMINIUM CORP.",
-    "finesOwed": 97700,
+    "lastFiling": "2022-12-07",
+    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
+    "owner": "FRANKLIN PLAZA APARTMENT",
+    "finesOwed": 11250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -48384,29 +48363,29 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 3894,
+    "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10032",
+    "zip": "10029",
     "multifamily": true,
     "agent": {
-     "company": "AKAM ASSOCIATES, INC.",
+     "company": "PRESTIGE MANAGEMENT",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "99 Park Avenue, 14th F, New York NY 10016",
+     "regEnd": "2027-09-01",
+     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
      "confidence": "verified",
-     "contactSource": "akam.com",
-     "lapsed": true,
-     "portfolio": 33,
+     "contactSource": "prestigemgt.com (company's own site, contact page)",
+     "lapsed": false,
+     "portfolio": 6,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8352,
-     -73.9475
+     40.7918,
+     -73.9431
     ]
    },
    {
@@ -48528,11 +48507,11 @@
     ]
    },
    {
-    "bin": "1080691",
-    "address": "225 EAST  106 STREET",
+    "bin": "1034537",
+    "address": "15 WEST 53 STREET",
     "borough": "Manhattan",
-    "block": "1656",
-    "lot": "1",
+    "block": "1269",
+    "lot": "7501",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -48551,10 +48530,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-12-07",
-    "priorQewi": "ANTONUCCI & ASSOCIATES, ARCHITECTS",
-    "owner": "FRANKLIN PLAZA APARTMENT",
-    "finesOwed": 11250,
+    "lastFiling": "2022-02-17",
+    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
+    "owner": "MUSEUM TOWER",
+    "finesOwed": 5000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -48567,25 +48546,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10029",
+    "zip": "10019",
     "multifamily": true,
     "agent": {
-     "company": "PRESTIGE MANAGEMENT",
+     "company": "DOUGLAS ELLIMAN PROPERTY MANAGEMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1776 EASTCHESTER ROAD, 210, Bronx NY 10461",
+     "address": "909 THIRD AVENUE, New York NY 10022",
      "confidence": "verified",
-     "contactSource": "prestigemgt.com (company's own site, contact page)",
+     "contactSource": "ellimanpm.com",
      "lapsed": false,
-     "portfolio": 6,
+     "portfolio": 19,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7918,
-     -73.9431
+     40.7614,
+     -73.9775
     ]
    },
    {
@@ -48742,11 +48721,11 @@
     ]
    },
    {
-    "bin": "1034537",
-    "address": "15 WEST 53 STREET",
+    "bin": "1077432",
+    "address": "86 THOMAS STREET",
     "borough": "Manhattan",
-    "block": "1269",
-    "lot": "7501",
+    "block": "144",
+    "lot": "23",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -48765,10 +48744,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-17",
-    "priorQewi": "FACADE MD ARCHITECTURE AND ENGINEER",
-    "owner": "MUSEUM TOWER",
-    "finesOwed": 5000,
+    "lastFiling": "2022-02-10",
+    "priorQewi": "GEIGER ENGINEER, PC",
+    "owner": "PR",
+    "finesOwed": 3000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -48781,25 +48760,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10019",
+    "zip": "10013",
     "multifamily": true,
     "agent": {
-     "company": "DOUGLAS ELLIMAN PROPERTY MANAGEMENT",
+     "company": "NY SUPERIOR MANAGEMENT LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "909 THIRD AVENUE, New York NY 10022",
-     "confidence": "verified",
-     "contactSource": "ellimanpm.com",
+     "address": "50 BANK STREET, OFFICE, NEW YORK CITY NY 10014",
      "lapsed": false,
-     "portfolio": 19,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7614,
-     -73.9775
+     40.7172,
+     -74.0085
     ]
    },
    {
@@ -48921,11 +48898,11 @@
     ]
    },
    {
-    "bin": "1077432",
-    "address": "86 THOMAS STREET",
+    "bin": "1061702",
+    "address": "83 ST NICHOLAS PLACE",
     "borough": "Manhattan",
-    "block": "144",
-    "lot": "23",
+    "block": "2069",
+    "lot": "11",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -48944,10 +48921,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-10",
-    "priorQewi": "GEIGER ENGINEER, PC",
-    "owner": "PR",
-    "finesOwed": 3000,
+    "lastFiling": "2022-02-18",
+    "priorQewi": "DOROTA SZWEM DESIGN STUDIO LLC",
+    "owner": "79 S N LTD",
+    "finesOwed": 45000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -48960,13 +48937,13 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10013",
+    "zip": "10032",
     "multifamily": true,
     "agent": {
-     "company": "NY SUPERIOR MANAGEMENT LLC",
+     "company": "79 S N LTD",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "50 BANK STREET, OFFICE, NEW YORK CITY NY 10014",
+     "address": "2562 BRIGGS AVE, BRONX NY 10458",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -48975,8 +48952,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7172,
-     -74.0085
+     40.8299,
+     -73.9409
     ]
    },
    {
@@ -49131,11 +49108,11 @@
     ]
    },
    {
-    "bin": "1061702",
-    "address": "83 ST NICHOLAS PLACE",
+    "bin": "1033580",
+    "address": "640 WEST END AVENUE",
     "borough": "Manhattan",
-    "block": "2069",
-    "lot": "11",
+    "block": "1239",
+    "lot": "7501",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -49154,10 +49131,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-02-18",
-    "priorQewi": "DOROTA SZWEM DESIGN STUDIO LLC",
-    "owner": "79 S N LTD",
-    "finesOwed": 45000,
+    "lastFiling": "2022-09-30",
+    "priorQewi": "HLZIMMERMAN ARCHITECTS",
+    "owner": "THE 640 WEST END AVENUE CONDOMINIUM",
+    "finesOwed": 29000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -49170,23 +49147,25 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10032",
+    "zip": "10024",
     "multifamily": true,
     "agent": {
-     "company": "79 S N LTD",
+     "company": "NEW BEDFORD MANAGEMENT CORP.",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "2562 BRIGGS AVE, BRONX NY 10458",
+     "address": "210 EAST 23RD STREET, 5FL, New York NY 10010",
+     "confidence": "verified",
+     "contactSource": "nbmgmt.com",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 25,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8299,
-     -73.9409
+     40.7921,
+     -73.9751
     ]
    },
    {
@@ -49344,11 +49323,11 @@
     ]
    },
    {
-    "bin": "1033580",
-    "address": "640 WEST END AVENUE",
+    "bin": "1078953",
+    "address": "210 SHERMAN AVENUE",
     "borough": "Manhattan",
-    "block": "1239",
-    "lot": "7501",
+    "block": "2226",
+    "lot": "29",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -49362,46 +49341,69 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
+     },
+     {
+      "kind": "NEW_MGMT",
+      "urgency": 3,
+      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-09-30",
-    "priorQewi": "HLZIMMERMAN ARCHITECTS",
-    "owner": "THE 640 WEST END AVENUE CONDOMINIUM",
-    "finesOwed": 29000,
-    "mgmtChange": null,
+    "lastFiling": "2021-11-05",
+    "priorQewi": "SPAR UNLIMITED LLC",
+    "owner": "RELATED MANAGEMENT COMPANY",
+    "finesOwed": 3300,
+    "mgmtChange": {
+     "prevCompany": "RELATED MANAGEMENT COMPANY",
+     "newCompany": "WINNRESIDENTAL (NY) LLC",
+     "detected": "2026-11-04"
+    },
     "ownerChange": null,
     "elevator": null,
-    "shed": null,
-    "filing": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 336,
+     "since": "2025-12-29",
+     "until": "2027-01-18",
+     "type": "Suspended Scaffold",
+     "who": "M & L SIGNS, INC",
+     "longStanding": false
+    },
+    "filing": {
+     "filed": "2026-06-01",
+     "daysSince": 182,
+     "status": "Permit Issued",
+     "permitted": true,
+     "stalled": false,
+     "cost": 875665.14,
+     "who": "ROYAL CONCRETE AND MASON*"
+    },
     "height": null,
-    "occupied": false,
+    "occupied": true,
     "payingForNothing": false,
     "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10024",
+    "zip": "10034",
     "multifamily": true,
     "agent": {
-     "company": "NEW BEDFORD MANAGEMENT CORP.",
+     "company": "WINNRESIDENTAL (NY) LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "210 EAST 23RD STREET, 5FL, New York NY 10010",
-     "confidence": "verified",
-     "contactSource": "nbmgmt.com",
+     "address": "1350 BROADWAY, 2200, New York NY 10018",
      "lapsed": false,
-     "portfolio": 25,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7921,
-     -73.9751
+     40.8658,
+     -73.9209
     ]
    },
    {
@@ -49538,11 +49540,11 @@
     ]
    },
    {
-    "bin": "1078953",
-    "address": "210 SHERMAN AVENUE",
+    "bin": "1007917",
+    "address": "284 MULBERRY STREET",
     "borough": "Manhattan",
-    "block": "2226",
-    "lot": "29",
+    "block": "509",
+    "lot": "16",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -49556,69 +49558,44 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
-     },
-     {
-      "kind": "NEW_MGMT",
-      "urgency": 3,
-      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-11-05",
-    "priorQewi": "SPAR UNLIMITED LLC",
-    "owner": "RELATED MANAGEMENT COMPANY",
-    "finesOwed": 3300,
-    "mgmtChange": {
-     "prevCompany": "RELATED MANAGEMENT COMPANY",
-     "newCompany": "WINNRESIDENTAL (NY) LLC",
-     "detected": "2026-11-04"
-    },
+    "lastFiling": "2021-09-23",
+    "priorQewi": "OLD STRUCTURES ENGINEERING",
+    "owner": "WILLIAM GOTTLIEB MANAGEMENT CO. LLC",
+    "finesOwed": 63750,
+    "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
-    "shed": {
-     "state": "active",
-     "ageDays": 336,
-     "since": "2025-12-29",
-     "until": "2027-01-18",
-     "type": "Suspended Scaffold",
-     "who": "M & L SIGNS, INC",
-     "longStanding": false
-    },
-    "filing": {
-     "filed": "2026-06-01",
-     "daysSince": 182,
-     "status": "Permit Issued",
-     "permitted": true,
-     "stalled": false,
-     "cost": 875665.14,
-     "who": "ROYAL CONCRETE AND MASON*"
-    },
+    "shed": null,
+    "filing": null,
     "height": null,
-    "occupied": true,
+    "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 625,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10034",
+    "zip": "10012",
     "multifamily": true,
     "agent": {
-     "company": "WINNRESIDENTAL (NY) LLC",
+     "company": "WILLIAM GOTTLIEB MANAGEMENT CO, LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1350 BROADWAY, 2200, New York NY 10018",
+     "address": "353 WEST 12TH STREET, NEW YORK NY 10014",
      "lapsed": false,
-     "portfolio": 1,
+     "portfolio": 2,
      "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8658,
-     -73.9209
+     40.7244,
+     -73.9949
     ]
    },
    {
@@ -49752,124 +49729,6 @@
     ]
    },
    {
-    "bin": "1007917",
-    "address": "284 MULBERRY STREET",
-    "borough": "Manhattan",
-    "block": "509",
-    "lot": "16",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2021-09-23",
-    "priorQewi": "OLD STRUCTURES ENGINEERING",
-    "owner": "WILLIAM GOTTLIEB MANAGEMENT CO. LLC",
-    "finesOwed": 63750,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 625,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10012",
-    "multifamily": true,
-    "agent": {
-     "company": "WILLIAM GOTTLIEB MANAGEMENT CO, LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "353 WEST 12TH STREET, NEW YORK NY 10014",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7244,
-     -73.9949
-    ]
-   },
-   {
-    "bin": "2017427",
-    "address": "2701 GRAND CONCOURSE",
-    "borough": "Bronx",
-    "block": "3314",
-    "lot": "51",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "CHRONIC_NON_FILER",
-      "urgency": 2,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 6,
-    "lastStatus": "No Report Filed",
-    "lastCycle": "9",
-    "lastFiling": null,
-    "priorQewi": null,
-    "owner": null,
-    "finesOwed": 298000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 18750,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10468",
-    "multifamily": true,
-    "agent": {
-     "company": "2701 GRAND ASSOCIATES LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1454 43RD STREET, 613, Brooklyn NY 11219",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.8674,
-     -73.8941
-    ]
-   },
-   {
     "bin": "1059093",
     "address": "353 WEST 118 STREET",
     "borough": "Manhattan",
@@ -49951,6 +49810,132 @@
     "ll": [
      40.8067,
      -73.9563
+    ]
+   },
+   {
+    "bin": "2017427",
+    "address": "2701 GRAND CONCOURSE",
+    "borough": "Bronx",
+    "block": "3314",
+    "lot": "51",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "CHRONIC_NON_FILER",
+      "urgency": 2,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 6,
+    "lastStatus": "No Report Filed",
+    "lastCycle": "9",
+    "lastFiling": null,
+    "priorQewi": null,
+    "owner": null,
+    "finesOwed": 298000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 18750,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10468",
+    "multifamily": true,
+    "agent": {
+     "company": "2701 GRAND ASSOCIATES LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "1454 43RD STREET, 613, Brooklyn NY 11219",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.8674,
+     -73.8941
+    ]
+   },
+   {
+    "bin": "1016220",
+    "address": "30 EAST 21 STREET",
+    "borough": "Manhattan",
+    "block": "849",
+    "lot": "55",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2022-05-20",
+    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
+    "owner": "30 East 21st Street Owners Corporation",
+    "finesOwed": 8000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": {
+     "filed": "2026-11-10",
+     "daysSince": 20,
+     "status": "Plan Examiner Review",
+     "permitted": false,
+     "stalled": false,
+     "cost": 70276,
+     "who": "G. MASUCCI ARCHITECTS, LLC"
+    },
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10010",
+    "multifamily": true,
+    "agent": {
+     "company": "BUCHBINDER & WARREN LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "ONE UNION SQUARE WEST, 4TH FL, NEW YORK NY 10003",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7393,
+     -73.9888
     ]
    },
    {
@@ -50050,142 +50035,6 @@
     ]
    },
    {
-    "bin": "1016220",
-    "address": "30 EAST 21 STREET",
-    "borough": "Manhattan",
-    "block": "849",
-    "lot": "55",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2022-05-20",
-    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
-    "owner": "30 East 21st Street Owners Corporation",
-    "finesOwed": 8000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": {
-     "filed": "2026-11-10",
-     "daysSince": 20,
-     "status": "Plan Examiner Review",
-     "permitted": false,
-     "stalled": false,
-     "cost": 70276,
-     "who": "G. MASUCCI ARCHITECTS, LLC"
-    },
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10010",
-    "multifamily": true,
-    "agent": {
-     "company": "BUCHBINDER & WARREN LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "ONE UNION SQUARE WEST, 4TH FL, NEW YORK NY 10003",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7393,
-     -73.9888
-    ]
-   },
-   {
-    "bin": "2063271",
-    "address": "4170 CARPENTER AVENUE",
-    "borough": "Bronx",
-    "block": "4834",
-    "lot": "52",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "CHRONIC_NON_FILER",
-      "urgency": 2,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "ELEV_DUE",
-      "urgency": 2,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 5,
-    "lastStatus": "No Report Filed",
-    "lastCycle": "9",
-    "lastFiling": null,
-    "priorQewi": null,
-    "owner": null,
-    "finesOwed": 0,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": {
-     "devices": 3,
-     "cat1Missing": 3,
-     "cat1Overdue": 0,
-     "cat5Due": 2
-    },
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10466",
-    "multifamily": true,
-    "agent": {
-     "company": "STANAN MANAGEMENT CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "4170 CARPENTER AVE, Bronx NY 10466",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.8934,
-     -73.8605
-    ]
-   },
-   {
     "bin": "1088453",
     "address": "127 EAST 107 STREET",
     "borough": "Manhattan",
@@ -50244,6 +50093,136 @@
     "ll": [
      40.7933,
      -73.9461
+    ]
+   },
+   {
+    "bin": "2063271",
+    "address": "4170 CARPENTER AVENUE",
+    "borough": "Bronx",
+    "block": "4834",
+    "lot": "52",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "CHRONIC_NON_FILER",
+      "urgency": 2,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "ELEV_DUE",
+      "urgency": 2,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 5,
+    "lastStatus": "No Report Filed",
+    "lastCycle": "9",
+    "lastFiling": null,
+    "priorQewi": null,
+    "owner": null,
+    "finesOwed": 0,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": {
+     "devices": 3,
+     "cat1Missing": 0,
+     "cat1Overdue": 0,
+     "cat5Due": 2
+    },
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10466",
+    "multifamily": true,
+    "agent": {
+     "company": "STANAN MANAGEMENT CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "4170 CARPENTER AVE, Bronx NY 10466",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.8934,
+     -73.8605
+    ]
+   },
+   {
+    "bin": "1064686",
+    "address": "120 WEST 228 STREET",
+    "borough": "Manhattan",
+    "block": "2215",
+    "lot": "591",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2023-10-21",
+    "priorQewi": "PVE ENGINEERING",
+    "owner": "PK EQUITIES LLC C/O MILBROOK PROPERTIES LTD",
+    "finesOwed": 27400,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 8,
+    "zip": "10463",
+    "multifamily": true,
+    "agent": {
+     "company": "MILBROOK PROPERTIES LTD",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "2820 BAILEY AVE, BRONX NY 10463",
+     "confidence": "verified",
+     "contactSource": "milbrookproperties.com/contact",
+     "lapsed": false,
+     "portfolio": 6,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.8762,
+     -73.9088
     ]
    },
    {
@@ -50318,11 +50297,11 @@
     ]
    },
    {
-    "bin": "1064686",
-    "address": "120 WEST 228 STREET",
+    "bin": "1057160",
+    "address": "306 WEST 102 STREET",
     "borough": "Manhattan",
-    "block": "2215",
-    "lot": "591",
+    "block": "1889",
+    "lot": "64",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -50341,10 +50320,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-10-21",
-    "priorQewi": "PVE ENGINEERING",
-    "owner": "PK EQUITIES LLC C/O MILBROOK PROPERTIES LTD",
-    "finesOwed": 27400,
+    "lastFiling": "2024-09-22",
+    "priorQewi": "ARCHITECTURAL PRESERVATION STUDIO,",
+    "owner": "St Luke's Roosevelt Hospital Center",
+    "finesOwed": 500,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -50357,25 +50336,23 @@
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10463",
+    "zip": "10025",
     "multifamily": true,
     "agent": {
-     "company": "MILBROOK PROPERTIES LTD",
+     "company": "St. Luke's Roosevelt Hospital Center",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "2820 BAILEY AVE, BRONX NY 10463",
-     "confidence": "verified",
-     "contactSource": "milbrookproperties.com/contact",
+     "address": "150 East 42nd Street, New York NY 10017",
      "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.8762,
-     -73.9088
+     40.7991,
+     -73.9712
     ]
    },
    {
@@ -50446,11 +50423,11 @@
     "fresh": []
    },
    {
-    "bin": "1057160",
-    "address": "306 WEST 102 STREET",
+    "bin": "1028625",
+    "address": "50 WEST 72 STREET",
     "borough": "Manhattan",
-    "block": "1889",
-    "lot": "64",
+    "block": "1124",
+    "lot": "59",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -50469,10 +50446,10 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2024-09-22",
-    "priorQewi": "ARCHITECTURAL PRESERVATION STUDIO,",
-    "owner": "St Luke's Roosevelt Hospital Center",
-    "finesOwed": 500,
+    "lastFiling": "2023-02-20",
+    "priorQewi": "URBAN D.C. INC.",
+    "owner": "Ruxton Tower Limited Partnership",
+    "finesOwed": 18000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
@@ -50481,18 +50458,18 @@
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 0,
+    "ecbBalance": 3755,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10025",
+    "zip": "10023",
     "multifamily": true,
     "agent": {
-     "company": "St. Luke's Roosevelt Hospital Center",
+     "company": "THE ALPERT GROUP LLC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "150 East 42nd Street, New York NY 10017",
-     "lapsed": false,
+     "regEnd": "2025-09-01",
+     "address": "50 WEST 72ND ST, NY NY 10023",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -50500,8 +50477,8 @@
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7991,
-     -73.9712
+     40.777,
+     -73.9785
     ]
    },
    {
@@ -50576,11 +50553,11 @@
     ]
    },
    {
-    "bin": "1028625",
-    "address": "50 WEST 72 STREET",
+    "bin": "1041292",
+    "address": "3 EAST 69 STREET",
     "borough": "Manhattan",
-    "block": "1124",
-    "lot": "59",
+    "block": "1384",
+    "lot": "10",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -50599,39 +50576,49 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-02-20",
-    "priorQewi": "URBAN D.C. INC.",
-    "owner": "Ruxton Tower Limited Partnership",
-    "finesOwed": 18000,
+    "lastFiling": "2023-03-15",
+    "priorQewi": "WJE ENGINEERS & ARCHITECTS, PC",
+    "owner": "3 EAST 69TH OWNERS CORP.",
+    "finesOwed": 20250,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": null,
-    "filing": null,
-    "height": null,
+    "filing": {
+     "filed": "2025-12-09",
+     "daysSince": 356,
+     "status": "Objections",
+     "permitted": false,
+     "stalled": false,
+     "cost": 450000,
+     "who": "WJE Architects and Engineers"
+    },
+    "height": 165,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 3755,
+    "ecbBalance": 1250,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10023",
+    "zip": "10021",
     "multifamily": true,
     "agent": {
-     "company": "THE ALPERT GROUP LLC",
+     "company": "GUMLEYHAFT",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2025-09-01",
-     "address": "50 WEST 72ND ST, NY NY 10023",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "1501 BROADWAY, 10, New York NY 10036",
+     "confidence": "verified",
+     "contactSource": "gumleyhaft.com/contact-us",
+     "lapsed": false,
      "portfolio": 1,
-     "contactKnown": false,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.777,
-     -73.9785
+     40.7704,
+     -73.9675
     ]
    },
    {
@@ -50702,11 +50689,11 @@
     ]
    },
    {
-    "bin": "1041292",
-    "address": "3 EAST 69 STREET",
+    "bin": "1060067",
+    "address": "611 LENOX AVENUE",
     "borough": "Manhattan",
-    "block": "1384",
-    "lot": "10",
+    "block": "2009",
+    "lot": "33",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -50725,49 +50712,39 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2023-03-15",
-    "priorQewi": "WJE ENGINEERS & ARCHITECTS, PC",
-    "owner": "3 EAST 69TH OWNERS CORP.",
-    "finesOwed": 20250,
+    "lastFiling": "2022-04-21",
+    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
+    "owner": "100-106 West 141st Street HDFC",
+    "finesOwed": 5000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": null,
-    "filing": {
-     "filed": "2025-12-09",
-     "daysSince": 356,
-     "status": "Objections",
-     "permitted": false,
-     "stalled": false,
-     "cost": 450000,
-     "who": "WJE Architects and Engineers"
-    },
-    "height": 165,
+    "filing": null,
+    "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 1250,
+    "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 8,
-    "zip": "10021",
+    "zip": "10037",
     "multifamily": true,
     "agent": {
-     "company": "GUMLEYHAFT",
+     "company": "Blue Owl Management LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1501 BROADWAY, 10, New York NY 10036",
-     "confidence": "verified",
-     "contactSource": "gumleyhaft.com/contact-us",
+     "address": "36-36 33rd Street, Suite, Astoria NY 11106",
      "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": true,
+     "portfolio": 2,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7704,
-     -73.9675
+     40.8179,
+     -73.9386
     ]
    },
    {
@@ -50839,65 +50816,6 @@
     "ll": [
      40.8392,
      -73.8826
-    ]
-   },
-   {
-    "bin": "1060067",
-    "address": "611 LENOX AVENUE",
-    "borough": "Manhattan",
-    "block": "2009",
-    "lot": "33",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SWARMP_CARRYOVER",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "SWARMP",
-    "lastCycle": "9",
-    "lastFiling": "2022-04-21",
-    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
-    "owner": "100-106 West 141st Street HDFC",
-    "finesOwed": 5000,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": null,
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 8,
-    "zip": "10037",
-    "multifamily": true,
-    "agent": {
-     "company": "Blue Owl Management LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "36-36 33rd Street, Suite, Astoria NY 11106",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.8179,
-     -73.9386
     ]
    },
    {
@@ -53324,6 +53242,86 @@
     ]
    },
    {
+    "bin": "1019771",
+    "address": "215 EAST 23 STREET",
+    "borough": "Manhattan",
+    "block": "904",
+    "lot": "10",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SWARMP_CARRYOVER",
+      "urgency": 3,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "SWARMP",
+    "lastCycle": "9",
+    "lastFiling": "2021-02-18",
+    "priorQewi": "LAWLESS & MANGIONE ARCHITECT AND EN",
+    "owner": "Ocean Drive Realty Associates, LLC",
+    "finesOwed": 13000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 216,
+     "since": "2026-04-28",
+     "until": "2027-04-01",
+     "type": "Sidewalk Shed",
+     "who": "ALPHA SCAFFOLDING INC",
+     "longStanding": false
+    },
+    "filing": {
+     "filed": "2026-08-07",
+     "daysSince": 115,
+     "status": "Permit Issued",
+     "permitted": true,
+     "stalled": false,
+     "cost": 82220,
+     "who": "AJP CONTRACTING CORP"
+    },
+    "height": 210,
+    "occupied": true,
+    "payingForNothing": false,
+    "ecbBalance": 1250,
+    "freshHaz": {
+     "daysAgo": 75,
+     "hazardous": false,
+     "severity": "CLASS - 2",
+     "desc": "DURING INSPECTION OF 22 STORY ALTERATION, OBSERVED ACTIVE INSTALLATION OF SUSPENDED SCAFFOLDS, UPON CHECKING DOCUMENTS NO WORKERS ORIENTATION AND QSP"
+    },
+    "nextHearing": "2026-12-03",
+    "urgencyScore": 7,
+    "zip": "10010",
+    "multifamily": true,
+    "agent": {
+     "company": "C. GERSHON CO.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "244 W 39 ST, 5FL, NY NY 10018",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7387,
+     -73.9821
+    ]
+   },
+   {
     "bin": "4616012",
     "address": "39-06 30 STREET",
     "borough": "Queens",
@@ -53513,11 +53511,11 @@
     ]
    },
    {
-    "bin": "1019771",
-    "address": "215 EAST 23 STREET",
+    "bin": "1038465",
+    "address": "209 EAST 51 STREET",
     "borough": "Manhattan",
-    "block": "904",
-    "lot": "10",
+    "block": "1325",
+    "lot": "7503",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -53531,65 +53529,72 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
+     },
+     {
+      "kind": "ELEV_DUE",
+      "urgency": 3,
+      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2021-02-18",
-    "priorQewi": "LAWLESS & MANGIONE ARCHITECT AND EN",
-    "owner": "Ocean Drive Realty Associates, LLC",
-    "finesOwed": 13000,
+    "lastFiling": "2024-11-12",
+    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
+    "owner": "211 EAST 51 STREET CONDOMINIUM",
+    "finesOwed": 8750,
     "mgmtChange": null,
     "ownerChange": null,
-    "elevator": null,
+    "elevator": {
+     "devices": 3,
+     "cat1Missing": 3,
+     "cat1Overdue": 1,
+     "cat5Due": 0
+    },
     "shed": {
-     "state": "active",
-     "ageDays": 216,
-     "since": "2026-04-28",
-     "until": "2027-04-01",
+     "state": "lapsed",
+     "ageDays": 3141,
+     "since": "2018-04-25",
+     "until": "2019-02-04",
      "type": "Sidewalk Shed",
-     "who": "ALPHA SCAFFOLDING INC",
-     "longStanding": false
+     "who": "EMPIRE NY INSTALLATIONS I",
+     "longStanding": true
     },
     "filing": {
-     "filed": "2026-08-07",
-     "daysSince": 115,
+     "filed": "2026-06-08",
+     "daysSince": 175,
      "status": "Permit Issued",
      "permitted": true,
      "stalled": false,
-     "cost": 82220,
-     "who": "AJP CONTRACTING CORP"
+     "cost": 121135,
+     "who": "A W R GROUP INC"
     },
-    "height": 210,
+    "height": 120,
     "occupied": true,
     "payingForNothing": false,
-    "ecbBalance": 1250,
-    "freshHaz": {
-     "daysAgo": 75,
-     "hazardous": false,
-     "severity": "CLASS - 2",
-     "desc": "DURING INSPECTION OF 22 STORY ALTERATION, OBSERVED ACTIVE INSTALLATION OF SUSPENDED SCAFFOLDS, UPON CHECKING DOCUMENTS NO WORKERS ORIENTATION AND QSP"
-    },
-    "nextHearing": "2026-12-03",
+    "ecbBalance": 0,
+    "freshHaz": null,
+    "nextHearing": null,
     "urgencyScore": 7,
-    "zip": "10010",
+    "zip": "10022",
     "multifamily": true,
     "agent": {
-     "company": "C. GERSHON CO.",
+     "company": "NEW BEDFORD MANAGEMENT CORP.",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "244 W 39 ST, 5FL, NY NY 10018",
+     "address": "210 EAST 23RD STREET, 5FL, New York NY 10010",
+     "confidence": "verified",
+     "contactSource": "nbmgmt.com",
      "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
+     "portfolio": 25,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7387,
-     -73.9821
+     40.7564,
+     -73.9695
     ]
    },
    {
@@ -53805,11 +53810,11 @@
     ]
    },
    {
-    "bin": "1038465",
-    "address": "209 EAST 51 STREET",
+    "bin": "1087260",
+    "address": "121 WEST 19 STREET",
     "borough": "Manhattan",
-    "block": "1325",
-    "lot": "7503",
+    "block": "795",
+    "lot": "7501",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -53833,62 +53838,62 @@
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2024-11-12",
+    "lastFiling": "2022-03-21",
     "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
-    "owner": "211 EAST 51 STREET CONDOMINIUM",
-    "finesOwed": 8750,
+    "owner": "The Lion’s Head Condominium",
+    "finesOwed": 4150,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": {
      "devices": 3,
-     "cat1Missing": 3,
+     "cat1Missing": 1,
      "cat1Overdue": 1,
      "cat5Due": 0
     },
     "shed": {
-     "state": "lapsed",
-     "ageDays": 3141,
-     "since": "2018-04-25",
-     "until": "2019-02-04",
+     "state": "active",
+     "ageDays": 549,
+     "since": "2025-05-30",
+     "until": "2027-01-01",
      "type": "Sidewalk Shed",
-     "who": "EMPIRE NY INSTALLATIONS I",
+     "who": "PRAT ENTERPRISES CORP",
      "longStanding": true
     },
     "filing": {
-     "filed": "2026-06-08",
-     "daysSince": 175,
+     "filed": "2026-07-28",
+     "daysSince": 125,
      "status": "Permit Issued",
      "permitted": true,
      "stalled": false,
-     "cost": 121135,
-     "who": "A W R GROUP INC"
+     "cost": 1096369.5,
+     "who": "PRAT ENTERPRISES CORP"
     },
-    "height": 120,
+    "height": null,
     "occupied": true,
     "payingForNothing": false,
     "ecbBalance": 0,
     "freshHaz": null,
     "nextHearing": null,
     "urgencyScore": 7,
-    "zip": "10022",
+    "zip": "10011",
     "multifamily": true,
     "agent": {
-     "company": "NEW BEDFORD MANAGEMENT CORP.",
+     "company": "AKAM ASSOCIATES, INC.",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "210 EAST 23RD STREET, 5FL, New York NY 10010",
+     "address": "99 PARK AVENUE, 14TH F, New York NY 10016",
      "confidence": "verified",
-     "contactSource": "nbmgmt.com",
+     "contactSource": "akam.com",
      "lapsed": false,
-     "portfolio": 25,
+     "portfolio": 33,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7564,
-     -73.9695
+     40.7411,
+     -73.9956
     ]
    },
    {
@@ -54112,11 +54117,11 @@
     ]
    },
    {
-    "bin": "1087260",
-    "address": "121 WEST 19 STREET",
+    "bin": "1041291",
+    "address": "880 FIFTH AVENUE",
     "borough": "Manhattan",
-    "block": "795",
-    "lot": "7501",
+    "block": "1384",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -54133,69 +54138,69 @@
      },
      {
       "kind": "ELEV_DUE",
-      "urgency": 3,
+      "urgency": 2,
       "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-03-21",
-    "priorQewi": "RAND ENGINEERING & ARCHITECTURE, DP",
-    "owner": "The Lion’s Head Condominium",
-    "finesOwed": 4150,
+    "lastFiling": "2022-06-02",
+    "priorQewi": "ILYA SHTULBERG, PE",
+    "owner": "BROWN HARRIS STEVENS",
+    "finesOwed": 4000,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": {
-     "devices": 3,
-     "cat1Missing": 1,
-     "cat1Overdue": 1,
-     "cat5Due": 0
+     "devices": 7,
+     "cat1Missing": 0,
+     "cat1Overdue": 0,
+     "cat5Due": 6
     },
     "shed": {
      "state": "active",
-     "ageDays": 549,
-     "since": "2025-05-30",
-     "until": "2027-01-01",
-     "type": "Sidewalk Shed",
-     "who": "PRAT ENTERPRISES CORP",
+     "ageDays": 544,
+     "since": "2025-06-04",
+     "until": "2026-12-31",
+     "type": "Suspended Scaffold",
+     "who": "PRESERV BUILDING RESTORAT",
      "longStanding": true
     },
     "filing": {
-     "filed": "2026-07-28",
-     "daysSince": 125,
+     "filed": "2025-12-30",
+     "daysSince": 335,
      "status": "Permit Issued",
      "permitted": true,
      "stalled": false,
-     "cost": 1096369.5,
-     "who": "PRAT ENTERPRISES CORP"
+     "cost": 1431850,
+     "who": "PRESERV BLD RESTOR MGT IN"
     },
     "height": null,
     "occupied": true,
     "payingForNothing": false,
     "ecbBalance": 0,
     "freshHaz": null,
-    "nextHearing": null,
+    "nextHearing": "2027-04-15",
     "urgencyScore": 7,
-    "zip": "10011",
+    "zip": "10021",
     "multifamily": true,
     "agent": {
-     "company": "AKAM ASSOCIATES, INC.",
+     "company": "BROWN HARRIS STEVENS",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "99 PARK AVENUE, 14TH F, New York NY 10016",
+     "address": "770 LEXINGTON AVE, 5, NEW YORK NY 10065",
      "confidence": "verified",
-     "contactSource": "akam.com",
+     "contactSource": "bhsmanagement.com",
      "lapsed": false,
-     "portfolio": 33,
+     "portfolio": 15,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7411,
-     -73.9956
+     40.7706,
+     -73.9678
     ]
    },
    {
@@ -54390,11 +54395,11 @@
     ]
    },
    {
-    "bin": "1041291",
-    "address": "880 FIFTH AVENUE",
+    "bin": "1061192",
+    "address": "40 SAINT NICHOLAS PLACE",
     "borough": "Manhattan",
-    "block": "1384",
-    "lot": "1",
+    "block": "2054",
+    "lot": "96",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -54408,72 +54413,57 @@
       "kind": "SWARMP_CARRYOVER",
       "urgency": 3,
       "monthsLeft": 3
-     },
-     {
-      "kind": "ELEV_DUE",
-      "urgency": 2,
-      "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "SWARMP",
     "lastCycle": "9",
-    "lastFiling": "2022-06-02",
-    "priorQewi": "ILYA SHTULBERG, PE",
-    "owner": "BROWN HARRIS STEVENS",
-    "finesOwed": 4000,
+    "lastFiling": "2022-11-28",
+    "priorQewi": "PVE ENGINEERING",
+    "owner": "40 ST. NICHOLAS PLACE LIMITED LIABILITY COMPANY c/o Friedman Management Corp.;",
+    "finesOwed": 35500,
     "mgmtChange": null,
     "ownerChange": null,
-    "elevator": {
-     "devices": 7,
-     "cat1Missing": 0,
-     "cat1Overdue": 0,
-     "cat5Due": 6
-    },
-    "shed": {
-     "state": "active",
-     "ageDays": 544,
-     "since": "2025-06-04",
-     "until": "2026-12-31",
-     "type": "Suspended Scaffold",
-     "who": "PRESERV BUILDING RESTORAT",
-     "longStanding": true
-    },
+    "elevator": null,
+    "shed": null,
     "filing": {
-     "filed": "2025-12-30",
-     "daysSince": 335,
+     "filed": "2026-09-17",
+     "daysSince": 74,
      "status": "Permit Issued",
      "permitted": true,
      "stalled": false,
-     "cost": 1431850,
-     "who": "PRESERV BLD RESTOR MGT IN"
+     "cost": 159900,
+     "who": "ZORIA CONSTRUCTION NY INC"
     },
     "height": null,
     "occupied": true,
     "payingForNothing": false,
-    "ecbBalance": 0,
-    "freshHaz": null,
-    "nextHearing": "2027-04-15",
+    "ecbBalance": 625,
+    "freshHaz": {
+     "daysAgo": 41,
+     "hazardous": false,
+     "severity": "CLASS - 2",
+     "desc": "CLASS 2 ITEMS: 6TH-FLOOR ELEVATOR HOISTWAY SWING DOOR BECOMES OBSTRUCTED BY THE FLOOR WHEN OPENED, PREVENTING THE DOOR FROM SELF-CLOSING. CORRECT AND"
+    },
+    "nextHearing": "2026-12-24",
     "urgencyScore": 7,
-    "zip": "10021",
+    "zip": "10031",
     "multifamily": true,
     "agent": {
-     "company": "BROWN HARRIS STEVENS",
+     "company": "FRIEDMAN MGT CORP",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "770 LEXINGTON AVE, 5, NEW YORK NY 10065",
-     "confidence": "verified",
-     "contactSource": "bhsmanagement.com",
+     "address": "225 WEST 34TH ST, 2010, New York NY 10122",
      "lapsed": false,
-     "portfolio": 15,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7706,
-     -73.9678
+     40.8284,
+     -73.9411
     ]
    },
    {
@@ -59972,27 +59962,27 @@
    "isNew": true
   },
   {
-   "id": "20261118008",
+   "id": "20261118009",
    "kind": "AWARD",
-   "vendor": "8RES LLC",
-   "vendorAddress": "226 West 113th Street",
-   "agency": "Youth and Community Development",
-   "amount": 1495077,
-   "title": "Technical Assistance Services for Organizational Development",
-   "category": "Services (other than human services)",
-   "method": "Renewal",
+   "vendor": "Cysero LLC",
+   "vendorAddress": "400 Saint Nicholas Avenue",
+   "agency": "Administration for Children's Services",
+   "amount": 2555190,
+   "title": "Health and Fitness Program for Justice-Involved Youth",
+   "category": "Human Services/Client Services",
+   "method": "Competitive Sealed Proposals/Pre-Qualified List",
    "date": "2026-11-24",
    "daysAgo": 6,
    "isNew": true
   },
   {
-   "id": "20261118010",
+   "id": "20261117014",
    "kind": "AWARD",
-   "vendor": "Apex Building Solutions LLC",
-   "vendorAddress": "110 W 40th Street",
-   "agency": "Correction",
-   "amount": 1273600,
-   "title": "On-call necessary repairs/diagnostic services, preventative maintenance and replacement of mechanical equipment and systems department wide",
+   "vendor": "Keshad Donte Adeniyi",
+   "vendorAddress": "100 Avenue G",
+   "agency": "Administration for Children's Services",
+   "amount": 155000,
+   "title": "Therapeutic and Creative Expression Youth Training Program",
    "category": "Services (other than human services)",
    "method": "M/WBE Noncompetitive Small Purchase",
    "date": "2026-11-24",
@@ -60214,7 +60204,7 @@
    "county": "Manhattan",
    "zip": "10026",
    "received": "2026-11-27",
-   "daysAgo": 2,
+   "daysAgo": 3,
    "src": "sla",
    "evidence": [
     "suffix",
@@ -60549,7 +60539,7 @@
    "county": "Bronx",
    "zip": "10456",
    "received": "2026-11-25",
-   "daysAgo": 4,
+   "daysAgo": 5,
    "src": "sla",
    "evidence": [
     "suffix",
@@ -60571,7 +60561,7 @@
    "county": "Manhattan",
    "zip": "10023",
    "received": "2026-11-25",
-   "daysAgo": 4,
+   "daysAgo": 5,
    "src": "sla",
    "evidence": [
     "entity",
@@ -60594,7 +60584,7 @@
    "county": "Staten Island",
    "zip": "10303",
    "received": "2026-11-25",
-   "daysAgo": 4,
+   "daysAgo": 5,
    "src": "sla",
    "evidence": [
     "suffix",
@@ -69688,7 +69678,7 @@
  "gas": {
   "totals": {
    "cited": 57684,
-   "open": 429
+   "open": 430
   },
   "feed": [
    {
@@ -70126,14 +70116,14 @@
     "isNew": false
    },
    {
-    "bin": "1085707",
-    "address": "519 EAST   76 STREET",
+    "bin": "1013327",
+    "address": "342 WEST 22 STREET",
     "borough": "Manhattan",
-    "zip": "10021",
-    "cd": 8,
+    "zip": "10011",
+    "cd": 4,
     "ll": [
-     40.7692,
-     -73.9512
+     40.7452,
+     -74.0003
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -70146,15 +70136,13 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "GLENWOOD MANAGEMENT CORP.",
+     "company": "W FORSTER & CO INC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "500 EAST 77TH STREET, New York NY 10162",
-     "confidence": "verified",
-     "contactSource": "glenwoodnyc.com (contact page and privacy policy)",
-     "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": true,
+     "regEnd": "2020-11-01",
+     "address": "342 W 22ND ST, NEW YORK NY 10011",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -70264,14 +70252,14 @@
     "isNew": false
    },
    {
-    "bin": "1013327",
-    "address": "342 WEST 22 STREET",
+    "bin": "1085707",
+    "address": "519 EAST   76 STREET",
     "borough": "Manhattan",
-    "zip": "10011",
-    "cd": 4,
+    "zip": "10021",
+    "cd": 8,
     "ll": [
-     40.7452,
-     -74.0003
+     40.7692,
+     -73.9512
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -70284,13 +70272,15 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "W FORSTER & CO INC",
+     "company": "GLENWOOD MANAGEMENT CORP.",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2020-11-01",
-     "address": "342 W 22ND ST, NEW YORK NY 10011",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
+     "regEnd": "2027-09-01",
+     "address": "500 EAST 77TH STREET, New York NY 10162",
+     "confidence": "verified",
+     "contactSource": "glenwoodnyc.com (contact page and privacy policy)",
+     "lapsed": false,
+     "portfolio": 3,
+     "contactKnown": true,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -70373,14 +70363,14 @@
     }
    },
    {
-    "bin": "4439608",
-    "address": "113-03 76 ROAD",
+    "bin": "4196877",
+    "address": "89-42 134 STREET",
     "borough": "Queens",
-    "zip": "11375",
-    "cd": 6,
+    "zip": "11418",
+    "cd": 9,
     "ll": [
-     40.7181,
-     -73.8338
+     40.7,
+     -73.8175
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -70393,24 +70383,17 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "Impact Real Estate Management",
+     "company": "B & F LUNCH CORPORATION",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "30-30 Northern Blvd, 402, Long IslandCity NY 11101",
-     "confidence": "verified",
-     "contactSource": "impactremgt.com",
+     "regEnd": "2018-09-01",
+     "address": "828 WILLOUGHBY AVE, 1, BROOKLYN NY 11206",
      "lapsed": true,
-     "portfolio": 7,
-     "contactKnown": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
-    "isNew": false,
-    "laa": {
-     "filed": "2026-03-19",
-     "status": "Approved",
-     "signedOff": null
-    }
+    "isNew": false
    },
    {
     "bin": "1062059",
@@ -70512,14 +70495,14 @@
     "isNew": false
    },
    {
-    "bin": "4196877",
-    "address": "89-42 134 STREET",
+    "bin": "4439608",
+    "address": "113-03 76 ROAD",
     "borough": "Queens",
-    "zip": "11418",
-    "cd": 9,
+    "zip": "11375",
+    "cd": 6,
     "ll": [
-     40.7,
-     -73.8175
+     40.7181,
+     -73.8338
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -70532,17 +70515,24 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "B & F LUNCH CORPORATION",
+     "company": "Impact Real Estate Management",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2018-09-01",
-     "address": "828 WILLOUGHBY AVE, 1, BROOKLYN NY 11206",
+     "regEnd": "2026-09-01",
+     "address": "30-30 Northern Blvd, 402, Long IslandCity NY 11101",
+     "confidence": "verified",
+     "contactSource": "impactremgt.com",
      "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
+     "portfolio": 7,
+     "contactKnown": true,
      "namedContact": true
     },
     "urgencyScore": 15,
-    "isNew": false
+    "isNew": false,
+    "laa": {
+     "filed": "2026-03-19",
+     "status": "Approved",
+     "signedOff": null
+    }
    },
    {
     "bin": "1013653",
@@ -71472,14 +71462,14 @@
     }
    },
    {
-    "bin": "2027415",
-    "address": "1314 ELDER AVENUE",
+    "bin": "2016005",
+    "address": "3852 BAILEY AVENUE",
     "borough": "Bronx",
-    "zip": "10472",
-    "cd": 9,
+    "zip": "10463",
+    "cd": 8,
     "ll": [
-     40.8317,
-     -73.8799
+     40.8852,
+     -73.896
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -71492,11 +71482,11 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "1314 ASSOCIATES LLC",
+     "company": "BAILEY AVENUE, LLC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "4318 MARTHA AVE, 2ND FL, BRONX NY 10470",
-     "lapsed": false,
+     "regEnd": "2023-09-01",
+     "address": "3852 BAILEY AVENUE, Bronx NY 10463",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -71606,14 +71596,14 @@
     "isNew": false
    },
    {
-    "bin": "2016005",
-    "address": "3852 BAILEY AVENUE",
+    "bin": "2027415",
+    "address": "1314 ELDER AVENUE",
     "borough": "Bronx",
-    "zip": "10463",
-    "cd": 8,
+    "zip": "10472",
+    "cd": 9,
     "ll": [
-     40.8852,
-     -73.896
+     40.8317,
+     -73.8799
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -71626,11 +71616,11 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "BAILEY AVENUE, LLC",
+     "company": "1314 ASSOCIATES LLC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2023-09-01",
-     "address": "3852 BAILEY AVENUE, Bronx NY 10463",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "4318 MARTHA AVE, 2ND FL, BRONX NY 10470",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -71771,14 +71761,14 @@
     "isNew": false
    },
    {
-    "bin": "4448328",
-    "address": "85-23 124 STREET",
+    "bin": "4449579",
+    "address": "76-13 46 AVENUE",
     "borough": "Queens",
-    "zip": "11415",
-    "cd": 9,
+    "zip": "11373",
+    "cd": 4,
     "ll": [
-     40.7033,
-     -73.8274
+     40.7403,
+     -73.8881
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -71791,10 +71781,10 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "PARKWOOD CONDOMINIUM",
+     "company": "SHING FUNG (US) DEVELOPMENT, INC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "85-29 124 ST, KEW-GARDENS NY 11415",
+     "address": "70-11 QUEENS BLVD, WOODSIDE NY 11377",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -71908,14 +71898,14 @@
     "isNew": false
    },
    {
-    "bin": "4449579",
-    "address": "76-13 46 AVENUE",
+    "bin": "4431931",
+    "address": "108-25 52 AVENUE",
     "borough": "Queens",
-    "zip": "11373",
+    "zip": "11368",
     "cd": 4,
     "ll": [
-     40.7403,
-     -73.8881
+     40.7436,
+     -73.8539
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -71928,11 +71918,11 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "SHING FUNG (US) DEVELOPMENT, INC",
+     "company": "SKYLINE GROUP PROPERTIES",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "70-11 QUEENS BLVD, WOODSIDE NY 11377",
-     "lapsed": false,
+     "regEnd": "2021-09-01",
+     "address": "108-27 52ND AVE, Corona NY 11368",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -72045,14 +72035,14 @@
     }
    },
    {
-    "bin": "4431931",
-    "address": "108-25 52 AVENUE",
+    "bin": "4448328",
+    "address": "85-23 124 STREET",
     "borough": "Queens",
-    "zip": "11368",
-    "cd": 4,
+    "zip": "11415",
+    "cd": 9,
     "ll": [
-     40.7436,
-     -73.8539
+     40.7033,
+     -73.8274
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -72065,11 +72055,11 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "SKYLINE GROUP PROPERTIES",
+     "company": "PARKWOOD CONDOMINIUM",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2021-09-01",
-     "address": "108-27 52ND AVE, Corona NY 11368",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "85-29 124 ST, KEW-GARDENS NY 11415",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -73319,14 +73309,14 @@
     "isNew": false
    },
    {
-    "bin": "3082812",
-    "address": "618 CHESTER STREET",
+    "bin": "3040974",
+    "address": "539 CHAUNCEY STREET",
     "borough": "Brooklyn",
-    "zip": "11212",
+    "zip": "11233",
     "cd": 16,
     "ll": [
-     40.6565,
-     -73.9083
+     40.6823,
+     -73.9131
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -73339,22 +73329,17 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "ST. NICKS ALLIANCE",
+     "company": "CHAUNCEY GOLD LLC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "2 KINGSLAND, Brooklyn NY 11211",
+     "address": "138-15 JAMAICA AVE, JAMAICA NY 11435",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
-    "isNew": false,
-    "laa": {
-     "filed": "2023-03-03",
-     "status": "Approved",
-     "signedOff": null
-    }
+    "isNew": false
    },
    {
     "bin": "2015995",
@@ -73456,14 +73441,14 @@
     "isNew": false
    },
    {
-    "bin": "3040974",
-    "address": "539 CHAUNCEY STREET",
+    "bin": "3082812",
+    "address": "618 CHESTER STREET",
     "borough": "Brooklyn",
-    "zip": "11233",
+    "zip": "11212",
     "cd": 16,
     "ll": [
-     40.6823,
-     -73.9131
+     40.6565,
+     -73.9083
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -73476,17 +73461,22 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "CHAUNCEY GOLD LLC",
+     "company": "ST. NICKS ALLIANCE",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "138-15 JAMAICA AVE, JAMAICA NY 11435",
+     "address": "2 KINGSLAND, Brooklyn NY 11211",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
-    "isNew": false
+    "isNew": false,
+    "laa": {
+     "filed": "2023-03-03",
+     "status": "Approved",
+     "signedOff": null
+    }
    },
    {
     "bin": "2013072",
@@ -73588,14 +73578,14 @@
     "isNew": false
    },
    {
-    "bin": "3391471",
-    "address": "47 DE SALES PLACE",
+    "bin": "3024519",
+    "address": "227 BERKELEY PLACE",
     "borough": "Brooklyn",
-    "zip": "11207",
-    "cd": 4,
+    "zip": "11217",
+    "cd": 6,
     "ll": [
-     40.6817,
-     -73.9051
+     40.6745,
+     -73.9734
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -73608,12 +73598,12 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "THE GREATER NEW YORK NETWORK INC",
+     "company": "US CONSTRUCTION INC.",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "240-19 JAMAICA AVE, Bellerose NY 11426",
-     "lapsed": false,
-     "portfolio": 2,
+     "regEnd": "2018-09-01",
+     "address": "70 HUDSON STREET, 5A, Hoboken NJ 7030",
+     "lapsed": true,
+     "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
@@ -73725,14 +73715,14 @@
     "isNew": false
    },
    {
-    "bin": "3024519",
-    "address": "227 BERKELEY PLACE",
+    "bin": "3391471",
+    "address": "47 DE SALES PLACE",
     "borough": "Brooklyn",
-    "zip": "11217",
-    "cd": 6,
+    "zip": "11207",
+    "cd": 4,
     "ll": [
-     40.6745,
-     -73.9734
+     40.6817,
+     -73.9051
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -73745,12 +73735,12 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "US CONSTRUCTION INC.",
+     "company": "THE GREATER NEW YORK NETWORK INC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2018-09-01",
-     "address": "70 HUDSON STREET, 5A, Hoboken NJ 7030",
-     "lapsed": true,
-     "portfolio": 1,
+     "regEnd": "2027-09-01",
+     "address": "240-19 JAMAICA AVE, Bellerose NY 11426",
+     "lapsed": false,
+     "portfolio": 2,
      "contactKnown": false,
      "namedContact": true
     },
@@ -76014,14 +76004,14 @@
     "isNew": false
    },
    {
-    "bin": "1050311",
-    "address": "335 EAST 94 STREET",
+    "bin": "1082750",
+    "address": "102 EAST   35 STREET",
     "borough": "Manhattan",
-    "zip": "10128",
-    "cd": 8,
+    "zip": "10016",
+    "cd": 6,
     "ll": [
-     40.7826,
-     -73.9471
+     40.7476,
+     -73.9805
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -76034,22 +76024,17 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "FAITH MINISTRIES INC",
+     "company": "Rialto Management Corp.",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "3 Penn Court, Dix Hills NY 11746",
-     "lapsed": true,
+     "regEnd": "2027-09-01",
+     "address": "872 Madison Avenue, Suite, New York NY 10021",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
-    "isNew": false,
-    "laa": {
-     "filed": "2025-05-13",
-     "status": "Approved",
-     "signedOff": null
-    }
+    "isNew": false
    },
    {
     "bin": "3024422",
@@ -76151,14 +76136,14 @@
     "isNew": false
    },
    {
-    "bin": "1082750",
-    "address": "102 EAST   35 STREET",
+    "bin": "1050311",
+    "address": "335 EAST 94 STREET",
     "borough": "Manhattan",
-    "zip": "10016",
-    "cd": 6,
+    "zip": "10128",
+    "cd": 8,
     "ll": [
-     40.7476,
-     -73.9805
+     40.7826,
+     -73.9471
     ],
     "cycleEnd": null,
     "issued": "2025-10-31",
@@ -76171,17 +76156,22 @@
     "cycleYear": null,
     "multifamily": true,
     "agent": {
-     "company": "Rialto Management Corp.",
+     "company": "FAITH MINISTRIES INC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "872 Madison Avenue, Suite, New York NY 10021",
-     "lapsed": false,
+     "regEnd": "2026-09-01",
+     "address": "3 Penn Court, Dix Hills NY 11746",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
-    "isNew": false
+    "isNew": false,
+    "laa": {
+     "filed": "2025-05-13",
+     "status": "Approved",
+     "signedOff": null
+    }
    },
    {
     "bin": "3077145",
@@ -77064,6 +77054,39 @@
      "regEnd": "2009-10-01",
      "address": "1529 MORRIS AVE, #, BRONX NY 10457",
      "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "4040523",
+    "address": "99-07 43 AVENUE",
+    "borough": "Queens",
+    "zip": "11368",
+    "cd": 4,
+    "ll": [
+     40.7466,
+     -73.8647
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 395,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Owners Association",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "9907 43rd Avenue, 2A, Corona NY 11368",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -114690,7 +114713,7 @@
  },
  "elevators": {
   "totals": {
-   "cited": 4330,
+   "cited": 4323,
    "open": 543,
    "deadline": "2026-12-31"
   },
