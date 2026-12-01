@@ -1,10 +1,10 @@
 {
- "updatedAt": 1796123262008,
+ "updatedAt": 1796126855329,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796122261356,
-  "finishedAt": 1796123262008,
-  "ms": 1000652,
+  "startedAt": 1796125786796,
+  "finishedAt": 1796126855329,
+  "ms": 1068533,
   "outcome": "upstream",
   "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed",
   "counts": null,
@@ -16,38 +16,38 @@
     "retries": 0,
     "failures": 0,
     "rows": 34234,
-    "ms": 10803,
-    "lastOkAt": 1796122272160
+    "ms": 29374,
+    "lastOkAt": 1796125816171
    },
    "hpd": {
     "ok": true,
     "calls": 44,
-    "retries": 2,
+    "retries": 11,
     "failures": 0,
     "rows": 1730,
-    "ms": 160515,
-    "lastOkAt": 1796122432751
+    "ms": 303119,
+    "lastOkAt": 1796126119389
    },
    "hpdContacts": {
     "ok": true,
     "calls": 35,
-    "retries": 5,
+    "retries": 11,
     "failures": 0,
     "rows": 5012,
-    "ms": 221889,
-    "lastOkAt": 1796122654652
+    "ms": 304338,
+    "lastOkAt": 1796126423737
    },
    "ecb": {
     "ok": false,
-    "calls": 32,
-    "retries": 15,
+    "calls": 4,
+    "retries": 10,
     "failures": 1,
-    "rows": 4784,
-    "ms": 417740,
-    "lastOkAt": 1796122983152,
+    "rows": 275,
+    "ms": 144116,
+    "lastOkAt": 1796126477843,
     "status": 503,
     "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796123072413
+    "failedAt": 1796126567855
    },
    "acris": {
     "ok": false,
@@ -55,11 +55,11 @@
     "retries": 6,
     "failures": 1,
     "rows": 25469,
-    "ms": 189560,
-    "lastOkAt": 1796123084405,
-    "status": null,
-    "error": "The operation was aborted due to timeout",
-    "failedAt": 1796123261985
+    "ms": 287422,
+    "lastOkAt": 1796126586566,
+    "status": 503,
+    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+    "failedAt": 1796126855294
    },
    "contacts": {
     "ok": true,
@@ -67,7 +67,7 @@
     "retries": 0,
     "failures": 0,
     "rows": 0,
-    "ms": 1,
+    "ms": 2,
     "detail": {
      "contacts": 487,
      "confirmed": 431,
@@ -83,40 +83,11 @@
      "fullPassAt": 1796087094901,
      "summary": "431 confirmed · 0 changed · 21 withdrawn · 37 unreachable · 13 unconfirmed · 6 held off the cards"
     },
-    "lastOkAt": 1796123263543
+    "lastOkAt": 1796126857012
    }
   }
  },
  "runs": [
-  {
-   "at": 1795780372212,
-   "ms": 375788,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-11-27T11:52:52.212Z",
-   "counts": {
-    "facades": 800,
-    "gas": 431,
-    "carbon": 800,
-    "elevators": 543,
-    "contracts": 155,
-    "openings": 400,
-    "permits": 73,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 5,
-     "contracts": 30,
-     "openings": 127,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1795783810454,
    "ms": 531001,
@@ -2810,28 +2781,40 @@
    "feedAt": "2026-12-01T09:09:57.461Z",
    "counts": null,
    "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed"
+  },
+  {
+   "at": 1796125786796,
+   "ms": 1068533,
+   "outcome": "upstream",
+   "failed": [
+    "ecb",
+    "acris"
+   ],
+   "feedAt": "2026-12-01T09:09:57.461Z",
+   "counts": null,
+   "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed"
   }
  ],
  "incidents": [
   {
    "at": 1796123072413,
-   "lastAt": 1796123072413,
+   "lastAt": 1796126567855,
    "lane": "hourly",
    "source": "ecb",
    "status": 503,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 1,
+   "count": 2,
    "resolvedAt": null,
    "clockApart": true
   },
   {
    "at": 1796094643411,
-   "lastAt": 1796123261985,
+   "lastAt": 1796126855294,
    "lane": "hourly",
    "source": "acris",
    "status": 503,
-   "error": "The operation was aborted due to timeout",
-   "count": 6,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+   "count": 7,
    "resolvedAt": null,
    "clockApart": true
   },
