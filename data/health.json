@@ -1,17 +1,17 @@
 {
- "updatedAt": 1796419580075,
+ "updatedAt": 1796422991017,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796416245729,
-  "finishedAt": 1796419580075,
-  "ms": 3334346,
+  "startedAt": 1796419705333,
+  "finishedAt": 1796422991017,
+  "ms": 3285684,
   "outcome": "ok",
   "error": null,
   "counts": {
    "facades": 800,
    "gas": 398,
    "carbon": 800,
-   "elevators": 544,
+   "elevators": 545,
    "contracts": 156,
    "openings": 400,
    "permits": 72,
@@ -26,7 +26,7 @@
     "elevators": 0
    }
   },
-  "feedAt": "2026-12-04T20:30:45.729Z",
+  "feedAt": "2026-12-04T21:28:25.333Z",
   "sources": {
    "facades": {
     "ok": true,
@@ -34,101 +34,101 @@
     "retries": 0,
     "failures": 0,
     "rows": 34307,
-    "ms": 22432,
-    "lastOkAt": 1796416268163,
+    "ms": 12258,
+    "lastOkAt": 1796419717591,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 143,
-     "at": 1796419452511,
-     "lastOkAt": 1796419452511
+     "ms": 167,
+     "at": 1796422910152,
+     "lastOkAt": 1796422910152
     }
    },
    "hpd": {
     "ok": true,
     "calls": 174,
-    "retries": 18,
+    "retries": 8,
     "failures": 0,
-    "rows": 4730,
-    "ms": 448551,
-    "lastOkAt": 1796419411368,
+    "rows": 4742,
+    "ms": 303868,
+    "lastOkAt": 1796422877781,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 148,
-     "at": 1796419453464,
-     "lastOkAt": 1796419453464
+     "ms": 193,
+     "at": 1796422911242,
+     "lastOkAt": 1796422911242
     }
    },
    "hpdContacts": {
     "ok": true,
-    "calls": 94,
-    "retries": 10,
+    "calls": 95,
+    "retries": 21,
     "failures": 0,
-    "rows": 12552,
-    "ms": 238881,
-    "lastOkAt": 1796419452268
+    "rows": 12587,
+    "ms": 241684,
+    "lastOkAt": 1796422909916
    },
    "ecb": {
     "ok": true,
     "calls": 44,
-    "retries": 6,
+    "retries": 5,
     "failures": 0,
     "rows": 6256,
-    "ms": 186748,
-    "lastOkAt": 1796416643137,
+    "ms": 114211,
+    "lastOkAt": 1796419992700,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 142,
-     "at": 1796419453316,
-     "lastOkAt": 1796419453316
+     "ms": 165,
+     "at": 1796422911049,
+     "lastOkAt": 1796422911049
     }
    },
    "acris": {
     "ok": true,
     "calls": 70,
-    "retries": 21,
+    "retries": 25,
     "failures": 0,
     "rows": 2758701,
-    "ms": 1223560,
-    "lastOkAt": 1796417867254
+    "ms": 1639283,
+    "lastOkAt": 1796421632491
    },
    "elevators": {
     "ok": true,
     "calls": 45,
-    "retries": 6,
+    "retries": 16,
     "failures": 0,
-    "rows": 11681,
-    "ms": 187984,
-    "lastOkAt": 1796419321040,
+    "rows": 11669,
+    "ms": 181725,
+    "lastOkAt": 1796422761908,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 173,
-     "at": 1796419453019,
-     "lastOkAt": 1796419453019
+     "ms": 176,
+     "at": 1796422910679,
+     "lastOkAt": 1796422910679
     }
    },
    "permits": {
     "ok": true,
     "calls": 110,
-    "retries": 9,
+    "retries": 18,
     "failures": 0,
     "rows": 7801,
-    "ms": 303672,
-    "lastOkAt": 1796418516302,
+    "ms": 355110,
+    "lastOkAt": 1796422308347,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 140,
-     "at": 1796419452651,
-     "lastOkAt": 1796419452651
+     "ms": 162,
+     "at": 1796422910314,
+     "lastOkAt": 1796422910314
     }
    },
    "jobs": {
@@ -136,16 +136,16 @@
     "calls": 55,
     "retries": 10,
     "failures": 0,
-    "rows": 25823,
-    "ms": 179729,
-    "lastOkAt": 1796418360150,
+    "rows": 25843,
+    "ms": 140051,
+    "lastOkAt": 1796422196768,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 195,
-     "at": 1796419452846,
-     "lastOkAt": 1796419452846
+     "ms": 189,
+     "at": 1796422910503,
+     "lastOkAt": 1796422910503
     }
    },
    "store": {
@@ -155,7 +155,7 @@
     "failures": 0,
     "rows": 0,
     "ms": 0,
-    "lastOkAt": 1796418517201
+    "lastOkAt": 1796422308577
    },
    "enrichment": {
     "ok": false,
@@ -166,7 +166,7 @@
     "ms": 0,
     "status": 429,
     "error": "serper: serpapi 429",
-    "failedAt": 1796418517441
+    "failedAt": 1796422308832
    },
    "awards": {
     "ok": true,
@@ -174,15 +174,15 @@
     "retries": 0,
     "failures": 0,
     "rows": 282,
-    "ms": 8201,
-    "lastOkAt": 1796418524739,
+    "ms": 1282,
+    "lastOkAt": 1796422309804,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 192,
-     "at": 1796419453656,
-     "lastOkAt": 1796419453656
+     "ms": 254,
+     "at": 1796422911496,
+     "lastOkAt": 1796422911496
     }
    },
    "sla": {
@@ -191,32 +191,32 @@
     "retries": 0,
     "failures": 0,
     "rows": 60,
-    "ms": 595,
-    "lastOkAt": 1796418525342,
+    "ms": 481,
+    "lastOkAt": 1796422310286,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 531,
-     "at": 1796419454323,
-     "lastOkAt": 1796419454323
+     "ms": 394,
+     "at": 1796422912083,
+     "lastOkAt": 1796422912083
     }
    },
    "dohmh": {
     "ok": true,
     "calls": 98,
-    "retries": 5,
+    "retries": 0,
     "failures": 0,
     "rows": 3674,
-    "ms": 367200,
-    "lastOkAt": 1796418903232,
+    "ms": 191778,
+    "lastOkAt": 1796422503763,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 136,
-     "at": 1796419453792,
-     "lastOkAt": 1796419453792
+     "ms": 193,
+     "at": 1796422911689,
+     "lastOkAt": 1796422911689
     }
    },
    "dcwp": {
@@ -225,24 +225,24 @@
     "retries": 0,
     "failures": 0,
     "rows": 57330,
-    "ms": 10585,
-    "lastOkAt": 1796418546966
+    "ms": 1616,
+    "lastOkAt": 1796422312619
    },
    "mandates": {
     "ok": true,
     "calls": 3,
-    "retries": 0,
+    "retries": 2,
     "failures": 0,
     "rows": 65990,
-    "ms": 22339,
-    "lastOkAt": 1796419139356,
+    "ms": 19314,
+    "lastOkAt": 1796422624027,
     "clock": {
      "ok": true,
      "calls": 1,
      "failures": 0,
-     "ms": 155,
-     "at": 1796419453174,
-     "lastOkAt": 1796419453174
+     "ms": 205,
+     "at": 1796422910884,
+     "lastOkAt": 1796422910884
     }
    },
    "energy": {
@@ -251,26 +251,26 @@
     "retries": 0,
     "failures": 0,
     "rows": 39090,
-    "ms": 4592,
-    "lastOkAt": 1796419143960
+    "ms": 743,
+    "lastOkAt": 1796422624779
    },
    "pluto": {
     "ok": true,
     "calls": 20,
-    "retries": 6,
+    "retries": 4,
     "failures": 0,
     "rows": 750,
-    "ms": 73764,
-    "lastOkAt": 1796419528101
+    "ms": 64105,
+    "lastOkAt": 1796422976202
    },
    "laa": {
     "ok": true,
     "calls": 8,
-    "retries": 4,
+    "retries": 0,
     "failures": 0,
     "rows": 283,
-    "ms": 51762,
-    "lastOkAt": 1796419579865
+    "ms": 14605,
+    "lastOkAt": 1796422990807
    },
    "contacts": {
     "ok": true,
@@ -278,7 +278,7 @@
     "retries": 0,
     "failures": 0,
     "rows": 0,
-    "ms": 2,
+    "ms": 1,
     "detail": {
      "contacts": 487,
      "confirmed": 429,
@@ -294,40 +294,11 @@
      "fullPassAt": 1796389757049,
      "summary": "429 confirmed · 0 changed · 22 withdrawn · 38 unreachable · 14 unconfirmed · 6 held off the cards"
     },
-    "lastOkAt": 1796419581854
+    "lastOkAt": 1796422992167
    }
   }
  },
  "runs": [
-  {
-   "at": 1796072559873,
-   "ms": 937192,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-11-30T21:02:39.873Z",
-   "counts": {
-    "facades": 800,
-    "gas": 430,
-    "carbon": 800,
-    "elevators": 543,
-    "contracts": 154,
-    "openings": 400,
-    "permits": 72,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 5,
-     "contracts": 32,
-     "openings": 107,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1796075986238,
    "ms": 644015,
@@ -2985,17 +2956,46 @@
     }
    },
    "error": null
+  },
+  {
+   "at": 1796419705333,
+   "ms": 3285684,
+   "outcome": "ok",
+   "failed": [
+    "enrichment"
+   ],
+   "feedAt": "2026-12-04T21:28:25.333Z",
+   "counts": {
+    "facades": 800,
+    "gas": 398,
+    "carbon": 800,
+    "elevators": 545,
+    "contracts": 156,
+    "openings": 400,
+    "permits": 72,
+    "new": {
+     "windowHours": 168,
+     "buildings": 0,
+     "signals": 4,
+     "contracts": 42,
+     "openings": 101,
+     "gas": 0,
+     "carbon": 0,
+     "elevators": 0
+    }
+   },
+   "error": null
   }
  ],
  "incidents": [
   {
    "at": 1794442108107,
-   "lastAt": 1796418517441,
+   "lastAt": 1796422308832,
    "lane": "hourly",
    "source": "enrichment",
    "status": 429,
    "error": "serper: serpapi 429",
-   "count": 559,
+   "count": 560,
    "resolvedAt": null,
    "clockApart": true
   },
