@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T17:05:24.222Z",
+ "generatedAt": "2026-12-04T18:03:28.312Z",
  "sources": {
-  "facades": "2026-12-03",
+  "facades": "2026-12-04",
   "permits": "2026-12-03",
   "jobs": "2026-12-03",
   "elevators": "2026-12-03",
-  "mandates": "2026-12-03",
-  "ecb": "2026-12-03",
+  "mandates": "2026-12-04",
+  "ecb": "2026-12-04",
   "hpd": "2026-12-01",
   "awards": "2026-12-04",
   "dohmh": "2026-12-03",
@@ -15,23 +15,23 @@
   "acrisThrough": "2026-10-30"
  },
  "sourcesAt": {
-  "facades": 1796322684000,
+  "facades": 1796409161000,
   "permits": 1796327017000,
   "jobs": 1796334327000,
   "elevators": 1796333566000,
-  "mandates": 1796324847000,
-  "ecb": 1796321019000,
+  "mandates": 1796411255000,
+  "ecb": 1796407154000,
   "hpd": 1796156805000,
   "awards": 1796391107000,
   "dohmh": 1796339189000,
   "sla": 1796347970000
  },
- "cityAt": 1796391107000,
- "cityBy": "awards",
+ "cityAt": 1796411255000,
+ "cityBy": "mandates",
  "whatsNew": {
   "windowHours": 168,
   "buildings": 0,
-  "signals": 3,
+  "signals": 4,
   "contracts": 42,
   "openings": 101,
   "gas": 0,
@@ -1559,11 +1559,11 @@
     ]
    },
    {
-    "bin": "4080139",
-    "address": "83-55 AUSTIN STREET",
+    "bin": "4065248",
+    "address": "86-05 60 ROAD",
     "borough": "Queens",
-    "block": "3355",
-    "lot": "140",
+    "block": "2874",
+    "lot": "55",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -1579,57 +1579,67 @@
       "monthsLeft": 3
      },
      {
-      "kind": "SHED_NO_REPAIR",
-      "urgency": 4,
+      "kind": "FILING_STALLED",
+      "urgency": 3,
       "monthsLeft": 3
      }
     ],
     "score": 7,
     "lastStatus": "UNSAFE",
     "lastCycle": "9",
-    "lastFiling": "2022-11-21",
-    "priorQewi": "PVE ENGINEERING",
-    "owner": "83-55 AUSTIN PROP/ASSOC c/o CAMELOT PROPERTY MGMT SRVS CORP",
-    "finesOwed": 142300,
+    "lastFiling": "2021-10-01",
+    "priorQewi": "CATALDO ENGINEERING, P.C.",
+    "owner": "Karen Garden Apt Corp.",
+    "finesOwed": 660110,
     "mgmtChange": null,
     "ownerChange": null,
     "elevator": null,
     "shed": {
-     "state": "active",
-     "ageDays": 1971,
-     "since": "2021-07-13",
-     "until": "2027-02-10",
+     "state": "lapsed",
+     "ageDays": 2797,
+     "since": "2019-04-09",
+     "until": "2020-12-31",
      "type": "Sidewalk Shed",
-     "who": "SPRING SCAFFOLDING LLC",
+     "who": "BILLY ENTERPRISES INC",
      "longStanding": true
     },
-    "filing": null,
+    "filing": {
+     "filed": "2026-09-24",
+     "daysSince": 72,
+     "status": "Approved",
+     "permitted": false,
+     "stalled": true,
+     "cost": null,
+     "who": "COWLEY ENGINEERING, PC"
+    },
     "height": null,
     "occupied": false,
-    "payingForNothing": true,
-    "ecbBalance": 59700,
+    "payingForNothing": false,
+    "ecbBalance": 87323,
     "freshHaz": null,
-    "nextHearing": "2026-12-29",
+    "nextHearing": "2027-01-04",
     "urgencyScore": 19,
-    "zip": "11415",
+    "zip": "11373",
     "multifamily": true,
     "agent": {
-     "company": "CAMELOT PROPERTY MANAGEMENT",
+     "company": "Total Management NYC",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "57 WEST 57TH STREET, 410, New York NY 10019",
+     "address": "2493 Arthur Ave, Bronx NY 10458",
      "confidence": "verified",
-     "contactSource": "documents.dps.ny.gov",
+     "contactSource": "totalmanagement.nyc",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
-    "fresh": [],
+    "fresh": [
+     "FILING_STALLED"
+    ],
     "ll": [
-     40.7082,
-     -73.828
+     40.7304,
+     -73.8729
     ]
    },
    {
@@ -1702,6 +1712,80 @@
     "ll": [
      40.8486,
      -73.8975
+    ]
+   },
+   {
+    "bin": "4080139",
+    "address": "83-55 AUSTIN STREET",
+    "borough": "Queens",
+    "block": "3355",
+    "lot": "140",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "UNSAFE_PRIOR",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SHED_NO_REPAIR",
+      "urgency": 4,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "UNSAFE",
+    "lastCycle": "9",
+    "lastFiling": "2022-11-21",
+    "priorQewi": "PVE ENGINEERING",
+    "owner": "83-55 AUSTIN PROP/ASSOC c/o CAMELOT PROPERTY MGMT SRVS CORP",
+    "finesOwed": 142300,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 1971,
+     "since": "2021-07-13",
+     "until": "2027-02-10",
+     "type": "Sidewalk Shed",
+     "who": "SPRING SCAFFOLDING LLC",
+     "longStanding": true
+    },
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": true,
+    "ecbBalance": 59700,
+    "freshHaz": null,
+    "nextHearing": "2026-12-29",
+    "urgencyScore": 19,
+    "zip": "11415",
+    "multifamily": true,
+    "agent": {
+     "company": "CAMELOT PROPERTY MANAGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "57 WEST 57TH STREET, 410, New York NY 10019",
+     "confidence": "verified",
+     "contactSource": "documents.dps.ny.gov",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7082,
+     -73.828
     ]
    },
    {
@@ -2128,90 +2212,6 @@
     ]
    },
    {
-    "bin": "4457744",
-    "address": "116-11 157 STREET",
-    "borough": "Queens",
-    "block": "12235",
-    "lot": "2",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "CHRONIC_NON_FILER",
-      "urgency": 2,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "ELEV_DUE",
-      "urgency": 2,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 6,
-    "lastStatus": "No Report Filed",
-    "lastCycle": "9",
-    "lastFiling": null,
-    "priorQewi": null,
-    "owner": null,
-    "finesOwed": 884750,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": {
-     "devices": 1,
-     "cat1Missing": 0,
-     "cat1Overdue": 0,
-     "cat5Due": 1
-    },
-    "shed": {
-     "state": "lapsed",
-     "ageDays": 1758,
-     "since": "2022-02-11",
-     "until": "2026-05-07",
-     "type": "Sidewalk Shed",
-     "who": "ANDAMIO SCAFFOLDING LLC",
-     "longStanding": true
-    },
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 45100,
-    "freshHaz": {
-     "daysAgo": 16,
-     "hazardous": false,
-     "severity": "CLASS - 2",
-     "desc": "ATI OBSERVED: A 8-STORY EXISTING BUILDING AND NO CONSTRUCTION ACTIVITIES.TCE-SH IN PLACE AT EXPO # 1-3.UPON REVIEWING DEPARTMENT RECORD (BIS/DOB NOW)"
-    },
-    "nextHearing": "2027-01-06",
-    "urgencyScore": 18,
-    "zip": "11434",
-    "multifamily": true,
-    "agent": {
-     "company": "PRESTIGE MANAGEMENT INC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1776 EASTCHESTER RD., 210, BRONX NY 10461",
-     "confidence": "verified",
-     "contactSource": "prestigemgt.com (company's own site, contact page)",
-     "lapsed": false,
-     "portfolio": 25,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.6849,
-     -73.7849
-    ]
-   },
-   {
     "bin": "2015735",
     "address": "2865 KINGSBRIDGE TERRACE",
     "borough": "Bronx",
@@ -2296,80 +2296,87 @@
     ]
    },
    {
-    "bin": "4534609",
-    "address": "35-06 LEAVITT STREET",
+    "bin": "4457744",
+    "address": "116-11 157 STREET",
     "borough": "Queens",
-    "block": "4960",
-    "lot": "7501",
-    "subCycle": "10B",
-    "deadline": "2028-02-21",
-    "monthsLeft": 15,
+    "block": "12235",
+    "lot": "2",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
     "signals": [
      {
       "kind": "NON_FILER",
-      "urgency": 2,
-      "monthsLeft": 15
-     },
-     {
-      "kind": "UNSAFE_PRIOR",
       "urgency": 3,
-      "monthsLeft": 15
+      "monthsLeft": 3
      },
      {
-      "kind": "SHED_NO_REPAIR",
-      "urgency": 4,
-      "monthsLeft": 15
+      "kind": "CHRONIC_NON_FILER",
+      "urgency": 2,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "ELEV_DUE",
+      "urgency": 2,
+      "monthsLeft": 3
      }
     ],
     "score": 6,
-    "lastStatus": "UNSAFE",
+    "lastStatus": "No Report Filed",
     "lastCycle": "9",
-    "lastFiling": "2023-02-21",
-    "priorQewi": "GGA STUDIOS, DPC",
-    "owner": "CPRE GROUP LLC",
-    "finesOwed": 125630,
+    "lastFiling": null,
+    "priorQewi": null,
+    "owner": null,
+    "finesOwed": 884750,
     "mgmtChange": null,
     "ownerChange": null,
-    "elevator": null,
+    "elevator": {
+     "devices": 1,
+     "cat1Missing": 0,
+     "cat1Overdue": 0,
+     "cat5Due": 1
+    },
     "shed": {
-     "state": "active",
-     "ageDays": 1362,
-     "since": "2023-03-14",
-     "until": "2027-01-20",
+     "state": "lapsed",
+     "ageDays": 1758,
+     "since": "2022-02-11",
+     "until": "2026-05-07",
      "type": "Sidewalk Shed",
-     "who": "MC SUPERSTRUCTURE INC",
+     "who": "ANDAMIO SCAFFOLDING LLC",
      "longStanding": true
     },
     "filing": null,
     "height": null,
     "occupied": false,
-    "payingForNothing": true,
-    "ecbBalance": 5525,
+    "payingForNothing": false,
+    "ecbBalance": 45100,
     "freshHaz": {
-     "daysAgo": 51,
+     "daysAgo": 16,
      "hazardous": false,
      "severity": "CLASS - 2",
-     "desc": "PEDESTRIAN PROTECTION DOES NOT MEET CODE SPECIFICATION. OBSERVED THE FOLLOWING DAMAGED/ROTTED MUDSILL ON SIDEDWALK SHED AT EXPOSURE 1. REMEDY: COMPLY"
+     "desc": "ATI OBSERVED: A 8-STORY EXISTING BUILDING AND NO CONSTRUCTION ACTIVITIES.TCE-SH IN PLACE AT EXPO # 1-3.UPON REVIEWING DEPARTMENT RECORD (BIS/DOB NOW)"
     },
-    "nextHearing": "2026-12-22",
+    "nextHearing": "2027-01-06",
     "urgencyScore": 18,
-    "zip": "11354",
+    "zip": "11434",
     "multifamily": true,
     "agent": {
-     "company": "CAPITAL HOME REALTY, INC.",
+     "company": "PRESTIGE MANAGEMENT INC.",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "37-01 MAIN ST, STE 31, Flushing NY 11354",
+     "address": "1776 EASTCHESTER RD., 210, BRONX NY 10461",
+     "confidence": "verified",
+     "contactSource": "prestigemgt.com (company's own site, contact page)",
      "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
+     "portfolio": 25,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7647,
-     -73.8293
+     40.6849,
+     -73.7849
     ]
    },
    {
@@ -2459,6 +2466,83 @@
     "ll": [
      40.8331,
      -73.8767
+    ]
+   },
+   {
+    "bin": "4534609",
+    "address": "35-06 LEAVITT STREET",
+    "borough": "Queens",
+    "block": "4960",
+    "lot": "7501",
+    "subCycle": "10B",
+    "deadline": "2028-02-21",
+    "monthsLeft": 15,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 2,
+      "monthsLeft": 15
+     },
+     {
+      "kind": "UNSAFE_PRIOR",
+      "urgency": 3,
+      "monthsLeft": 15
+     },
+     {
+      "kind": "SHED_NO_REPAIR",
+      "urgency": 4,
+      "monthsLeft": 15
+     }
+    ],
+    "score": 6,
+    "lastStatus": "UNSAFE",
+    "lastCycle": "9",
+    "lastFiling": "2023-02-21",
+    "priorQewi": "GGA STUDIOS, DPC",
+    "owner": "CPRE GROUP LLC",
+    "finesOwed": 125630,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 1362,
+     "since": "2023-03-14",
+     "until": "2027-01-20",
+     "type": "Sidewalk Shed",
+     "who": "MC SUPERSTRUCTURE INC",
+     "longStanding": true
+    },
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": true,
+    "ecbBalance": 5525,
+    "freshHaz": {
+     "daysAgo": 51,
+     "hazardous": false,
+     "severity": "CLASS - 2",
+     "desc": "PEDESTRIAN PROTECTION DOES NOT MEET CODE SPECIFICATION. OBSERVED THE FOLLOWING DAMAGED/ROTTED MUDSILL ON SIDEDWALK SHED AT EXPOSURE 1. REMEDY: COMPLY"
+    },
+    "nextHearing": "2026-12-22",
+    "urgencyScore": 18,
+    "zip": "11354",
+    "multifamily": true,
+    "agent": {
+     "company": "CAPITAL HOME REALTY, INC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "37-01 MAIN ST, STE 31, Flushing NY 11354",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7647,
+     -73.8293
     ]
    },
    {
@@ -3260,80 +3344,6 @@
     ]
    },
    {
-    "bin": "4445257",
-    "address": "102-00 SHORE FRONT PARKWAY",
-    "borough": "Queens",
-    "block": "16175",
-    "lot": "1",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "UNSAFE_PRIOR",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SHED_NO_REPAIR",
-      "urgency": 4,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "UNSAFE",
-    "lastCycle": "9",
-    "lastFiling": "2025-12-15",
-    "priorQewi": "MERRITT ENGINEERING CONSULTANT. DPC",
-    "owner": "DAYTON TOWERS INC.",
-    "finesOwed": 118980,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": {
-     "state": "active",
-     "ageDays": 1761,
-     "since": "2022-02-08",
-     "until": "2026-12-21",
-     "type": "Sidewalk Shed",
-     "who": "XINOS CONSTRUCTION CORP",
-     "longStanding": true
-    },
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": true,
-    "ecbBalance": 23550,
-    "freshHaz": null,
-    "nextHearing": "2027-03-30",
-    "urgencyScore": 17,
-    "zip": "11694",
-    "multifamily": true,
-    "agent": {
-     "company": "METRO MANAGEMENT DEVELOPMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "8000 SHORE FRONT PWKY, Rockaway Park NY 11694",
-     "confidence": "verified",
-     "contactSource": "metromanagement.com",
-     "lapsed": false,
-     "portfolio": 16,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.5826,
-     -73.824
-    ]
-   },
-   {
     "bin": "2008269",
     "address": "2025 WALTON AVENUE",
     "borough": "Bronx",
@@ -3412,11 +3422,11 @@
     ]
    },
    {
-    "bin": "4457745",
-    "address": "116-31 157 STREET",
+    "bin": "4445257",
+    "address": "102-00 SHORE FRONT PARKWAY",
     "borough": "Queens",
-    "block": "12235",
-    "lot": "2",
+    "block": "16175",
+    "lot": "1",
     "subCycle": "10A",
     "deadline": "2027-02-21",
     "monthsLeft": 3,
@@ -3427,72 +3437,62 @@
       "monthsLeft": 3
      },
      {
-      "kind": "CHRONIC_NON_FILER",
-      "urgency": 2,
+      "kind": "UNSAFE_PRIOR",
+      "urgency": 3,
       "monthsLeft": 3
      },
      {
-      "kind": "ELEV_DUE",
-      "urgency": 2,
+      "kind": "SHED_NO_REPAIR",
+      "urgency": 4,
       "monthsLeft": 3
      }
     ],
-    "score": 6,
-    "lastStatus": "No Report Filed",
+    "score": 7,
+    "lastStatus": "UNSAFE",
     "lastCycle": "9",
-    "lastFiling": null,
-    "priorQewi": null,
-    "owner": null,
-    "finesOwed": 531100,
+    "lastFiling": "2025-12-15",
+    "priorQewi": "MERRITT ENGINEERING CONSULTANT. DPC",
+    "owner": "DAYTON TOWERS INC.",
+    "finesOwed": 118980,
     "mgmtChange": null,
     "ownerChange": null,
-    "elevator": {
-     "devices": 1,
-     "cat1Missing": 0,
-     "cat1Overdue": 0,
-     "cat5Due": 1
-    },
+    "elevator": null,
     "shed": {
-     "state": "lapsed",
-     "ageDays": 1758,
-     "since": "2022-02-11",
-     "until": "2025-01-30",
+     "state": "active",
+     "ageDays": 1761,
+     "since": "2022-02-08",
+     "until": "2026-12-21",
      "type": "Sidewalk Shed",
-     "who": "ANDAMIO SCAFFOLDING LLC",
+     "who": "XINOS CONSTRUCTION CORP",
      "longStanding": true
     },
     "filing": null,
     "height": null,
     "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 42560,
-    "freshHaz": {
-     "daysAgo": 16,
-     "hazardous": false,
-     "severity": "CLASS - 2",
-     "desc": "ATI OBSERVED:A 8-STORY EXISTING BUILDING AND NO CONSTRUCTION ACTIVITIES.TCE-SH IN PLACE AT EXPO # 1-2.UPON REVIEWING DEPARTMENT RECORD (BIS/DOB NOW) I"
-    },
-    "nextHearing": "2027-01-06",
+    "payingForNothing": true,
+    "ecbBalance": 23550,
+    "freshHaz": null,
+    "nextHearing": "2027-03-30",
     "urgencyScore": 17,
-    "zip": "11434",
+    "zip": "11694",
     "multifamily": true,
     "agent": {
-     "company": "PRESTIGE MANAGEMENT INC",
+     "company": "METRO MANAGEMENT DEVELOPMENT",
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
-     "address": "1776 EASTCHESTER RD., 210, BRONX NY 10461",
+     "address": "8000 SHORE FRONT PWKY, Rockaway Park NY 11694",
      "confidence": "verified",
-     "contactSource": "prestigemgt.com (company's own site, contact page)",
+     "contactSource": "metromanagement.com",
      "lapsed": false,
-     "portfolio": 13,
+     "portfolio": 16,
      "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.6849,
-     -73.7849
+     40.5826,
+     -73.824
     ]
    },
    {
@@ -3581,10 +3581,10 @@
     ]
    },
    {
-    "bin": "4075092",
-    "address": "99-06 67 ROAD",
+    "bin": "4457745",
+    "address": "116-31 157 STREET",
     "borough": "Queens",
-    "block": "3169",
+    "block": "12235",
     "lot": "2",
     "subCycle": "10A",
     "deadline": "2027-02-21",
@@ -3599,6 +3599,11 @@
       "kind": "CHRONIC_NON_FILER",
       "urgency": 2,
       "monthsLeft": 3
+     },
+     {
+      "kind": "ELEV_DUE",
+      "urgency": 2,
+      "monthsLeft": 3
      }
     ],
     "score": 6,
@@ -3607,41 +3612,56 @@
     "lastFiling": null,
     "priorQewi": null,
     "owner": null,
-    "finesOwed": 189000,
+    "finesOwed": 531100,
     "mgmtChange": null,
     "ownerChange": null,
-    "elevator": null,
-    "shed": null,
+    "elevator": {
+     "devices": 1,
+     "cat1Missing": 0,
+     "cat1Overdue": 0,
+     "cat5Due": 1
+    },
+    "shed": {
+     "state": "lapsed",
+     "ageDays": 1758,
+     "since": "2022-02-11",
+     "until": "2025-01-30",
+     "type": "Sidewalk Shed",
+     "who": "ANDAMIO SCAFFOLDING LLC",
+     "longStanding": true
+    },
     "filing": null,
     "height": null,
     "occupied": false,
     "payingForNothing": false,
-    "ecbBalance": 63155,
+    "ecbBalance": 42560,
     "freshHaz": {
-     "daysAgo": 43,
-     "hazardous": true,
-     "severity": "CLASS - 1",
-     "desc": "NO DOOR LOCK MONITORING INSTALLED IN THIS CONTROLLER AS MANDATED BY 3.10.12 OF APPENDIX K3 OF THE 2014 NYCBC. THIS IS A CONTROLLER FEATURE WHICH ENSUR"
+     "daysAgo": 16,
+     "hazardous": false,
+     "severity": "CLASS - 2",
+     "desc": "ATI OBSERVED:A 8-STORY EXISTING BUILDING AND NO CONSTRUCTION ACTIVITIES.TCE-SH IN PLACE AT EXPO # 1-2.UPON REVIEWING DEPARTMENT RECORD (BIS/DOB NOW) I"
     },
-    "nextHearing": "2026-12-29",
+    "nextHearing": "2027-01-06",
     "urgencyScore": 17,
-    "zip": "11375",
+    "zip": "11434",
     "multifamily": true,
     "agent": {
-     "company": "AUSTIN ESTATES LLC",
+     "company": "PRESTIGE MANAGEMENT INC",
      "role": "Managing agent (HPD registration)",
-     "regEnd": "2025-09-01",
-     "address": "1315 48 STREET, Brooklyn NY 11219",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
+     "regEnd": "2027-09-01",
+     "address": "1776 EASTCHESTER RD., 210, BRONX NY 10461",
+     "confidence": "verified",
+     "contactSource": "prestigemgt.com (company's own site, contact page)",
+     "lapsed": false,
+     "portfolio": 13,
+     "contactKnown": true,
      "namedContact": true
     },
     "isNew": false,
     "fresh": [],
     "ll": [
-     40.7239,
-     -73.854
+     40.6849,
+     -73.7849
     ]
    },
    {
@@ -3716,6 +3736,144 @@
     "ll": [
      40.8244,
      -73.8758
+    ]
+   },
+   {
+    "bin": "4075092",
+    "address": "99-06 67 ROAD",
+    "borough": "Queens",
+    "block": "3169",
+    "lot": "2",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "CHRONIC_NON_FILER",
+      "urgency": 2,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 6,
+    "lastStatus": "No Report Filed",
+    "lastCycle": "9",
+    "lastFiling": null,
+    "priorQewi": null,
+    "owner": null,
+    "finesOwed": 189000,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": null,
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": false,
+    "ecbBalance": 63155,
+    "freshHaz": {
+     "daysAgo": 43,
+     "hazardous": true,
+     "severity": "CLASS - 1",
+     "desc": "NO DOOR LOCK MONITORING INSTALLED IN THIS CONTROLLER AS MANDATED BY 3.10.12 OF APPENDIX K3 OF THE 2014 NYCBC. THIS IS A CONTROLLER FEATURE WHICH ENSUR"
+    },
+    "nextHearing": "2026-12-29",
+    "urgencyScore": 17,
+    "zip": "11375",
+    "multifamily": true,
+    "agent": {
+     "company": "AUSTIN ESTATES LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2025-09-01",
+     "address": "1315 48 STREET, Brooklyn NY 11219",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.7239,
+     -73.854
+    ]
+   },
+   {
+    "bin": "2012658",
+    "address": "700 OAKLAND PLACE",
+    "borough": "Bronx",
+    "block": "3095",
+    "lot": "7",
+    "subCycle": "10A",
+    "deadline": "2027-02-21",
+    "monthsLeft": 3,
+    "signals": [
+     {
+      "kind": "NON_FILER",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "UNSAFE_PRIOR",
+      "urgency": 3,
+      "monthsLeft": 3
+     },
+     {
+      "kind": "SHED_NO_REPAIR",
+      "urgency": 4,
+      "monthsLeft": 3
+     }
+    ],
+    "score": 7,
+    "lastStatus": "UNSAFE",
+    "lastCycle": "9",
+    "lastFiling": "2026-01-09",
+    "priorQewi": "ARTHUR KAHANE ARCHITECT, PC",
+    "owner": "VENTURE NY PROPERTY MANAGEMENT",
+    "finesOwed": 200200,
+    "mgmtChange": null,
+    "ownerChange": null,
+    "elevator": null,
+    "shed": {
+     "state": "active",
+     "ageDays": 1564,
+     "since": "2022-08-24",
+     "until": "2027-01-05",
+     "type": "Sidewalk Shed",
+     "who": "RELIABLE ENTERPRISES INC",
+     "longStanding": true
+    },
+    "filing": null,
+    "height": null,
+    "occupied": false,
+    "payingForNothing": true,
+    "ecbBalance": 32500,
+    "freshHaz": null,
+    "nextHearing": null,
+    "urgencyScore": 17,
+    "zip": "10457",
+    "multifamily": true,
+    "agent": {
+     "company": "VENTURE NY PROPERTY MANAGEMENT LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "43-10 11TH STREET, Long Island Cit NY 11101",
+     "confidence": "verified",
+     "contactSource": "vnypm.com",
+     "lapsed": false,
+     "portfolio": 6,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "isNew": false,
+    "fresh": [],
+    "ll": [
+     40.8471,
+     -73.8893
     ]
    },
    {
@@ -3798,80 +3956,6 @@
     "ll": [
      40.7094,
      -73.7984
-    ]
-   },
-   {
-    "bin": "2012658",
-    "address": "700 OAKLAND PLACE",
-    "borough": "Bronx",
-    "block": "3095",
-    "lot": "7",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "UNSAFE_PRIOR",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "SHED_NO_REPAIR",
-      "urgency": 4,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "UNSAFE",
-    "lastCycle": "9",
-    "lastFiling": "2026-01-09",
-    "priorQewi": "ARTHUR KAHANE ARCHITECT, PC",
-    "owner": "VENTURE NY PROPERTY MANAGEMENT",
-    "finesOwed": 200200,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": {
-     "state": "active",
-     "ageDays": 1564,
-     "since": "2022-08-24",
-     "until": "2027-01-05",
-     "type": "Sidewalk Shed",
-     "who": "RELIABLE ENTERPRISES INC",
-     "longStanding": true
-    },
-    "filing": null,
-    "height": null,
-    "occupied": false,
-    "payingForNothing": true,
-    "ecbBalance": 32500,
-    "freshHaz": null,
-    "nextHearing": null,
-    "urgencyScore": 17,
-    "zip": "10457",
-    "multifamily": true,
-    "agent": {
-     "company": "VENTURE NY PROPERTY MANAGEMENT LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "43-10 11TH STREET, Long Island Cit NY 11101",
-     "confidence": "verified",
-     "contactSource": "vnypm.com",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.8471,
-     -73.8893
     ]
    },
    {
@@ -4943,83 +5027,6 @@
     "ll": [
      40.705,
      -73.8241
-    ]
-   },
-   {
-    "bin": "4065248",
-    "address": "86-05 60 ROAD",
-    "borough": "Queens",
-    "block": "2874",
-    "lot": "55",
-    "subCycle": "10A",
-    "deadline": "2027-02-21",
-    "monthsLeft": 3,
-    "signals": [
-     {
-      "kind": "NON_FILER",
-      "urgency": 3,
-      "monthsLeft": 3
-     },
-     {
-      "kind": "UNSAFE_PRIOR",
-      "urgency": 3,
-      "monthsLeft": 3
-     }
-    ],
-    "score": 7,
-    "lastStatus": "UNSAFE",
-    "lastCycle": "9",
-    "lastFiling": "2021-10-01",
-    "priorQewi": "CATALDO ENGINEERING, P.C.",
-    "owner": "Karen Garden Apt Corp.",
-    "finesOwed": 660110,
-    "mgmtChange": null,
-    "ownerChange": null,
-    "elevator": null,
-    "shed": {
-     "state": "lapsed",
-     "ageDays": 2797,
-     "since": "2019-04-09",
-     "until": "2020-12-31",
-     "type": "Sidewalk Shed",
-     "who": "BILLY ENTERPRISES INC",
-     "longStanding": true
-    },
-    "filing": {
-     "filed": "2026-09-24",
-     "daysSince": 72,
-     "status": "Approved",
-     "permitted": false,
-     "stalled": false,
-     "cost": null,
-     "who": "COWLEY ENGINEERING, PC"
-    },
-    "height": null,
-    "occupied": false,
-    "payingForNothing": false,
-    "ecbBalance": 87323,
-    "freshHaz": null,
-    "nextHearing": "2027-01-04",
-    "urgencyScore": 16,
-    "zip": "11373",
-    "multifamily": true,
-    "agent": {
-     "company": "Total Management NYC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "2493 Arthur Ave, Bronx NY 10458",
-     "confidence": "verified",
-     "contactSource": "totalmanagement.nyc",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "isNew": false,
-    "fresh": [],
-    "ll": [
-     40.7304,
-     -73.8729
     ]
    },
    {
@@ -57110,26 +57117,6 @@
    "isNew": false
   },
   {
-   "id": "20261027027",
-   "kind": "SOLICITATION",
-   "agency": "Environmental Protection",
-   "title": "82627B0010-BEPA: GI-CONS-7: Installation of Green Infrastructure at Various NYC Parks in Queens and The Bronx",
-   "category": "Construction/Construction Services",
-   "method": "Competitive Sealed Bids",
-   "date": "2026-11-04",
-   "dueDate": "2026-12-08T10:00:00.000",
-   "daysLeft": 2,
-   "epin": "82627B0010",
-   "submitTo": null,
-   "scope": "The Department continues to implement an extensive system of GI practices at various NYC Parks in Queens and The Bronx to be built over the next several years to capture and manage stormwater runoff from impervious surfaces. These practices include but are not limited to bioretention systems, permea",
-   "contact": {
-    "name": null,
-    "phone": null,
-    "email": null
-   },
-   "isNew": false
-  },
-  {
    "id": "20260929029",
    "kind": "SOLICITATION",
    "agency": "Environmental Protection",
@@ -57146,6 +57133,26 @@
     "name": "Ping Zhi Chan",
     "phone": "(000) 000-0000",
     "email": "pzchan@dep.nyc.gov"
+   },
+   "isNew": false
+  },
+  {
+   "id": "20261027027",
+   "kind": "SOLICITATION",
+   "agency": "Environmental Protection",
+   "title": "82627B0010-BEPA: GI-CONS-7: Installation of Green Infrastructure at Various NYC Parks in Queens and The Bronx",
+   "category": "Construction/Construction Services",
+   "method": "Competitive Sealed Bids",
+   "date": "2026-11-04",
+   "dueDate": "2026-12-08T10:00:00.000",
+   "daysLeft": 2,
+   "epin": "82627B0010",
+   "submitTo": null,
+   "scope": "The Department continues to implement an extensive system of GI practices at various NYC Parks in Queens and The Bronx to be built over the next several years to capture and manage stormwater runoff from impervious surfaces. These practices include but are not limited to bioretention systems, permea",
+   "contact": {
+    "name": null,
+    "phone": null,
+    "email": null
    },
    "isNew": false
   },
@@ -57330,46 +57337,6 @@
    "isNew": true
   },
   {
-   "id": "20261027028",
-   "kind": "SOLICITATION",
-   "agency": "Environmental Protection",
-   "title": "82627B0013-BEPA: GI-CONS-9: Installation of green infrastructure along North and South Conduit in Queens",
-   "category": "Construction/Construction Services",
-   "method": "Competitive Sealed Bids",
-   "date": "2026-11-04",
-   "dueDate": "2026-12-10T10:00:00.000",
-   "daysLeft": 4,
-   "epin": "82627B0013",
-   "submitTo": null,
-   "scope": "The Department continues to implement an extensive system of GI practices at various NYC Parks in Queens to be built over the next several years to capture and manage stormwater runoff from impervious surfaces. These practices include but are not limited to bioretention systems, permeable pavement, ",
-   "contact": {
-    "name": null,
-    "phone": null,
-    "email": null
-   },
-   "isNew": false
-  },
-  {
-   "id": "20261023014",
-   "kind": "SOLICITATION",
-   "agency": "Housing Authority",
-   "title": "SMD Services IDIQ Contract for MAINTENANCE, SERVICE AND REPAIR OF EMERGENCY BACK-UP GENERATORS, AT VARIOUS NYCHA DEVELOPMENTS, CITYWIDE",
-   "category": "Construction/Construction Services",
-   "method": "Competitive Sealed Bids",
-   "date": "2026-11-06",
-   "dueDate": "2026-12-10T10:00:00.000",
-   "daysLeft": 4,
-   "epin": "528491",
-   "submitTo": "90 Church Street, New York, NY 10007",
-   "scope": "Contract Term: 3 years from the award date on NYCHA's Purchase Order. NYCHA, in its sole discretion, shall have the option to extend the term of this contract for up to two years. This is a re-bid of RFQ 525302. Labor Law 220i Public Work Registration Certificate/Certification: Pursuant to Article 8",
-   "contact": {
-    "name": "Frank Giammarino",
-    "phone": "(212) 306-4531",
-    "email": "frank.giammarino@nycha.nyc.gov"
-   },
-   "isNew": false
-  },
-  {
    "id": "20261106026",
    "kind": "SOLICITATION",
    "agency": "Environmental Protection",
@@ -57406,6 +57373,46 @@
     "name": "Ping Zhi Chan",
     "phone": "(000) 000-0000",
     "email": "pzchan@dep.nyc.gov"
+   },
+   "isNew": false
+  },
+  {
+   "id": "20261027028",
+   "kind": "SOLICITATION",
+   "agency": "Environmental Protection",
+   "title": "82627B0013-BEPA: GI-CONS-9: Installation of green infrastructure along North and South Conduit in Queens",
+   "category": "Construction/Construction Services",
+   "method": "Competitive Sealed Bids",
+   "date": "2026-11-04",
+   "dueDate": "2026-12-10T10:00:00.000",
+   "daysLeft": 4,
+   "epin": "82627B0013",
+   "submitTo": null,
+   "scope": "The Department continues to implement an extensive system of GI practices at various NYC Parks in Queens to be built over the next several years to capture and manage stormwater runoff from impervious surfaces. These practices include but are not limited to bioretention systems, permeable pavement, ",
+   "contact": {
+    "name": null,
+    "phone": null,
+    "email": null
+   },
+   "isNew": false
+  },
+  {
+   "id": "20261023014",
+   "kind": "SOLICITATION",
+   "agency": "Housing Authority",
+   "title": "SMD Services IDIQ Contract for MAINTENANCE, SERVICE AND REPAIR OF EMERGENCY BACK-UP GENERATORS, AT VARIOUS NYCHA DEVELOPMENTS, CITYWIDE",
+   "category": "Construction/Construction Services",
+   "method": "Competitive Sealed Bids",
+   "date": "2026-11-06",
+   "dueDate": "2026-12-10T10:00:00.000",
+   "daysLeft": 4,
+   "epin": "528491",
+   "submitTo": "90 Church Street, New York, NY 10007",
+   "scope": "Contract Term: 3 years from the award date on NYCHA's Purchase Order. NYCHA, in its sole discretion, shall have the option to extend the term of this contract for up to two years. This is a re-bid of RFQ 525302. Labor Law 220i Public Work Registration Certificate/Certification: Pursuant to Article 8",
+   "contact": {
+    "name": "Frank Giammarino",
+    "phone": "(212) 306-4531",
+    "email": "frank.giammarino@nycha.nyc.gov"
    },
    "isNew": false
   },
@@ -57550,26 +57557,6 @@
    "isNew": true
   },
   {
-   "id": "20261123021",
-   "kind": "INTENT",
-   "agency": "Citywide Administrative Services",
-   "title": "NAE Appraisal Service-SVS Option 2",
-   "category": "Services (other than human services)",
-   "method": "Negotiated Acquisition",
-   "date": "2026-12-01",
-   "dueDate": "2026-12-10T23:59:00.000",
-   "daysLeft": 4,
-   "epin": "85627N0004",
-   "submitTo": "1 Centre Street, New York, NY 10007",
-   "scope": "Pursuant to Section 3-04(b)(2)(iii) of the Procurement Policy Board Rules, the Department of Citywide Administrative Services intends to enter into a negotiated acquisition extension contract with Smith Valuation Services Inc Standard Valuation Services for Appraisal Services. The contract term is f",
-   "contact": {
-    "name": "Florence Mai",
-    "phone": "(212) 386-0470",
-    "email": "fmai@dcas.nyc.gov"
-   },
-   "isNew": true
-  },
-  {
    "id": "20261123020",
    "kind": "INTENT",
    "agency": "Citywide Administrative Services",
@@ -57580,6 +57567,26 @@
    "dueDate": "2026-12-10T23:59:00.000",
    "daysLeft": 4,
    "epin": "85627N0003",
+   "submitTo": "1 Centre Street, New York, NY 10007",
+   "scope": "Pursuant to Section 3-04(b)(2)(iii) of the Procurement Policy Board Rules, the Department of Citywide Administrative Services intends to enter into a negotiated acquisition extension contract with Smith Valuation Services Inc Standard Valuation Services for Appraisal Services. The contract term is f",
+   "contact": {
+    "name": "Florence Mai",
+    "phone": "(212) 386-0470",
+    "email": "fmai@dcas.nyc.gov"
+   },
+   "isNew": true
+  },
+  {
+   "id": "20261123021",
+   "kind": "INTENT",
+   "agency": "Citywide Administrative Services",
+   "title": "NAE Appraisal Service-SVS Option 2",
+   "category": "Services (other than human services)",
+   "method": "Negotiated Acquisition",
+   "date": "2026-12-01",
+   "dueDate": "2026-12-10T23:59:00.000",
+   "daysLeft": 4,
+   "epin": "85627N0004",
    "submitTo": "1 Centre Street, New York, NY 10007",
    "scope": "Pursuant to Section 3-04(b)(2)(iii) of the Procurement Policy Board Rules, the Department of Citywide Administrative Services intends to enter into a negotiated acquisition extension contract with Smith Valuation Services Inc Standard Valuation Services for Appraisal Services. The contract term is f",
    "contact": {
@@ -57810,26 +57817,6 @@
    "isNew": false
   },
   {
-   "id": "20261014040",
-   "kind": "SOLICITATION",
-   "agency": "Environmental Protection",
-   "title": "82626B0054-BEDC-PS-318 Reconstruction of Paerdegat Pumping Station",
-   "category": "Construction Related Services",
-   "method": "Competitive Sealed Bids/Pre-Qualified List",
-   "date": "2026-10-21",
-   "dueDate": "2026-12-16T10:00:00.000",
-   "daysLeft": 8,
-   "epin": "82626B0054",
-   "submitTo": null,
-   "scope": "PS-318: Reconstruction of Paerdegat Pumping Station Paerdegat pumping station is located in Brooklyn, New York at 6002 Flatlands Ave, Brooklyn, New York that flows to the Coney Island Wastewater Resource Recovery Facility. The Pumping Station was constructed in 1932 with an upgrade completed in 1995",
-   "contact": {
-    "name": null,
-    "phone": null,
-    "email": null
-   },
-   "isNew": false
-  },
-  {
    "id": "20261104019",
    "kind": "SOLICITATION",
    "agency": "Environmental Protection",
@@ -57842,6 +57829,26 @@
    "epin": "82627B0019",
    "submitTo": null,
    "scope": "This Competitive Sealed Bid ('RFx') is being released through PASSPort, New York City's online procurement portal. Responses to this RFx should be submitted via PASSPort. To access the solicitation, vendors should visit the PASSPort Public Portal Navigator at https://passport.cityofnewyork.us/page.a",
+   "contact": {
+    "name": null,
+    "phone": null,
+    "email": null
+   },
+   "isNew": false
+  },
+  {
+   "id": "20261014040",
+   "kind": "SOLICITATION",
+   "agency": "Environmental Protection",
+   "title": "82626B0054-BEDC-PS-318 Reconstruction of Paerdegat Pumping Station",
+   "category": "Construction Related Services",
+   "method": "Competitive Sealed Bids/Pre-Qualified List",
+   "date": "2026-10-21",
+   "dueDate": "2026-12-16T10:00:00.000",
+   "daysLeft": 8,
+   "epin": "82626B0054",
+   "submitTo": null,
+   "scope": "PS-318: Reconstruction of Paerdegat Pumping Station Paerdegat pumping station is located in Brooklyn, New York at 6002 Flatlands Ave, Brooklyn, New York that flows to the Coney Island Wastewater Resource Recovery Facility. The Pumping Station was constructed in 1932 with an upgrade completed in 1995",
    "contact": {
     "name": null,
     "phone": null,
@@ -57950,26 +57957,6 @@
    "isNew": false
   },
   {
-   "id": "20260810055",
-   "kind": "SOLICITATION",
-   "agency": "Citywide Administrative Services",
-   "title": "Bid Extension: RFP Civil Service Examination",
-   "category": "Services (other than human services)",
-   "method": "Competitive Sealed Proposals",
-   "date": "2026-08-17",
-   "dueDate": "2026-12-16T14:00:00.000",
-   "daysLeft": 8,
-   "epin": "85625P0005",
-   "submitTo": "1 CENTRE STREET",
-   "scope": "The Department of Citywide Administrative Services is seeking qualified vendors to provide the basis for examination development or a change in title classification action, as well as develop and score the examinations. HC/Exams is seeking consultants to administer civil service exams and develop st",
-   "contact": {
-    "name": "Florence Mai",
-    "phone": "(212) 386-0470",
-    "email": "fmai@dcas.nyc.gov"
-   },
-   "isNew": false
-  },
-  {
    "id": "20261116019",
    "kind": "SOLICITATION",
    "agency": "Design and Construction",
@@ -57986,6 +57973,26 @@
     "name": "Karen General",
     "phone": "(718) 391-2410",
     "email": "csb_projectinquiries@ddc.nyc.gov"
+   },
+   "isNew": false
+  },
+  {
+   "id": "20260810055",
+   "kind": "SOLICITATION",
+   "agency": "Citywide Administrative Services",
+   "title": "Bid Extension: RFP Civil Service Examination",
+   "category": "Services (other than human services)",
+   "method": "Competitive Sealed Proposals",
+   "date": "2026-08-17",
+   "dueDate": "2026-12-16T14:00:00.000",
+   "daysLeft": 8,
+   "epin": "85625P0005",
+   "submitTo": "1 CENTRE STREET",
+   "scope": "The Department of Citywide Administrative Services is seeking qualified vendors to provide the basis for examination development or a change in title classification action, as well as develop and score the examinations. HC/Exams is seeking consultants to administer civil service exams and develop st",
+   "contact": {
+    "name": "Florence Mai",
+    "phone": "(212) 386-0470",
+    "email": "fmai@dcas.nyc.gov"
    },
    "isNew": false
   },
@@ -58530,26 +58537,6 @@
    "isNew": false
   },
   {
-   "id": "20261021030",
-   "kind": "SOLICITATION",
-   "agency": "Citywide Administrative Services",
-   "title": "Bid Extension: 85727B0004-Citywide Moving Services",
-   "category": "Services (other than human services)",
-   "method": "Competitive Sealed Bids",
-   "date": "2026-10-28",
-   "dueDate": "2027-01-06T14:00:00.000",
-   "daysLeft": 23,
-   "epin": "85727B0004",
-   "submitTo": "N/A",
-   "scope": "The Department of Citywide Administrative Services ('DCAS'), on behalf of the City of New York (the 'City'), is soliciting bids from qualified contractors who are able to provide Citywide Moving Services. Please submit your proposals by both acknowledging the receipt of the RFx in the Acknowledgemen",
-   "contact": {
-    "name": "Crystal Warner",
-    "phone": "(000) 000-0000",
-    "email": "crystalwarner@dcas.nyc.gov"
-   },
-   "isNew": false
-  },
-  {
    "id": "20261116018",
    "kind": "SOLICITATION",
    "agency": "Transportation",
@@ -58566,6 +58553,26 @@
     "name": null,
     "phone": null,
     "email": null
+   },
+   "isNew": false
+  },
+  {
+   "id": "20261021030",
+   "kind": "SOLICITATION",
+   "agency": "Citywide Administrative Services",
+   "title": "Bid Extension: 85727B0004-Citywide Moving Services",
+   "category": "Services (other than human services)",
+   "method": "Competitive Sealed Bids",
+   "date": "2026-10-28",
+   "dueDate": "2027-01-06T14:00:00.000",
+   "daysLeft": 23,
+   "epin": "85727B0004",
+   "submitTo": "N/A",
+   "scope": "The Department of Citywide Administrative Services ('DCAS'), on behalf of the City of New York (the 'City'), is soliciting bids from qualified contractors who are able to provide Citywide Moving Services. Please submit your proposals by both acknowledging the receipt of the RFx in the Acknowledgemen",
+   "contact": {
+    "name": "Crystal Warner",
+    "phone": "(000) 000-0000",
+    "email": "crystalwarner@dcas.nyc.gov"
    },
    "isNew": false
   },
@@ -59290,26 +59297,6 @@
    "isNew": false
   },
   {
-   "id": "20250328002",
-   "kind": "SOLICITATION",
-   "agency": "Health and Mental Hygiene",
-   "title": "OPEN-ENDED ' JUSTICE INVOLVED SUPPORTIVE HOUSING (JISH)",
-   "category": "Human Services/Client Services",
-   "method": "Competitive Sealed Proposals/Pre-Qualified List",
-   "date": "2025-04-10",
-   "dueDate": "2034-12-29T23:59:00.000",
-   "daysLeft": 400,
-   "epin": "81622P0004",
-   "submitTo": "42-09 28th Street, 17th Floor, WS 17-89, Long Island City, NY 11101-4132",
-   "scope": "The New York City Department of Health and Mental Hygiene ('Health Department') continues to seek proposals for the Justice Involved Supportive Housing (Open-Ended) Request for Proposals (RFP) through the City's Procurement and Sourcing Solutions Portal ('PASSPort' system). This RFP is intended to p",
-   "contact": {
-    "name": "Richard Cheung",
-    "phone": "(347) 396-6658",
-    "email": "rfp@health.nyc.gov"
-   },
-   "isNew": false
-  },
-  {
    "id": "20241017006",
    "kind": "SOLICITATION",
    "agency": "Health and Mental Hygiene",
@@ -59350,6 +59337,26 @@
    "isNew": false
   },
   {
+   "id": "20250328002",
+   "kind": "SOLICITATION",
+   "agency": "Health and Mental Hygiene",
+   "title": "OPEN-ENDED ' JUSTICE INVOLVED SUPPORTIVE HOUSING (JISH)",
+   "category": "Human Services/Client Services",
+   "method": "Competitive Sealed Proposals/Pre-Qualified List",
+   "date": "2025-04-10",
+   "dueDate": "2034-12-29T23:59:00.000",
+   "daysLeft": 400,
+   "epin": "81622P0004",
+   "submitTo": "42-09 28th Street, 17th Floor, WS 17-89, Long Island City, NY 11101-4132",
+   "scope": "The New York City Department of Health and Mental Hygiene ('Health Department') continues to seek proposals for the Justice Involved Supportive Housing (Open-Ended) Request for Proposals (RFP) through the City's Procurement and Sourcing Solutions Portal ('PASSPort' system). This RFP is intended to p",
+   "contact": {
+    "name": "Richard Cheung",
+    "phone": "(347) 396-6658",
+    "email": "rfp@health.nyc.gov"
+   },
+   "isNew": false
+  },
+  {
    "id": "20260105018",
    "kind": "SOLICITATION",
    "agency": "Education",
@@ -59361,6 +59368,46 @@
    "daysLeft": 400,
    "epin": "B5929040",
    "submitTo": "65 Court Street, 12th Floor, Brooklyn NY 11201",
+   "scope": "Please note that bids are due via electronic mail to DCPSubmissions@schools.nyc.gov To download, please go to https://infohub.nyced.org/resources/vendors/open-doe-solicitations/request-for-bids. If you cannot download, send an e-mail to vendorhotline@schools.nyc.gov with the RFB number and title in ",
+   "contact": {
+    "name": "Vendor Hotline",
+    "phone": "(718) 935-2300",
+    "email": "vendorhotline@schools.nyc.gov"
+   },
+   "isNew": false
+  },
+  {
+   "id": "20250715004",
+   "kind": "SOLICITATION",
+   "agency": "Education",
+   "title": "Bid Extension: REQUIREMENTS CONTRACT FOR FRESH AND FROZEN BAKERY PRODUCTS DISTRIBUTION",
+   "category": "Goods and Services",
+   "method": "Competitive Sealed Bids",
+   "date": "2025-07-22",
+   "dueDate": "2039-09-09T16:00:00.000",
+   "daysLeft": 400,
+   "epin": "B5936040",
+   "submitTo": "65 Court Street, Room1201, Brooklyn, NY 11201",
+   "scope": "To download, please go to https://infohub.nyced.org/resources/vendors/open-doe-solicitations/request-for-bids. If you cannot download, send an e-mail to vendorhotline@schools.nyc.gov with the RFB number and title in the subject line. For all questions related to this RFB, please send an e-mail to FC",
+   "contact": {
+    "name": "Vendor Hotline",
+    "phone": "(718) 935-2300",
+    "email": "vendorhotline@schools.nyc.gov"
+   },
+   "isNew": false
+  },
+  {
+   "id": "20260413021",
+   "kind": "SOLICITATION",
+   "agency": "Education",
+   "title": "Bid Extension: Systems Integration Services",
+   "category": "Goods and Services",
+   "method": "Competitive Sealed Bids",
+   "date": "2026-04-20",
+   "dueDate": "2039-09-09T16:00:00.000",
+   "daysLeft": 400,
+   "epin": "B5953040",
+   "submitTo": "65 Court Street, 12th Floor, Room 1201, Brooklyn, NY 11201",
    "scope": "Please note that bids are due via electronic mail to DCPSubmissions@schools.nyc.gov To download, please go to https://infohub.nyced.org/resources/vendors/open-doe-solicitations/request-for-bids. If you cannot download, send an e-mail to vendorhotline@schools.nyc.gov with the RFB number and title in ",
    "contact": {
     "name": "Vendor Hotline",
@@ -59390,26 +59437,6 @@
    "isNew": false
   },
   {
-   "id": "20260413021",
-   "kind": "SOLICITATION",
-   "agency": "Education",
-   "title": "Bid Extension: Systems Integration Services",
-   "category": "Goods and Services",
-   "method": "Competitive Sealed Bids",
-   "date": "2026-04-20",
-   "dueDate": "2039-09-09T16:00:00.000",
-   "daysLeft": 400,
-   "epin": "B5953040",
-   "submitTo": "65 Court Street, 12th Floor, Room 1201, Brooklyn, NY 11201",
-   "scope": "Please note that bids are due via electronic mail to DCPSubmissions@schools.nyc.gov To download, please go to https://infohub.nyced.org/resources/vendors/open-doe-solicitations/request-for-bids. If you cannot download, send an e-mail to vendorhotline@schools.nyc.gov with the RFB number and title in ",
-   "contact": {
-    "name": "Vendor Hotline",
-    "phone": "(718) 935-2300",
-    "email": "vendorhotline@schools.nyc.gov"
-   },
-   "isNew": false
-  },
-  {
    "id": "20251001027",
    "kind": "SOLICITATION",
    "agency": "Education",
@@ -59422,26 +59449,6 @@
    "epin": "B5954040",
    "submitTo": "65 Court Street, Room 1201, Brooklyn, NY 11201",
    "scope": "Please note that bids are due via electronic mail to DCPSubmissions@schools.nyc.gov To download, please go to https://infohub.nyced.org/resources/vendors/open-doe-solicitations/request-for-bids. If you cannot download, send an e-mail to vendorhotline@schools.nyc.gov with the RFB number and title in ",
-   "contact": {
-    "name": "Vendor Hotline",
-    "phone": "(718) 935-2300",
-    "email": "vendorhotline@schools.nyc.gov"
-   },
-   "isNew": false
-  },
-  {
-   "id": "20250715004",
-   "kind": "SOLICITATION",
-   "agency": "Education",
-   "title": "Bid Extension: REQUIREMENTS CONTRACT FOR FRESH AND FROZEN BAKERY PRODUCTS DISTRIBUTION",
-   "category": "Goods and Services",
-   "method": "Competitive Sealed Bids",
-   "date": "2025-07-22",
-   "dueDate": "2039-09-09T16:00:00.000",
-   "daysLeft": 400,
-   "epin": "B5936040",
-   "submitTo": "65 Court Street, Room1201, Brooklyn, NY 11201",
-   "scope": "To download, please go to https://infohub.nyced.org/resources/vendors/open-doe-solicitations/request-for-bids. If you cannot download, send an e-mail to vendorhotline@schools.nyc.gov with the RFB number and title in the subject line. For all questions related to this RFB, please send an e-mail to FC",
    "contact": {
     "name": "Vendor Hotline",
     "phone": "(718) 935-2300",
@@ -69627,8 +69634,8 @@
  ],
  "gas": {
   "totals": {
-   "cited": 57679,
-   "open": 397
+   "cited": 57675,
+   "open": 398
   },
   "feed": [
    {
@@ -69672,39 +69679,6 @@
     }
    },
    {
-    "bin": "2002567",
-    "address": "1120 GRANT AVENUE",
-    "borough": "Bronx",
-    "zip": "10456",
-    "cd": 4,
-    "ll": [
-     40.8315,
-     -73.9162
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "1120 GRANT AVE LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "11435 JAMAICA AVE, Jamaica NY 11435",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3041982",
     "address": "1975 EASTERN PARKWAY",
     "borough": "Brooklyn",
@@ -69729,6 +69703,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "100 Irving, Freeport NY 11520",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2002567",
+    "address": "1120 GRANT AVENUE",
+    "borough": "Bronx",
+    "zip": "10456",
+    "cd": 4,
+    "ll": [
+     40.8315,
+     -73.9162
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "1120 GRANT AVE LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "11435 JAMAICA AVE, Jamaica NY 11435",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -69806,39 +69813,6 @@
     "isNew": false
    },
    {
-    "bin": "2028014",
-    "address": "1371 LELAND AVENUE",
-    "borough": "Bronx",
-    "zip": "10460",
-    "cd": 9,
-    "ll": [
-     40.8349,
-     -73.864
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "POWER OF ATTORNEY",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2020-11-01",
-     "address": "1371 LELAND AVENUE, BRONX NY 10460",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3035938",
     "address": "1253 ST MARKS AVENUE",
     "borough": "Brooklyn",
@@ -69863,6 +69837,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2026-09-01",
      "address": "2300 E Lincoln Highway, 700, Langhorne PA 19047",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2028014",
+    "address": "1371 LELAND AVENUE",
+    "borough": "Bronx",
+    "zip": "10460",
+    "cd": 9,
+    "ll": [
+     40.8349,
+     -73.864
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "POWER OF ATTORNEY",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2020-11-01",
+     "address": "1371 LELAND AVENUE, BRONX NY 10460",
      "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
@@ -69938,39 +69945,6 @@
     "isNew": false
    },
    {
-    "bin": "2116442",
-    "address": "1477 GRAND CONCOURSE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8405,
-     -73.9129
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "KRAUS MANAGEMENT INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "33-01 VERNON BLVD, LIC NY 11106",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3041092",
     "address": "420 CHAUNCEY STREET",
     "borough": "Brooklyn",
@@ -69997,6 +69971,39 @@
      "address": "294 SUMPTER STREET, BROOKLYN NY 11233",
      "lapsed": true,
      "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2116442",
+    "address": "1477 GRAND CONCOURSE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8405,
+     -73.9129
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "KRAUS MANAGEMENT INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "33-01 VERNON BLVD, LIC NY 11106",
+     "lapsed": false,
+     "portfolio": 6,
      "contactKnown": false,
      "namedContact": true
     },
@@ -70072,39 +70079,6 @@
     "isNew": false
    },
    {
-    "bin": "2015337",
-    "address": "2773 UNIVERSITY AVENUE",
-    "borough": "Bronx",
-    "zip": "10468",
-    "cd": 8,
-    "ll": [
-     40.8708,
-     -73.8995
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Samuel Moskovits",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "35 Sillman st, 4B, Brooklyn NY 11205",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3072252",
     "address": "94 CENTRAL AVENUE",
     "borough": "Brooklyn",
@@ -70129,6 +70103,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "1029 east 10th Street, Brooklyn NY 11230",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2015337",
+    "address": "2773 UNIVERSITY AVENUE",
+    "borough": "Bronx",
+    "zip": "10468",
+    "cd": 8,
+    "ll": [
+     40.8708,
+     -73.8995
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Samuel Moskovits",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "35 Sillman st, 4B, Brooklyn NY 11205",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -70211,39 +70218,6 @@
     }
    },
    {
-    "bin": "2028936",
-    "address": "2012 BENEDICT AVENUE",
-    "borough": "Bronx",
-    "zip": "10462",
-    "cd": 9,
-    "ll": [
-     40.8344,
-     -73.8572
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Selene Finance LP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "233 Long Beach Road, Island Park NY 11558",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3028969",
     "address": "509 PARK PLACE",
     "borough": "Brooklyn",
@@ -70268,6 +70242,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "490 E. 24th Street, Brooklyn NY 11230",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2028936",
+    "address": "2012 BENEDICT AVENUE",
+    "borough": "Bronx",
+    "zip": "10462",
+    "cd": 9,
+    "ll": [
+     40.8344,
+     -73.8572
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Selene Finance LP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "233 Long Beach Road, Island Park NY 11558",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -70345,39 +70352,6 @@
     "isNew": false
    },
    {
-    "bin": "2012196",
-    "address": "655 EAST  187 STREET",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8548,
-     -73.886
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MAJOR MANAGEMENT INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "31-10 37TH AVENUE, 301, lic NY 11101",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3037155",
     "address": "249 ROCHESTER AVENUE",
     "borough": "Brooklyn",
@@ -70402,6 +70376,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "74 Cornelia St, Brooklyn NY 11221",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2012196",
+    "address": "655 EAST  187 STREET",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8548,
+     -73.886
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MAJOR MANAGEMENT INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "31-10 37TH AVENUE, 301, lic NY 11101",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -70477,41 +70484,6 @@
     "isNew": false
    },
    {
-    "bin": "2013212",
-    "address": "2068 DALY AVENUE",
-    "borough": "Bronx",
-    "zip": "10460",
-    "cd": 6,
-    "ll": [
-     40.8438,
-     -73.8823
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "LEMLE & WOLFF INC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "5925 BROADWAY, Bronx NY 10463",
-     "confidence": "verified",
-     "contactSource": "lemlewolff.com",
-     "lapsed": false,
-     "portfolio": 7,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3039472",
     "address": "1530 EASTERN PARKWAY",
     "borough": "Brooklyn",
@@ -70548,6 +70520,41 @@
      "status": "Signed off",
      "signedOff": "2022-08-18"
     }
+   },
+   {
+    "bin": "2013212",
+    "address": "2068 DALY AVENUE",
+    "borough": "Bronx",
+    "zip": "10460",
+    "cd": 6,
+    "ll": [
+     40.8438,
+     -73.8823
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "LEMLE & WOLFF INC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "5925 BROADWAY, Bronx NY 10463",
+     "confidence": "verified",
+     "contactSource": "lemlewolff.com",
+     "lapsed": false,
+     "portfolio": 7,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
    },
    {
     "bin": "4064758",
@@ -70621,6 +70628,39 @@
     "isNew": false
    },
    {
+    "bin": "3039355",
+    "address": "1833 PARK PLACE",
+    "borough": "Brooklyn",
+    "zip": "11233",
+    "cd": 16,
+    "ll": [
+     40.6716,
+     -73.9165
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "BLUE ELM INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "36 ta, 301, Brooklyn NY 11205",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2026544",
     "address": "2133 GLEASON AVENUE",
     "borough": "Bronx",
@@ -70657,39 +70697,6 @@
      "status": "Pre-Filing",
      "signedOff": null
     }
-   },
-   {
-    "bin": "3039355",
-    "address": "1833 PARK PLACE",
-    "borough": "Brooklyn",
-    "zip": "11233",
-    "cd": 16,
-    "ll": [
-     40.6716,
-     -73.9165
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "BLUE ELM INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "36 ta, 301, Brooklyn NY 11205",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4048864",
@@ -70763,39 +70770,6 @@
     }
    },
    {
-    "bin": "2003097",
-    "address": "1300 SHAKESPEARE AVENUE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8398,
-     -73.9225
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "THE ESTATE OF NARENDRANAUTH RAMLAGAN",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2023-09-01",
-     "address": "1300 SHAKESPEARE AVE, Bronx NY 10452",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3036744",
     "address": "1308 STERLING PLACE",
     "borough": "Brooklyn",
@@ -70820,6 +70794,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2025-09-01",
      "address": "105-11 223 STREET, QUEENS VILLAGE NY 11429",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2003097",
+    "address": "1300 SHAKESPEARE AVENUE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8398,
+     -73.9225
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "THE ESTATE OF NARENDRANAUTH RAMLAGAN",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2023-09-01",
+     "address": "1300 SHAKESPEARE AVE, Bronx NY 10452",
      "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
@@ -70895,6 +70902,39 @@
     "isNew": false
    },
    {
+    "bin": "3414084",
+    "address": "2361 PACIFIC STREET",
+    "borough": "Brooklyn",
+    "zip": "11233",
+    "cd": 16,
+    "ll": [
+     40.6753,
+     -73.9071
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MHR MANAGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "43-55 11 STREET, Long Island NY 11101",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2100645",
     "address": "4991 HENRY HUDSON PARKWAY",
     "borough": "Bronx",
@@ -70933,39 +70973,6 @@
      "status": "Signed off",
      "signedOff": "2024-09-11"
     }
-   },
-   {
-    "bin": "3414084",
-    "address": "2361 PACIFIC STREET",
-    "borough": "Brooklyn",
-    "zip": "11233",
-    "cd": 16,
-    "ll": [
-     40.6753,
-     -73.9071
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MHR MANAGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "43-55 11 STREET, Long Island NY 11101",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4462712",
@@ -71034,39 +71041,6 @@
     "isNew": false
    },
    {
-    "bin": "2002488",
-    "address": "959 GRANT AVENUE",
-    "borough": "Bronx",
-    "zip": "10456",
-    "cd": 4,
-    "ll": [
-     40.8281,
-     -73.9182
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "PCG 959 GRANT LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "188 Pulaski, Brooklyn NY 11206",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3078335",
     "address": "515 WILSON AVENUE",
     "borough": "Brooklyn",
@@ -71103,6 +71077,39 @@
      "status": "Pre-Filing - Penalty Review",
      "signedOff": null
     }
+   },
+   {
+    "bin": "2002488",
+    "address": "959 GRANT AVENUE",
+    "borough": "Bronx",
+    "zip": "10456",
+    "cd": 4,
+    "ll": [
+     40.8281,
+     -73.9182
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "PCG 959 GRANT LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "188 Pulaski, Brooklyn NY 11206",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
    },
    {
     "bin": "4198281",
@@ -71171,39 +71178,6 @@
     "isNew": false
    },
    {
-    "bin": "2027820",
-    "address": "1311 COMMONWEALTH AVENUE",
-    "borough": "Bronx",
-    "zip": "10472",
-    "cd": 9,
-    "ll": [
-     40.8332,
-     -73.8686
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Khan Family Trust Dated December 6, 2019",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1723 Seddon Street, Bronx NY 10461",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3072366",
     "address": "32 IRVING AVENUE",
     "borough": "Brooklyn",
@@ -71233,6 +71207,39 @@
      "lapsed": false,
      "portfolio": 4,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2027820",
+    "address": "1311 COMMONWEALTH AVENUE",
+    "borough": "Bronx",
+    "zip": "10472",
+    "cd": 9,
+    "ll": [
+     40.8332,
+     -73.8686
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Khan Family Trust Dated December 6, 2019",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "1723 Seddon Street, Bronx NY 10461",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -71307,6 +71314,39 @@
     "isNew": false
    },
    {
+    "bin": "3079752",
+    "address": "614 WILSON AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11207",
+    "cd": 4,
+    "ll": [
+     40.6896,
+     -73.9063
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "ROL MANAGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "47 BUFFALO AVE, Brooklyn NY 11233",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2008645",
     "address": "1372 SHAKESPEARE AVENUE",
     "borough": "Bronx",
@@ -71345,39 +71385,6 @@
      "status": "Signed off",
      "signedOff": "2022-07-29"
     }
-   },
-   {
-    "bin": "3079752",
-    "address": "614 WILSON AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11207",
-    "cd": 4,
-    "ll": [
-     40.6896,
-     -73.9063
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "ROL MANAGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "47 BUFFALO AVE, Brooklyn NY 11233",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4432055",
@@ -71448,39 +71455,6 @@
     "isNew": false
    },
    {
-    "bin": "2116449",
-    "address": "1499 GRAND CONCOURSE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8409,
-     -73.9127
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "KRAUS MANAGEMENT INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "33-01 VERNON BLVD, LIC NY 11106",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3004956",
     "address": "210 CARROLL STREET",
     "borough": "Brooklyn",
@@ -71517,6 +71491,39 @@
      "status": "Signed off",
      "signedOff": "2026-09-24"
     }
+   },
+   {
+    "bin": "2116449",
+    "address": "1499 GRAND CONCOURSE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8409,
+     -73.9127
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "KRAUS MANAGEMENT INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "33-01 VERNON BLVD, LIC NY 11106",
+     "lapsed": false,
+     "portfolio": 6,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
    },
    {
     "bin": "4045303",
@@ -71590,39 +71597,6 @@
     }
    },
    {
-    "bin": "2116438",
-    "address": "1461 GRAND CONCOURSE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8403,
-     -73.9129
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "KRAUS MANAGEMENT INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "33-01 VERNON BLVD, LIC NY 11106",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3041792",
     "address": "2007 FULTON STREET",
     "borough": "Brooklyn",
@@ -71649,6 +71623,39 @@
      "address": "228 MONROE STREET, APT 1, Brooklyn NY 11216",
      "lapsed": false,
      "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2116438",
+    "address": "1461 GRAND CONCOURSE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8403,
+     -73.9129
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "KRAUS MANAGEMENT INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "33-01 VERNON BLVD, LIC NY 11106",
+     "lapsed": false,
+     "portfolio": 6,
      "contactKnown": false,
      "namedContact": true
     },
@@ -71729,6 +71736,39 @@
     }
    },
    {
+    "bin": "3115519",
+    "address": "160 FENIMORE STREET",
+    "borough": "Brooklyn",
+    "zip": "11225",
+    "cd": 9,
+    "ll": [
+     40.6582,
+     -73.9575
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MERIDIAN PROPERTIES LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "8214 3RD AVENUE, Brooklyn NY 11209",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2011326",
     "address": "2141 WASHINGTON AVENUE",
     "borough": "Bronx",
@@ -71765,39 +71805,6 @@
      "status": "Signed off",
      "signedOff": "2022-09-02"
     }
-   },
-   {
-    "bin": "3115519",
-    "address": "160 FENIMORE STREET",
-    "borough": "Brooklyn",
-    "zip": "11225",
-    "cd": 9,
-    "ll": [
-     40.6582,
-     -73.9575
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MERIDIAN PROPERTIES LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "8214 3RD AVENUE, Brooklyn NY 11209",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4050468",
@@ -71866,6 +71873,39 @@
     "isNew": false
    },
    {
+    "bin": "3082027",
+    "address": "808 SARATOGA AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11212",
+    "cd": 16,
+    "ll": [
+     40.6609,
+     -73.9153
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "URBAN STRATEGIES INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "294 SUMPTER STREET, 1ST FL, Brooklyn NY 11233",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2007175",
     "address": "1306 COLLEGE AVENUE",
     "borough": "Bronx",
@@ -71902,39 +71942,6 @@
      "status": "Permitted",
      "signedOff": null
     }
-   },
-   {
-    "bin": "3082027",
-    "address": "808 SARATOGA AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11212",
-    "cd": 16,
-    "ll": [
-     40.6609,
-     -73.9153
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "URBAN STRATEGIES INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "294 SUMPTER STREET, 1ST FL, Brooklyn NY 11233",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4436755",
@@ -72003,6 +72010,39 @@
     "isNew": false
    },
    {
+    "bin": "3032235",
+    "address": "814 ST JOHNS PLACE",
+    "borough": "Brooklyn",
+    "zip": "11216",
+    "cd": 8,
+    "ll": [
+     40.6717,
+     -73.9512
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "814 ST JOHNS LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "1043 BEDFORD AVE, 102, Brooklyn NY 11216",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2103377",
     "address": "2062 WASHINGTON AVENUE",
     "borough": "Bronx",
@@ -72039,39 +72079,6 @@
      "status": "Signed off",
      "signedOff": "2025-07-12"
     }
-   },
-   {
-    "bin": "3032235",
-    "address": "814 ST JOHNS PLACE",
-    "borough": "Brooklyn",
-    "zip": "11216",
-    "cd": 8,
-    "ll": [
-     40.6717,
-     -73.9512
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "814 ST JOHNS LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "1043 BEDFORD AVE, 102, Brooklyn NY 11216",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4314902",
@@ -72147,39 +72154,6 @@
     }
    },
    {
-    "bin": "2012199",
-    "address": "664 EAST 189 STREET",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8565,
-     -73.8843
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "664 EAST 189 STREET REALTY CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "2474 BELMONT AVENUE, BSMT, Bronx NY 10458",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3031073",
     "address": "966 ST MARKS AVENUE",
     "borough": "Brooklyn",
@@ -72216,6 +72190,39 @@
      "status": "Signed off",
      "signedOff": "2020-01-26"
     }
+   },
+   {
+    "bin": "2012199",
+    "address": "664 EAST 189 STREET",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8565,
+     -73.8843
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "664 EAST 189 STREET REALTY CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "2474 BELMONT AVENUE, BSMT, Bronx NY 10458",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
    },
    {
     "bin": "4449354",
@@ -72286,39 +72293,6 @@
     "isNew": false
    },
    {
-    "bin": "2003377",
-    "address": "1372 OGDEN AVENUE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.842,
-     -73.9244
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MID-BRONX HOUSING MGMT CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "900 GRAND CONCOURSE, BX NY 10451",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3114672",
     "address": "217 OCEAN AVENUE",
     "borough": "Brooklyn",
@@ -72343,6 +72317,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "1828 E. 17TH ST, BROOKLYN NY 11229",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2003377",
+    "address": "1372 OGDEN AVENUE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.842,
+     -73.9244
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MID-BRONX HOUSING MGMT CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "900 GRAND CONCOURSE, BX NY 10451",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -72418,6 +72425,39 @@
     "isNew": false
    },
    {
+    "bin": "3036019",
+    "address": "1138 ST MARKS AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11213",
+    "cd": 8,
+    "ll": [
+     40.6742,
+     -73.9324
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "N/A",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2025-09-01",
+     "address": "951 Winthrop Street, Brooklyn NY 11203",
+     "lapsed": true,
+     "portfolio": 3,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2129709",
     "address": "1217 NELSON AVENUE",
     "borough": "Bronx",
@@ -72456,39 +72496,6 @@
      "status": "Signed off",
      "signedOff": "2026-05-21"
     }
-   },
-   {
-    "bin": "3036019",
-    "address": "1138 ST MARKS AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11213",
-    "cd": 8,
-    "ll": [
-     40.6742,
-     -73.9324
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "N/A",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2025-09-01",
-     "address": "951 Winthrop Street, Brooklyn NY 11203",
-     "lapsed": true,
-     "portfolio": 3,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4049840",
@@ -72557,6 +72564,39 @@
     "isNew": false
    },
    {
+    "bin": "3390326",
+    "address": "429 WILSON AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11221",
+    "cd": 4,
+    "ll": [
+     40.694,
+     -73.9139
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Shellpoint Mortgage Servicing",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "4717 Avenue N, 2nd Fl, Brooklyn NY 11234",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2012524",
     "address": "2335 BEAUMONT AVENUE",
     "borough": "Bronx",
@@ -72586,39 +72626,6 @@
      "lapsed": false,
      "portfolio": 3,
      "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "3390326",
-    "address": "429 WILSON AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11221",
-    "cd": 4,
-    "ll": [
-     40.694,
-     -73.9139
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Shellpoint Mortgage Servicing",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "4717 Avenue N, 2nd Fl, Brooklyn NY 11234",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -72693,6 +72700,39 @@
     "isNew": false
    },
    {
+    "bin": "3029485",
+    "address": "638 STERLING PLACE",
+    "borough": "Brooklyn",
+    "zip": "11238",
+    "cd": 8,
+    "ll": [
+     40.6734,
+     -73.9574
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "638 STERLING PL H.D.F.C",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "638 STERLING PL, 2R, BKLYN NY 11238",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2011691",
     "address": "2375 LORILLARD PLACE",
     "borough": "Bronx",
@@ -72729,39 +72769,6 @@
      "status": "Signed off",
      "signedOff": "2026-06-13"
     }
-   },
-   {
-    "bin": "3029485",
-    "address": "638 STERLING PLACE",
-    "borough": "Brooklyn",
-    "zip": "11238",
-    "cd": 8,
-    "ll": [
-     40.6734,
-     -73.9574
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "638 STERLING PL H.D.F.C",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "638 STERLING PL, 2R, BKLYN NY 11238",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4543596",
@@ -72830,44 +72837,6 @@
     "isNew": false
    },
    {
-    "bin": "2001965",
-    "address": "943 TELLER AVENUE",
-    "borough": "Bronx",
-    "zip": "10451",
-    "cd": 4,
-    "ll": [
-     40.8263,
-     -73.9155
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "FINGER MANAGEMENT CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "279 WEST 231st STREET, Bronx NY 10463",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false,
-    "laa": {
-     "filed": "2021-04-19",
-     "status": "Signed off",
-     "signedOff": "2021-05-22"
-    }
-   },
-   {
     "bin": "3074721",
     "address": "264 CENTRAL AVENUE",
     "borough": "Brooklyn",
@@ -72905,6 +72874,44 @@
      "filed": null,
      "status": "Pre-Filing",
      "signedOff": null
+    }
+   },
+   {
+    "bin": "2001965",
+    "address": "943 TELLER AVENUE",
+    "borough": "Bronx",
+    "zip": "10451",
+    "cd": 4,
+    "ll": [
+     40.8263,
+     -73.9155
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "FINGER MANAGEMENT CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "279 WEST 231st STREET, Bronx NY 10463",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false,
+    "laa": {
+     "filed": "2021-04-19",
+     "status": "Signed off",
+     "signedOff": "2021-05-22"
     }
    },
    {
@@ -72979,6 +72986,39 @@
     }
    },
    {
+    "bin": "3082029",
+    "address": "816 SARATOGA AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11212",
+    "cd": 16,
+    "ll": [
+     40.6607,
+     -73.9153
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "ST. NICKS ALLIANCE",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "2 2 KINGSLAND AVENUE, Brooklyn NY 11211",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2088396",
     "address": "961 EAST  180 STREET",
     "borough": "Bronx",
@@ -73008,39 +73048,6 @@
      "lapsed": false,
      "portfolio": 7,
      "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "3082029",
-    "address": "816 SARATOGA AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11212",
-    "cd": 16,
-    "ll": [
-     40.6607,
-     -73.9153
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "ST. NICKS ALLIANCE",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "2 2 KINGSLAND AVENUE, Brooklyn NY 11211",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -73120,6 +73127,39 @@
     }
    },
    {
+    "bin": "3042227",
+    "address": "151 ROCKAWAY AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11233",
+    "cd": 16,
+    "ll": [
+     40.6776,
+     -73.9108
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "URBAN STRATEGICS MGMT CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "294 SUMPTER STREET, 1FL, BROOKLYN NY 11233",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2114749",
     "address": "2006 HOMER AVENUE",
     "borough": "Bronx",
@@ -73156,39 +73196,6 @@
      "status": "Approved",
      "signedOff": null
     }
-   },
-   {
-    "bin": "3042227",
-    "address": "151 ROCKAWAY AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11233",
-    "cd": 16,
-    "ll": [
-     40.6776,
-     -73.9108
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "URBAN STRATEGICS MGMT CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "294 SUMPTER STREET, 1FL, BROOKLYN NY 11233",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "4192172",
@@ -73257,39 +73264,6 @@
     "isNew": false
    },
    {
-    "bin": "2028075",
-    "address": "1416 FTELEY AVENUE",
-    "borough": "Bronx",
-    "zip": "10472",
-    "cd": 9,
-    "ll": [
-     40.8348,
-     -73.8728
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "OWNER",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "1416 FTELEY AVE, Bronx NY 10472",
-     "lapsed": true,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3033478",
     "address": "1597 BEDFORD AVENUE",
     "borough": "Brooklyn",
@@ -73319,6 +73293,39 @@
      "lapsed": false,
      "portfolio": 4,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2028075",
+    "address": "1416 FTELEY AVENUE",
+    "borough": "Bronx",
+    "zip": "10472",
+    "cd": 9,
+    "ll": [
+     40.8348,
+     -73.8728
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "OWNER",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "1416 FTELEY AVE, Bronx NY 10472",
+     "lapsed": true,
+     "portfolio": 2,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -73391,39 +73398,6 @@
     "isNew": false
    },
    {
-    "bin": "2007325",
-    "address": "1699 CLAY AVENUE",
-    "borough": "Bronx",
-    "zip": "10457",
-    "cd": 4,
-    "ll": [
-     40.8442,
-     -73.9049
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Residents Living",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "223 Spencer St, 201, Brooklyn NY 11205",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3388744",
     "address": "273 ALBANY AVENUE",
     "borough": "Brooklyn",
@@ -73453,6 +73427,39 @@
      "lapsed": false,
      "portfolio": 6,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2007325",
+    "address": "1699 CLAY AVENUE",
+    "borough": "Bronx",
+    "zip": "10457",
+    "cd": 4,
+    "ll": [
+     40.8442,
+     -73.9049
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Residents Living",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "223 Spencer St, 201, Brooklyn NY 11205",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -73527,39 +73534,6 @@
     "isNew": false
    },
    {
-    "bin": "2124520",
-    "address": "5164 POST ROAD",
-    "borough": "Bronx",
-    "zip": "10471",
-    "cd": 8,
-    "ll": [
-     40.8966,
-     -73.8983
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "DJST REALTY LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "311 EAST 80TH STREE, 1, New York NY 10075",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3076916",
     "address": "645 KNICKERBOCKER AVENUE",
     "borough": "Brooklyn",
@@ -73585,6 +73559,39 @@
      "regEnd": "2017-09-01",
      "address": "116-55 QUEENS BLVD, 206, FOREST HILLS NY 11375",
      "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2124520",
+    "address": "5164 POST ROAD",
+    "borough": "Bronx",
+    "zip": "10471",
+    "cd": 8,
+    "ll": [
+     40.8966,
+     -73.8983
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "DJST REALTY LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "311 EAST 80TH STREE, 1, New York NY 10075",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -73661,39 +73668,6 @@
     "isNew": false
    },
    {
-    "bin": "2092362",
-    "address": "2074 CROTONA PARKWAY",
-    "borough": "Bronx",
-    "zip": "10460",
-    "cd": 6,
-    "ll": [
-     40.8451,
-     -73.8847
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "CROTONA MOHEGAN, LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "367 WILLOUGHBY AVENUE, 500, Brooklyn NY 11205",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3005212",
     "address": "598 HENRY STREET",
     "borough": "Brooklyn",
@@ -73719,6 +73693,39 @@
      "regEnd": "2026-09-01",
      "address": "598 HENRY STREET, Brooklyn NY 11231",
      "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2092362",
+    "address": "2074 CROTONA PARKWAY",
+    "borough": "Bronx",
+    "zip": "10460",
+    "cd": 6,
+    "ll": [
+     40.8451,
+     -73.8847
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "CROTONA MOHEGAN, LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "367 WILLOUGHBY AVENUE, 500, Brooklyn NY 11205",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -73793,39 +73800,6 @@
     "isNew": false
    },
    {
-    "bin": "2099660",
-    "address": "916A WHEELER AVENUE",
-    "borough": "Bronx",
-    "zip": "10473",
-    "cd": 9,
-    "ll": [
-     40.8221,
-     -73.8786
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "STORY AVENUE CONDOMINIUM",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "916A WHEELER AVE, A, BRONX NY 10473",
-     "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3074343",
     "address": "1111 LAFAYETTE AVENUE",
     "borough": "Brooklyn",
@@ -73862,6 +73836,39 @@
      "status": "Signed off",
      "signedOff": "2023-03-15"
     }
+   },
+   {
+    "bin": "2099660",
+    "address": "916A WHEELER AVENUE",
+    "borough": "Bronx",
+    "zip": "10473",
+    "cd": 9,
+    "ll": [
+     40.8221,
+     -73.8786
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "STORY AVENUE CONDOMINIUM",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "916A WHEELER AVE, A, BRONX NY 10473",
+     "lapsed": false,
+     "portfolio": 3,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
    },
    {
     "bin": "4048935",
@@ -73935,39 +73942,6 @@
     }
    },
    {
-    "bin": "2015958",
-    "address": "3411 FT INDEPENDENCE STREET",
-    "borough": "Bronx",
-    "zip": "10463",
-    "cd": 8,
-    "ll": [
-     40.8808,
-     -73.8992
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "3411 FORT INDEPENDENCE STREET REALTY CORPORATION",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "3411 FORT INDEPENDENCE STREET, BSMT, Bronx NY 10463",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3036352",
     "address": "1612 PROSPECT PLACE",
     "borough": "Brooklyn",
@@ -74001,6 +73975,39 @@
     "isNew": false
    },
    {
+    "bin": "2015958",
+    "address": "3411 FT INDEPENDENCE STREET",
+    "borough": "Bronx",
+    "zip": "10463",
+    "cd": 8,
+    "ll": [
+     40.8808,
+     -73.8992
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "3411 FORT INDEPENDENCE STREET REALTY CORPORATION",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "3411 FORT INDEPENDENCE STREET, BSMT, Bronx NY 10463",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1050263",
     "address": "326 EAST 93 STREET",
     "borough": "Manhattan",
@@ -74026,6 +74033,39 @@
      "regEnd": "2026-09-01",
      "address": "326 E 93RD ST, NEW YORK NY 10028",
      "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3072673",
+    "address": "22 DITMARS STREET",
+    "borough": "Brooklyn",
+    "zip": "11221",
+    "cd": 4,
+    "ll": [
+     40.6967,
+     -73.9333
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "ASIM K ROY TRUST",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "22 DITMARS St, BROOKLYN NY 11221",
+     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -74074,39 +74114,6 @@
     }
    },
    {
-    "bin": "3072673",
-    "address": "22 DITMARS STREET",
-    "borough": "Brooklyn",
-    "zip": "11221",
-    "cd": 4,
-    "ll": [
-     40.6967,
-     -73.9333
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "ASIM K ROY TRUST",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "22 DITMARS St, BROOKLYN NY 11221",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1018905",
     "address": "145 EAST 35 STREET",
     "borough": "Manhattan",
@@ -74145,6 +74152,41 @@
     }
    },
    {
+    "bin": "3028645",
+    "address": "465 PROSPECT PLACE",
+    "borough": "Brooklyn",
+    "zip": "11238",
+    "cd": 8,
+    "ll": [
+     40.676,
+     -73.961
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "NASHER REALTY ASSOCIATES, INC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "195-11 LINDEN BLVD, ST. ALBANS NY 11412",
+     "confidence": "listed",
+     "contactSource": "getviewsworldwide.wixsite.com/nasher-realty/contact_us",
+     "lapsed": false,
+     "portfolio": 4,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2003508",
     "address": "1207 OGDEN AVENUE",
     "borough": "Bronx",
@@ -74181,41 +74223,6 @@
      "status": "Signed off",
      "signedOff": "2021-09-25"
     }
-   },
-   {
-    "bin": "3028645",
-    "address": "465 PROSPECT PLACE",
-    "borough": "Brooklyn",
-    "zip": "11238",
-    "cd": 8,
-    "ll": [
-     40.676,
-     -73.961
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "NASHER REALTY ASSOCIATES, INC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "195-11 LINDEN BLVD, ST. ALBANS NY 11412",
-     "confidence": "listed",
-     "contactSource": "getviewsworldwide.wixsite.com/nasher-realty/contact_us",
-     "lapsed": false,
-     "portfolio": 4,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
    },
    {
     "bin": "1013635",
@@ -74258,39 +74265,6 @@
     }
    },
    {
-    "bin": "2117961",
-    "address": "797 FAIRMOUNT PLACE",
-    "borough": "Bronx",
-    "zip": "10460",
-    "cd": 6,
-    "ll": [
-     40.8427,
-     -73.8891
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "ILLYRIAN PROPERTIES",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "166 SECOND AVE SUITE, 2D, New York NY 10003",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3042799",
     "address": "1484 HERKIMER STREET",
     "borough": "Brooklyn",
@@ -74315,6 +74289,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "787 SARATOGA AVE, 1F, BK NY 11212",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2117961",
+    "address": "797 FAIRMOUNT PLACE",
+    "borough": "Bronx",
+    "zip": "10460",
+    "cd": 6,
+    "ll": [
+     40.8427,
+     -73.8891
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "ILLYRIAN PROPERTIES",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "166 SECOND AVE SUITE, 2D, New York NY 10003",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -74357,39 +74364,6 @@
     "isNew": false
    },
    {
-    "bin": "2116444",
-    "address": "1483 GRAND CONCOURSE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8405,
-     -73.9128
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "KRAUS MANAGEMENT INC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "33-01 VERNON BLVD, LIC NY 11106",
-     "lapsed": false,
-     "portfolio": 6,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3036331",
     "address": "201 BUFFALO AVENUE",
     "borough": "Brooklyn",
@@ -74419,6 +74393,39 @@
      "lapsed": false,
      "portfolio": 4,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2116444",
+    "address": "1483 GRAND CONCOURSE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8405,
+     -73.9128
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "KRAUS MANAGEMENT INC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "33-01 VERNON BLVD, LIC NY 11106",
+     "lapsed": false,
+     "portfolio": 6,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -74463,6 +74470,39 @@
     }
    },
    {
+    "bin": "3042548",
+    "address": "1246 HERKIMER STREET",
+    "borough": "Brooklyn",
+    "zip": "11233",
+    "cd": 16,
+    "ll": [
+     40.6776,
+     -73.9121
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "1246 HERKIMER STREET LLC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2022-09-01",
+     "address": "1246 HERKIMER STREET, Brooklyn NY 11233",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2021448",
     "address": "1825 LACOMBE AVENUE",
     "borough": "Bronx",
@@ -74501,39 +74541,6 @@
     }
    },
    {
-    "bin": "3042548",
-    "address": "1246 HERKIMER STREET",
-    "borough": "Brooklyn",
-    "zip": "11233",
-    "cd": 16,
-    "ll": [
-     40.6776,
-     -73.9121
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "1246 HERKIMER STREET LLC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2022-09-01",
-     "address": "1246 HERKIMER STREET, Brooklyn NY 11233",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1039941",
     "address": "1032 2 AVENUE",
     "borough": "Manhattan",
@@ -74559,39 +74566,6 @@
      "regEnd": "2016-09-01",
      "address": "7 W 34 STREET, 431, NEW YORK NY 10001",
      "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2011746",
-    "address": "539 EAST 187 STREET",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8566,
-     -73.8895
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MNB HOLDINGS LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "2319 NOSTRAND AVE, 100079, Brooklyn NY 11210",
-     "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -74633,6 +74607,39 @@
     "isNew": false
    },
    {
+    "bin": "2011746",
+    "address": "539 EAST 187 STREET",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8566,
+     -73.8895
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MNB HOLDINGS LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "2319 NOSTRAND AVE, 100079, Brooklyn NY 11210",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1020501",
     "address": "328 EAST 19 STREET",
     "borough": "Manhattan",
@@ -74657,6 +74664,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "ONE STATION PLAZA, 2A, Mamaroneck NY 10543",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3031706",
+    "address": "1125 STERLING PLACE",
+    "borough": "Brooklyn",
+    "zip": "11213",
+    "cd": 8,
+    "ll": [
+     40.6721,
+     -73.9414
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "1125 STERLING PLACE HDFC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "1125 Sterling Place, 3D, Brooklyn NY 11213",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -74704,39 +74744,6 @@
     }
    },
    {
-    "bin": "3031706",
-    "address": "1125 STERLING PLACE",
-    "borough": "Brooklyn",
-    "zip": "11213",
-    "cd": 8,
-    "ll": [
-     40.6721,
-     -73.9414
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "1125 STERLING PLACE HDFC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1125 Sterling Place, 3D, Brooklyn NY 11213",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1042433",
     "address": "1122 3 AVENUE",
     "borough": "Manhattan",
@@ -74775,39 +74782,6 @@
     }
    },
    {
-    "bin": "2002718",
-    "address": "943 SHERMAN AVENUE",
-    "borough": "Bronx",
-    "zip": "10456",
-    "cd": 4,
-    "ll": [
-     40.828,
-     -73.9192
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "WESTORCHARD MANAGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "5676 RIVERDALE AVENUE, 203, Bronx NY 10471",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3345405",
     "address": "17 DWIGHT STREET",
     "borough": "Brooklyn",
@@ -74843,6 +74817,39 @@
     "isNew": false
    },
    {
+    "bin": "2002718",
+    "address": "943 SHERMAN AVENUE",
+    "borough": "Bronx",
+    "zip": "10456",
+    "cd": 4,
+    "ll": [
+     40.828,
+     -73.9192
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "WESTORCHARD MANAGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "5676 RIVERDALE AVENUE, 203, Bronx NY 10471",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1049978",
     "address": "318 EAST 85 STREET",
     "borough": "Manhattan",
@@ -74867,39 +74874,6 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "244 TAUBE MANAGEMENT CORP., 244 EA, New York NY 10022",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2003379",
-    "address": "1380 OGDEN AVENUE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8422,
-     -73.9243
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MID BRONX HOUSING",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "900 GRAND CONCOURSE, Bronx NY 10451",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -74942,6 +74916,39 @@
     "isNew": false
    },
    {
+    "bin": "2003379",
+    "address": "1380 OGDEN AVENUE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8422,
+     -73.9243
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MID BRONX HOUSING",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "900 GRAND CONCOURSE, Bronx NY 10451",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1013327",
     "address": "342 WEST 22 STREET",
     "borough": "Manhattan",
@@ -74969,41 +74976,6 @@
      "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2010160",
-    "address": "1941 SOUTHERN BOULEVARD",
-    "borough": "Bronx",
-    "zip": "10460",
-    "cd": 6,
-    "ll": [
-     40.8423,
-     -73.8858
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "LEMLE & WOLFF INC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "5925 BROADWAY, Bronx NY 10463",
-     "confidence": "verified",
-     "contactSource": "lemlewolff.com",
-     "lapsed": false,
-     "portfolio": 7,
-     "contactKnown": true,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -75038,6 +75010,41 @@
      "contactSource": "wavecrestmanagement.com",
      "lapsed": false,
      "portfolio": 38,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2010160",
+    "address": "1941 SOUTHERN BOULEVARD",
+    "borough": "Bronx",
+    "zip": "10460",
+    "cd": 6,
+    "ll": [
+     40.8423,
+     -73.8858
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "LEMLE & WOLFF INC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "5925 BROADWAY, Bronx NY 10463",
+     "confidence": "verified",
+     "contactSource": "lemlewolff.com",
+     "lapsed": false,
+     "portfolio": 7,
      "contactKnown": true,
      "namedContact": true
     },
@@ -75085,39 +75092,6 @@
     }
    },
    {
-    "bin": "2012150",
-    "address": "2334 HUGHES AVENUE",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8539,
-     -73.8879
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "PPRISTINA REALTY",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "2334 HUGHES AVENUE, 1, Bronx NY 10458",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3392540",
     "address": "95 VISITATION PLACE",
     "borough": "Brooklyn",
@@ -75153,6 +75127,39 @@
     "isNew": false
    },
    {
+    "bin": "2012150",
+    "address": "2334 HUGHES AVENUE",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8539,
+     -73.8879
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "PPRISTINA REALTY",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "2334 HUGHES AVENUE, 1, Bronx NY 10458",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1020117",
     "address": "245 EAST 33 STREET",
     "borough": "Manhattan",
@@ -75179,39 +75186,6 @@
      "address": "515 Madison Avenue, 4th Fl, New York NY 10022",
      "lapsed": false,
      "portfolio": 7,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2094641",
-    "address": "2001 ARTHUR AVENUE",
-    "borough": "Bronx",
-    "zip": "10457",
-    "cd": 6,
-    "ll": [
-     40.8474,
-     -73.8928
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "2001 ARTHUR LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1021 MCDONALD AVE, 2, Brooklyn NY 11230",
-     "lapsed": false,
-     "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
@@ -75252,6 +75226,39 @@
     "isNew": false
    },
    {
+    "bin": "2094641",
+    "address": "2001 ARTHUR AVENUE",
+    "borough": "Bronx",
+    "zip": "10457",
+    "cd": 6,
+    "ll": [
+     40.8474,
+     -73.8928
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "2001 ARTHUR LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "1021 MCDONALD AVE, 2, Brooklyn NY 11230",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1012585",
     "address": "410 WEST  20 STREET",
     "borough": "Manhattan",
@@ -75280,6 +75287,39 @@
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3020181",
+    "address": "756A UNION STREET",
+    "borough": "Brooklyn",
+    "zip": "11215",
+    "cd": 6,
+    "ll": [
+     40.6753,
+     -73.9777
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "GERARD SCARNATO",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": null,
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": false
     },
     "urgencyScore": 15,
     "isNew": false
@@ -75323,39 +75363,6 @@
     }
    },
    {
-    "bin": "3020181",
-    "address": "756A UNION STREET",
-    "borough": "Brooklyn",
-    "zip": "11215",
-    "cd": 6,
-    "ll": [
-     40.6753,
-     -73.9777
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "GERARD SCARNATO",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": null,
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": false
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1026507",
     "address": "438 WEST 47 STREET",
     "borough": "Manhattan",
@@ -75382,39 +75389,6 @@
      "address": "20 WEST 20TH STREET, STE 70, New York NY 10011",
      "lapsed": false,
      "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2008671",
-    "address": "1432 SHAKESPEARE AVENUE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8428,
-     -73.9206
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "1432 SHAKESPEARE AVENUE LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "2828 University Ave, Manage, Bronx NY 10468",
-     "lapsed": false,
-     "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
@@ -75451,6 +75425,39 @@
      "lapsed": false,
      "portfolio": 3,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2008671",
+    "address": "1432 SHAKESPEARE AVENUE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8428,
+     -73.9206
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "1432 SHAKESPEARE AVENUE LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "2828 University Ave, Manage, Bronx NY 10468",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -75497,6 +75504,41 @@
     }
    },
    {
+    "bin": "3325697",
+    "address": "1284 GREENE AVENUE",
+    "borough": "Brooklyn",
+    "zip": "11221",
+    "cd": 4,
+    "ll": [
+     40.6972,
+     -73.9203
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "WAVECREST MGMT GROUP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "87-14 116 STREET, Richmond Hill NY 11418",
+     "confidence": "verified",
+     "contactSource": "wavecrestmanagement.com",
+     "lapsed": false,
+     "portfolio": 38,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2011771",
     "address": "504 EAST  188 STREET",
     "borough": "Bronx",
@@ -75535,41 +75577,6 @@
     }
    },
    {
-    "bin": "3325697",
-    "address": "1284 GREENE AVENUE",
-    "borough": "Brooklyn",
-    "zip": "11221",
-    "cd": 4,
-    "ll": [
-     40.6972,
-     -73.9203
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "WAVECREST MGMT GROUP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "87-14 116 STREET, Richmond Hill NY 11418",
-     "confidence": "verified",
-     "contactSource": "wavecrestmanagement.com",
-     "lapsed": false,
-     "portfolio": 38,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1078670",
     "address": "303 EAST   93 STREET",
     "borough": "Manhattan",
@@ -75601,6 +75608,44 @@
     },
     "urgencyScore": 15,
     "isNew": false
+   },
+   {
+    "bin": "3396414",
+    "address": "680 PROSPECT PLACE",
+    "borough": "Brooklyn",
+    "zip": "11216",
+    "cd": 8,
+    "ll": [
+     40.6747,
+     -73.9545
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "REDONE ASSET LLC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "682 PROSPECT PL, 3B, Brooklyn NY 11216",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false,
+    "laa": {
+     "filed": "2022-06-23",
+     "status": "Permitted",
+     "signedOff": null
+    }
    },
    {
     "bin": "2012006",
@@ -75643,44 +75688,6 @@
     }
    },
    {
-    "bin": "3396414",
-    "address": "680 PROSPECT PLACE",
-    "borough": "Brooklyn",
-    "zip": "11216",
-    "cd": 8,
-    "ll": [
-     40.6747,
-     -73.9545
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "REDONE ASSET LLC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "682 PROSPECT PL, 3B, Brooklyn NY 11216",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false,
-    "laa": {
-     "filed": "2022-06-23",
-     "status": "Permitted",
-     "signedOff": null
-    }
-   },
-   {
     "bin": "1041785",
     "address": "950 5 AVENUE",
     "borough": "Manhattan",
@@ -75716,39 +75723,6 @@
     "isNew": false
    },
    {
-    "bin": "2016177",
-    "address": "234 WEST 238 STREET",
-    "borough": "Bronx",
-    "zip": "10463",
-    "cd": 8,
-    "ll": [
-     40.8849,
-     -73.9002
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "238 Realty LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "238 WEST 238 STREET, Bronx NY 10463",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3082695",
     "address": "38 LOTT AVENUE",
     "borough": "Brooklyn",
@@ -75773,6 +75747,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "5314 16th Ave, 293, Brooklyn NY 11204",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2016177",
+    "address": "234 WEST 238 STREET",
+    "borough": "Bronx",
+    "zip": "10463",
+    "cd": 8,
+    "ll": [
+     40.8849,
+     -73.9002
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "238 Realty LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "238 WEST 238 STREET, Bronx NY 10463",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -75815,41 +75822,6 @@
     "isNew": false
    },
    {
-    "bin": "2127594",
-    "address": "499 EAST  188 STREET",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8581,
-     -73.89
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Pillar Property Management",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "3251 THIRD AVENUE, 2ND FL, Bronx NY 10456",
-     "confidence": "verified",
-     "contactSource": "pillarnyc.com/",
-     "lapsed": false,
-     "portfolio": 5,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3019247",
     "address": "43 ST JOHNS PLACE",
     "borough": "Brooklyn",
@@ -75878,6 +75850,41 @@
      "contactSource": "real-estate-agents.cmac.ws/park-slope-north-h-d-f-c/85030/",
      "lapsed": true,
      "portfolio": 3,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2127594",
+    "address": "499 EAST  188 STREET",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8581,
+     -73.89
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Pillar Property Management",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "3251 THIRD AVENUE, 2ND FL, Bronx NY 10456",
+     "confidence": "verified",
+     "contactSource": "pillarnyc.com/",
+     "lapsed": false,
+     "portfolio": 5,
      "contactKnown": true,
      "namedContact": true
     },
@@ -75923,39 +75930,6 @@
     }
    },
    {
-    "bin": "2023982",
-    "address": "1150 MANOR AVENUE",
-    "borough": "Bronx",
-    "zip": "10472",
-    "cd": 9,
-    "ll": [
-     40.8278,
-     -73.8761
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "PMI Hudson Property Management",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "75 South Broadway, 419, White Plains NY 10601",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3414186",
     "address": "2288 ATLANTIC AVENUE",
     "borough": "Brooklyn",
@@ -75981,6 +75955,39 @@
      "regEnd": "2027-09-01",
      "address": "188 Pulaski, Brooklyn NY 11206",
      "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2023982",
+    "address": "1150 MANOR AVENUE",
+    "borough": "Bronx",
+    "zip": "10472",
+    "cd": 9,
+    "ll": [
+     40.8278,
+     -73.8761
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "PMI Hudson Property Management",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "75 South Broadway, 419, White Plains NY 10601",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -76027,41 +76034,6 @@
     }
    },
    {
-    "bin": "2002223",
-    "address": "1052 FINDLAY AVENUE",
-    "borough": "Bronx",
-    "zip": "10456",
-    "cd": 4,
-    "ll": [
-     40.8292,
-     -73.9144
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "GARCIA BLDG MGMT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2021-09-01",
-     "address": "943 BRUCKNER BLVD, BRONX NY 10459",
-     "confidence": "listed",
-     "contactSource": "property-management-services.cmac.ws/garcia-building-management/85202/",
-     "lapsed": true,
-     "portfolio": 2,
-     "contactKnown": true,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3008351",
     "address": "70 NELSON STREET",
     "borough": "Brooklyn",
@@ -76090,6 +76062,41 @@
      "contactSource": "concordny.com",
      "lapsed": false,
      "portfolio": 11,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2002223",
+    "address": "1052 FINDLAY AVENUE",
+    "borough": "Bronx",
+    "zip": "10456",
+    "cd": 4,
+    "ll": [
+     40.8292,
+     -73.9144
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "GARCIA BLDG MGMT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2021-09-01",
+     "address": "943 BRUCKNER BLVD, BRONX NY 10459",
+     "confidence": "listed",
+     "contactSource": "property-management-services.cmac.ws/garcia-building-management/85202/",
+     "lapsed": true,
+     "portfolio": 2,
      "contactKnown": true,
      "namedContact": true
     },
@@ -76126,6 +76133,39 @@
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3019556",
+    "address": "710 DE GRAW STREET",
+    "borough": "Brooklyn",
+    "zip": "11217",
+    "cd": 6,
+    "ll": [
+     40.678,
+     -73.9804
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Arya Management LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "718 Court St, Brooklyn NY 11231",
+     "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -76172,39 +76212,6 @@
     }
    },
    {
-    "bin": "3019556",
-    "address": "710 DE GRAW STREET",
-    "borough": "Brooklyn",
-    "zip": "11217",
-    "cd": 6,
-    "ll": [
-     40.678,
-     -73.9804
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Arya Management LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "718 Court St, Brooklyn NY 11231",
-     "lapsed": false,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1040723",
     "address": "1 SUTTON PLACE SOUTH",
     "borough": "Manhattan",
@@ -76245,39 +76252,6 @@
     }
    },
    {
-    "bin": "2012227",
-    "address": "2458 HUGHES AVENUE",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8563,
-     -73.8859
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Z Holdings 18 LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "17 Barstow Rd., 401, Great Neck NY 11021",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3406673",
     "address": "1683 ST JOHNS PLACE",
     "borough": "Brooklyn",
@@ -76307,6 +76281,39 @@
      "lapsed": false,
      "portfolio": 2,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2012227",
+    "address": "2458 HUGHES AVENUE",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8563,
+     -73.8859
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Z Holdings 18 LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "17 Barstow Rd., 401, Great Neck NY 11021",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -76348,39 +76355,6 @@
     "isNew": false
    },
    {
-    "bin": "2101496",
-    "address": "1678 MONROE AVENUE",
-    "borough": "Bronx",
-    "zip": "10457",
-    "cd": 4,
-    "ll": [
-     40.8439,
-     -73.9067
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "Phantom Partners Properties LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "825 NORTHERN BLVD, 303, Great Neck NY 11021",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3116067",
     "address": "287 CLARKSON AVENUE",
     "borough": "Brooklyn",
@@ -76405,6 +76379,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "301 East 79th Street, 29H, New York NY 10021",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2101496",
+    "address": "1678 MONROE AVENUE",
+    "borough": "Bronx",
+    "zip": "10457",
+    "cd": 4,
+    "ll": [
+     40.8439,
+     -73.9067
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "Phantom Partners Properties LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "825 NORTHERN BLVD, 303, Great Neck NY 11021",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -76452,39 +76459,6 @@
     }
    },
    {
-    "bin": "2024740",
-    "address": "1251 TAYLOR AVENUE",
-    "borough": "Bronx",
-    "zip": "10472",
-    "cd": 9,
-    "ll": [
-     40.8311,
-     -73.8652
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "JR Realty Management corp",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "1251 taylor ave, 4D, Bronx NY 10472",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3042762",
     "address": "1436 HERKIMER STREET",
     "borough": "Brooklyn",
@@ -76509,6 +76483,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "2116 Fulton Street, 1st Fl, Brooklyn NY 11233",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2024740",
+    "address": "1251 TAYLOR AVENUE",
+    "borough": "Bronx",
+    "zip": "10472",
+    "cd": 9,
+    "ll": [
+     40.8311,
+     -73.8652
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "JR Realty Management corp",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "1251 taylor ave, 4D, Bronx NY 10472",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -76556,39 +76563,6 @@
     }
    },
    {
-    "bin": "2003049",
-    "address": "976 ANDERSON AVENUE",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8317,
-     -73.9276
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "NEW YORK CITY MANGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "13 WEST 38TH STREET, 2ND FL, New York NY 10018",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3019418",
     "address": "50 ST JOHNS PLACE",
     "borough": "Brooklyn",
@@ -76624,6 +76598,39 @@
     "isNew": false
    },
    {
+    "bin": "2003049",
+    "address": "976 ANDERSON AVENUE",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8317,
+     -73.9276
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "NEW YORK CITY MANGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "13 WEST 38TH STREET, 2ND FL, New York NY 10018",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1020553",
     "address": "361 1 AVENUE",
     "borough": "Manhattan",
@@ -76649,6 +76656,39 @@
      "regEnd": "2027-09-01",
      "address": "185 Madison Ave, FL 10, New York NY 10016",
      "lapsed": false,
+     "portfolio": 2,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3398130",
+    "address": "237 SUMPTER STREET",
+    "borough": "Brooklyn",
+    "zip": "11233",
+    "cd": 16,
+    "ll": [
+     40.6805,
+     -73.9157
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "MHANY MANAGEMENT, INC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "470 VANDERBILT AVE, 9TH FL, BROOKLYN NY 11238",
+     "lapsed": true,
      "portfolio": 2,
      "contactKnown": false,
      "namedContact": true
@@ -76695,39 +76735,6 @@
     }
    },
    {
-    "bin": "3398130",
-    "address": "237 SUMPTER STREET",
-    "borough": "Brooklyn",
-    "zip": "11233",
-    "cd": 16,
-    "ll": [
-     40.6805,
-     -73.9157
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "MHANY MANAGEMENT, INC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "470 VANDERBILT AVE, 9TH FL, BROOKLYN NY 11238",
-     "lapsed": true,
-     "portfolio": 2,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1070106",
     "address": "412 WEST   56 STREET",
     "borough": "Manhattan",
@@ -76761,39 +76768,6 @@
     "isNew": false
    },
    {
-    "bin": "2092270",
-    "address": "2474 BELMONT AVENUE",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8565,
-     -73.8848
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "2474 BELMONT AVENUE LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "2474 BELMONT AVENUE, Bronx NY 10458",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3030822",
     "address": "1338 BERGEN STREET",
     "borough": "Brooklyn",
@@ -76818,6 +76792,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "1199 PARK AVE, 8D, New York NY 10128",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2092270",
+    "address": "2474 BELMONT AVENUE",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8565,
+     -73.8848
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "2474 BELMONT AVENUE LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "2474 BELMONT AVENUE, Bronx NY 10458",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -76860,39 +76867,6 @@
     "isNew": false
    },
    {
-    "bin": "2113329",
-    "address": "2018 LA FONTAINE AVENUE",
-    "borough": "Bronx",
-    "zip": "10457",
-    "cd": 6,
-    "ll": [
-     40.8479,
-     -73.8935
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "BSD Lafontaine LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "246 Lynch St, 1C, Brooklyn NY 11206",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3074306",
     "address": "1187 BROADWAY",
     "borough": "Brooklyn",
@@ -76917,6 +76891,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "320 ROEBLING ST., 106, Brooklyn NY 11211",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2113329",
+    "address": "2018 LA FONTAINE AVENUE",
+    "borough": "Bronx",
+    "zip": "10457",
+    "cd": 6,
+    "ll": [
+     40.8479,
+     -73.8935
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "BSD Lafontaine LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "246 Lynch St, 1C, Brooklyn NY 11206",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -76966,6 +76973,39 @@
     }
    },
    {
+    "bin": "3080829",
+    "address": "2031 UNION STREET",
+    "borough": "Brooklyn",
+    "zip": "11212",
+    "cd": 16,
+    "ll": [
+     40.6668,
+     -73.9217
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "URBAN STRATEGIES MGMT CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "294 SUMPTER STREET, BROOKLYN NY 11233",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "2023509",
     "address": "1021 WARD AVENUE",
     "borough": "Bronx",
@@ -77004,39 +77044,6 @@
     }
    },
    {
-    "bin": "3080829",
-    "address": "2031 UNION STREET",
-    "borough": "Brooklyn",
-    "zip": "11212",
-    "cd": 16,
-    "ll": [
-     40.6668,
-     -73.9217
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "URBAN STRATEGIES MGMT CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "294 SUMPTER STREET, BROOKLYN NY 11233",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1061152",
     "address": "770 ST NICHOLAS AVENUE",
     "borough": "Manhattan",
@@ -77061,39 +77068,6 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2026-09-01",
      "address": "331 EDGECOMBE AVE, 100, New York NY 10031",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2008039",
-    "address": "125 EAST  169 STREET",
-    "borough": "Bronx",
-    "zip": "10452",
-    "cd": 4,
-    "ll": [
-     40.8369,
-     -73.9173
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "125 EAST 169TH STREET LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2024-09-30",
-     "address": "829 WESTCHESTER AVE, 504, Bronx NY 10455",
      "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
@@ -77141,6 +77115,39 @@
     }
    },
    {
+    "bin": "2008039",
+    "address": "125 EAST  169 STREET",
+    "borough": "Bronx",
+    "zip": "10452",
+    "cd": 4,
+    "ll": [
+     40.8369,
+     -73.9173
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "125 EAST 169TH STREET LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2024-09-30",
+     "address": "829 WESTCHESTER AVE, 504, Bronx NY 10455",
+     "lapsed": true,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1044374",
     "address": "342 EAST   63 STREET",
     "borough": "Manhattan",
@@ -77166,39 +77173,6 @@
      "regEnd": "2027-09-01",
      "address": "225 WEST 35TH STREET, 14TH F, New York NY 10001",
      "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2012927",
-    "address": "2409 CROTONA AVENUE",
-    "borough": "Bronx",
-    "zip": "10458",
-    "cd": 6,
-    "ll": [
-     40.8544,
-     -73.8834
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "BLUE OWL MANAGEMENT LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "36-36 33rd Street, Suite, Astoria NY 11106",
-     "lapsed": true,
      "portfolio": 3,
      "contactKnown": false,
      "namedContact": true
@@ -77233,6 +77207,39 @@
      "address": "30 Marconi Place, Brooklyn NY 11233",
      "lapsed": true,
      "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2012927",
+    "address": "2409 CROTONA AVENUE",
+    "borough": "Bronx",
+    "zip": "10458",
+    "cd": 6,
+    "ll": [
+     40.8544,
+     -73.8834
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "BLUE OWL MANAGEMENT LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "36-36 33rd Street, Suite, Astoria NY 11106",
+     "lapsed": true,
+     "portfolio": 3,
      "contactKnown": false,
      "namedContact": true
     },
@@ -77278,39 +77285,6 @@
     }
    },
    {
-    "bin": "2124423",
-    "address": "1042 LELAND AVENUE",
-    "borough": "Bronx",
-    "zip": "10472",
-    "cd": 9,
-    "ll": [
-     40.8272,
-     -73.8624
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "NEXUS REALTY MANAGEMENT",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2026-09-01",
-     "address": "21-71 STEINWAY, Astoria NY 11105",
-     "lapsed": true,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3029631",
     "address": "95 EASTERN PARKWAY",
     "borough": "Brooklyn",
@@ -77336,6 +77310,39 @@
      "regEnd": "2027-09-01",
      "address": "745 NEREID AVE, Bronx NY 10466",
      "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "2124423",
+    "address": "1042 LELAND AVENUE",
+    "borough": "Bronx",
+    "zip": "10472",
+    "cd": 9,
+    "ll": [
+     40.8272,
+     -73.8624
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "NEXUS REALTY MANAGEMENT",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2026-09-01",
+     "address": "21-71 STEINWAY, Astoria NY 11105",
+     "lapsed": true,
      "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
@@ -77384,39 +77391,6 @@
     }
    },
    {
-    "bin": "2099642",
-    "address": "905A ELDER AVENUE",
-    "borough": "Bronx",
-    "zip": "10473",
-    "cd": 9,
-    "ll": [
-     40.822,
-     -73.8777
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "STORY AVENUE CONDOMINIUM",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "916A WHEELER AVENUE, A, BRONX NY 10473",
-     "lapsed": false,
-     "portfolio": 3,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "3021745",
     "address": "474 6 STREET",
     "borough": "Brooklyn",
@@ -77450,6 +77424,39 @@
     "isNew": false
    },
    {
+    "bin": "2099642",
+    "address": "905A ELDER AVENUE",
+    "borough": "Bronx",
+    "zip": "10473",
+    "cd": 9,
+    "ll": [
+     40.822,
+     -73.8777
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "STORY AVENUE CONDOMINIUM",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "916A WHEELER AVENUE, A, BRONX NY 10473",
+     "lapsed": false,
+     "portfolio": 3,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1025042",
     "address": "367 WEST   46 STREET",
     "borough": "Manhattan",
@@ -77474,39 +77481,6 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "367 WEST 46TH STREET, NYC NY 10036",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2007147",
-    "address": "1305 CLAY AVENUE",
-    "borough": "Bronx",
-    "zip": "10456",
-    "cd": 4,
-    "ll": [
-     40.835,
-     -73.9091
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "LLM Clay LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "140 Bayard St, Brooklyn NY 11222",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -77556,6 +77530,39 @@
     }
    },
    {
+    "bin": "2007147",
+    "address": "1305 CLAY AVENUE",
+    "borough": "Bronx",
+    "zip": "10456",
+    "cd": 4,
+    "ll": [
+     40.835,
+     -73.9091
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "LLM Clay LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "140 Bayard St, Brooklyn NY 11222",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1061747",
     "address": "540 WEST 140 STREET",
     "borough": "Manhattan",
@@ -77583,41 +77590,6 @@
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2010050",
-    "address": "793 FAIRMOUNT PLACE",
-    "borough": "Bronx",
-    "zip": "10460",
-    "cd": 6,
-    "ll": [
-     40.8428,
-     -73.8891
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "LEMLE & WOLFF INC.",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "5925 BROADWAY, BRONX NY 10463",
-     "confidence": "verified",
-     "contactSource": "lemlewolff.com",
-     "lapsed": false,
-     "portfolio": 7,
-     "contactKnown": true,
      "namedContact": true
     },
     "urgencyScore": 15,
@@ -77659,6 +77631,41 @@
     "isNew": false
    },
    {
+    "bin": "2010050",
+    "address": "793 FAIRMOUNT PLACE",
+    "borough": "Bronx",
+    "zip": "10460",
+    "cd": 6,
+    "ll": [
+     40.8428,
+     -73.8891
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "LEMLE & WOLFF INC.",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "5925 BROADWAY, BRONX NY 10463",
+     "confidence": "verified",
+     "contactSource": "lemlewolff.com",
+     "lapsed": false,
+     "portfolio": 7,
+     "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1036454",
     "address": "145 EAST 50 STREET",
     "borough": "Manhattan",
@@ -77685,39 +77692,6 @@
      "address": "18 E 50TH ST, 3RD FL, NEW YORK NY 10022",
      "lapsed": false,
      "portfolio": 4,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2015949",
-    "address": "3306 BAILEY AVENUE",
-    "borough": "Bronx",
-    "zip": "10463",
-    "cd": 8,
-    "ll": [
-     40.8797,
-     -73.9011
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "GA 3308 BAILEY AVE CORP",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "726 EAST 237TH ST, Bronx NY 10466",
-     "lapsed": false,
-     "portfolio": 1,
      "contactKnown": false,
      "namedContact": true
     },
@@ -77758,6 +77732,39 @@
     "isNew": false
    },
    {
+    "bin": "2015949",
+    "address": "3306 BAILEY AVENUE",
+    "borough": "Bronx",
+    "zip": "10463",
+    "cd": 8,
+    "ll": [
+     40.8797,
+     -73.9011
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "GA 3308 BAILEY AVE CORP",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "726 EAST 237TH ST, Bronx NY 10466",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
     "bin": "1046774",
     "address": "65 EAST 82 STREET",
     "borough": "Manhattan",
@@ -77782,6 +77789,39 @@
      "role": "Managing agent (HPD registration)",
      "regEnd": "2027-09-01",
      "address": "65 EAST 82ND ST, New York NY 10028",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3106774",
+    "address": "502A MAPLE STREET",
+    "borough": "Brooklyn",
+    "zip": "11225",
+    "cd": 9,
+    "ll": [
+     40.6612,
+     -73.9441
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "PROREALTY TEAM LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "233 MONITOR ST, Brooklyn NY 11222",
      "lapsed": false,
      "portfolio": 1,
      "contactKnown": false,
@@ -77826,39 +77866,6 @@
     "isNew": false
    },
    {
-    "bin": "3106774",
-    "address": "502A MAPLE STREET",
-    "borough": "Brooklyn",
-    "zip": "11225",
-    "cd": 9,
-    "ll": [
-     40.6612,
-     -73.9441
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "PROREALTY TEAM LLC",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "233 MONITOR ST, Brooklyn NY 11222",
-     "lapsed": false,
-     "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
     "bin": "1014517",
     "address": "147 WEST 14 STREET",
     "borough": "Manhattan",
@@ -77885,39 +77892,6 @@
      "address": "205 WEST 15 STREET, 1L, New York NY 10011",
      "lapsed": false,
      "portfolio": 1,
-     "contactKnown": false,
-     "namedContact": true
-    },
-    "urgencyScore": 15,
-    "isNew": false
-   },
-   {
-    "bin": "2099645",
-    "address": "911A ELDER AVENUE",
-    "borough": "Bronx",
-    "zip": "10473",
-    "cd": 9,
-    "ll": [
-     40.8221,
-     -73.8777
-    ],
-    "cycleEnd": null,
-    "issued": "2025-10-31",
-    "latest": "2025-10-31",
-    "violations": 1,
-    "subCycle": "C",
-    "deadline": "2026-12-31",
-    "monthsLeft": 1,
-    "openDays": 400,
-    "cycleYear": null,
-    "multifamily": true,
-    "agent": {
-     "company": "STORY AVENUE CONDOMINIUM",
-     "role": "Managing agent (HPD registration)",
-     "regEnd": "2027-09-01",
-     "address": "916A WHEELER AVENUE, A, BRONX NY 10473",
-     "lapsed": false,
-     "portfolio": 3,
      "contactKnown": false,
      "namedContact": true
     },
@@ -77961,6 +77935,39 @@
      "status": "Signed off",
      "signedOff": "2023-02-28"
     }
+   },
+   {
+    "bin": "2099645",
+    "address": "911A ELDER AVENUE",
+    "borough": "Bronx",
+    "zip": "10473",
+    "cd": 9,
+    "ll": [
+     40.8221,
+     -73.8777
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "STORY AVENUE CONDOMINIUM",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "916A WHEELER AVENUE, A, BRONX NY 10473",
+     "lapsed": false,
+     "portfolio": 3,
+     "contactKnown": false,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
    },
    {
     "bin": "1024977",
@@ -79923,6 +79930,39 @@
      "lapsed": false,
      "portfolio": 2,
      "contactKnown": true,
+     "namedContact": true
+    },
+    "urgencyScore": 15,
+    "isNew": false
+   },
+   {
+    "bin": "3036606",
+    "address": "1534 PARK PLACE",
+    "borough": "Brooklyn",
+    "zip": "11213",
+    "cd": 8,
+    "ll": [
+     40.6721,
+     -73.9265
+    ],
+    "cycleEnd": null,
+    "issued": "2025-10-31",
+    "latest": "2025-10-31",
+    "violations": 1,
+    "subCycle": "C",
+    "deadline": "2026-12-31",
+    "monthsLeft": 1,
+    "openDays": 400,
+    "cycleYear": null,
+    "multifamily": true,
+    "agent": {
+     "company": "1534 Park Place LLC",
+     "role": "Managing agent (HPD registration)",
+     "regEnd": "2027-09-01",
+     "address": "4118 14TH AVE, 199, Brooklyn NY 11219",
+     "lapsed": false,
+     "portfolio": 1,
+     "contactKnown": false,
      "namedContact": true
     },
     "urgencyScore": 15,
