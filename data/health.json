@@ -1,25 +1,92 @@
 {
- "updatedAt": 1796647569432,
+ "updatedAt": 1796655086998,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796647457749,
-  "finishedAt": 1796647569432,
-  "ms": 111683,
-  "outcome": "upstream",
-  "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
+  "startedAt": 1796650980862,
+  "finishedAt": 1796655086998,
+  "ms": 4106136,
+  "outcome": "failed",
+  "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
   "counts": null,
   "feedAt": "2026-12-07T08:35:36.764Z",
   "sources": {
    "facades": {
-    "ok": false,
+    "ok": true,
     "calls": 1,
-    "retries": 6,
+    "retries": 0,
+    "failures": 0,
+    "rows": 34321,
+    "ms": 21984,
+    "lastOkAt": 1796651002847
+   },
+   "hpd": {
+    "ok": true,
+    "calls": 44,
+    "retries": 47,
+    "failures": 0,
+    "rows": 1728,
+    "ms": 593735,
+    "lastOkAt": 1796651596679
+   },
+   "hpdContacts": {
+    "ok": true,
+    "calls": 35,
+    "retries": 38,
+    "failures": 0,
+    "rows": 5007,
+    "ms": 512959,
+    "lastOkAt": 1796652109649
+   },
+   "ecb": {
+    "ok": true,
+    "calls": 44,
+    "retries": 47,
+    "failures": 0,
+    "rows": 6255,
+    "ms": 705659,
+    "lastOkAt": 1796652815332
+   },
+   "acris": {
+    "ok": false,
+    "calls": 6,
+    "retries": 12,
     "failures": 1,
-    "rows": 0,
-    "ms": 111664,
-    "status": 500,
-    "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
-    "failedAt": 1796647569413
+    "rows": 224567,
+    "ms": 516558,
+    "lastOkAt": 1796653013861,
+    "status": 503,
+    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+    "failedAt": 1796653331920
+   },
+   "elevators": {
+    "ok": true,
+    "calls": 44,
+    "retries": 57,
+    "failures": 0,
+    "rows": 6017,
+    "ms": 892464,
+    "lastOkAt": 1796654224403
+   },
+   "permits": {
+    "ok": true,
+    "calls": 55,
+    "retries": 43,
+    "failures": 0,
+    "rows": 188,
+    "ms": 569181,
+    "lastOkAt": 1796654793597
+   },
+   "jobs": {
+    "ok": false,
+    "calls": 23,
+    "retries": 18,
+    "failures": 1,
+    "rows": 780,
+    "ms": 293372,
+    "lastOkAt": 1796654993745,
+    "status": 503,
+    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+    "failedAt": 1796655086974
    },
    "contacts": {
     "ok": true,
@@ -27,7 +94,7 @@
     "retries": 0,
     "failures": 0,
     "rows": 0,
-    "ms": 2,
+    "ms": 1,
     "detail": {
      "contacts": 509,
      "confirmed": 452,
@@ -43,22 +110,11 @@
      "fullPassAt": 1796600881596,
      "summary": "452 confirmed · 0 changed · 17 withdrawn · 38 unreachable · 13 unconfirmed · 6 held off the cards"
     },
-    "lastOkAt": 1796647570915
+    "lastOkAt": 1796655088832
    }
   }
  },
  "runs": [
-  {
-   "at": 1796277913523,
-   "ms": 314105,
-   "outcome": "upstream",
-   "failed": [
-    "hpd"
-   ],
-   "feedAt": "2026-12-03T05:07:39.295Z",
-   "counts": null,
-   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
-  },
   {
    "at": 1796281378598,
    "ms": 3420023,
@@ -2592,25 +2648,36 @@
    "feedAt": "2026-12-07T08:35:36.764Z",
    "counts": null,
    "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}"
+  },
+  {
+   "at": 1796650980862,
+   "ms": 4106136,
+   "outcome": "failed",
+   "failed": [
+    "acris",
+    "jobs"
+   ],
+   "feedAt": "2026-12-07T08:35:36.764Z",
+   "counts": null,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
   }
  ],
  "incidents": [
   {
-   "at": 1796647569413,
-   "lastAt": 1796647569413,
+   "at": 1796655086998,
+   "lastAt": 1796655086998,
    "lane": "hourly",
-   "source": "facades",
-   "status": 500,
-   "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
+   "source": "run",
+   "status": null,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
    "count": 1,
-   "resolvedAt": null,
-   "clockApart": true
+   "resolvedAt": null
   },
   {
-   "at": 1796644934840,
-   "lastAt": 1796644934840,
+   "at": 1796655086974,
+   "lastAt": 1796655086974,
    "lane": "hourly",
-   "source": "ecb",
+   "source": "jobs",
    "status": 503,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
    "count": 1,
@@ -2630,12 +2697,12 @@
   },
   {
    "at": 1796609915295,
-   "lastAt": 1796645041823,
+   "lastAt": 1796653331920,
    "lane": "hourly",
    "source": "acris",
    "status": 503,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 5,
+   "count": 6,
    "resolvedAt": null,
    "clockApart": true
   },
@@ -2648,6 +2715,28 @@
    "error": "serper: serpapi 429",
    "count": 600,
    "resolvedAt": null,
+   "clockApart": true
+  },
+  {
+   "at": 1796647569413,
+   "lastAt": 1796647569413,
+   "lane": "hourly",
+   "source": "facades",
+   "status": 500,
+   "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
+   "count": 1,
+   "resolvedAt": 1796651002847,
+   "clockApart": true
+  },
+  {
+   "at": 1796644934840,
+   "lastAt": 1796644934840,
+   "lane": "hourly",
+   "source": "ecb",
+   "status": 503,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+   "count": 1,
+   "resolvedAt": 1796652815332,
    "clockApart": true
   },
   {
@@ -3229,27 +3318,6 @@
    "count": 1,
    "resolvedAt": 1794225852259,
    "clockApart": true
-  },
-  {
-   "at": 1794211119141,
-   "lastAt": 1794211119141,
-   "lane": "hourly",
-   "source": "hpd",
-   "status": 500,
-   "error": "500: {\"message\":\"Internal error: please include code 6bb6d5cf-7f82-413d-a2f6-18128ed21408 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"6bb6d5cf-7f82-413d-a2f6-18128ed21408\"}}",
-   "count": 1,
-   "resolvedAt": 1794220197944,
-   "clockApart": true
-  },
-  {
-   "at": 1794208935164,
-   "lastAt": 1794208935164,
-   "lane": "hourly",
-   "source": "run",
-   "status": null,
-   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 1,
-   "resolvedAt": 1794220735854
   }
  ],
  "carry": {
