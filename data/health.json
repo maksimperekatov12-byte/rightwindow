@@ -1,65 +1,25 @@
 {
- "updatedAt": 1796645041846,
+ "updatedAt": 1796647569432,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796643934043,
-  "finishedAt": 1796645041846,
-  "ms": 1107803,
+  "startedAt": 1796647457749,
+  "finishedAt": 1796647569432,
+  "ms": 111683,
   "outcome": "upstream",
-  "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed",
+  "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
   "counts": null,
   "feedAt": "2026-12-07T08:35:36.764Z",
   "sources": {
    "facades": {
-    "ok": true,
-    "calls": 1,
-    "retries": 0,
-    "failures": 0,
-    "rows": 34321,
-    "ms": 28722,
-    "lastOkAt": 1796643962767
-   },
-   "hpd": {
-    "ok": true,
-    "calls": 44,
-    "retries": 24,
-    "failures": 0,
-    "rows": 1728,
-    "ms": 493173,
-    "lastOkAt": 1796644456005
-   },
-   "hpdContacts": {
-    "ok": true,
-    "calls": 35,
-    "retries": 19,
-    "failures": 0,
-    "rows": 5007,
-    "ms": 356144,
-    "lastOkAt": 1796644812154
-   },
-   "ecb": {
     "ok": false,
-    "calls": 3,
+    "calls": 1,
     "retries": 6,
     "failures": 1,
-    "rows": 176,
-    "ms": 122684,
-    "lastOkAt": 1796644840215,
-    "status": 503,
-    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796644934840
-   },
-   "acris": {
-    "ok": false,
-    "calls": 2,
-    "retries": 7,
-    "failures": 1,
-    "rows": 24567,
-    "ms": 106973,
-    "lastOkAt": 1796644953265,
-    "status": 503,
-    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796645041823
+    "rows": 0,
+    "ms": 111664,
+    "status": 500,
+    "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
+    "failedAt": 1796647569413
    },
    "contacts": {
     "ok": true,
@@ -67,7 +27,7 @@
     "retries": 0,
     "failures": 0,
     "rows": 0,
-    "ms": 1,
+    "ms": 2,
     "detail": {
      "contacts": 509,
      "confirmed": 452,
@@ -83,41 +43,11 @@
      "fullPassAt": 1796600881596,
      "summary": "452 confirmed · 0 changed · 17 withdrawn · 38 unreachable · 13 unconfirmed · 6 held off the cards"
     },
-    "lastOkAt": 1796645043279
+    "lastOkAt": 1796647570915
    }
   }
  },
  "runs": [
-  {
-   "at": 1796274459295,
-   "ms": 2137480,
-   "outcome": "degraded",
-   "failed": [
-    "acris",
-    "enrichment"
-   ],
-   "feedAt": "2026-12-03T05:07:39.295Z",
-   "counts": {
-    "facades": 800,
-    "gas": 397,
-    "carbon": 800,
-    "elevators": 543,
-    "contracts": 156,
-    "openings": 400,
-    "permits": 71,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 3,
-     "contracts": 41,
-     "openings": 130,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": "carried by the previous hour: acris"
-  },
   {
    "at": 1796277913523,
    "ms": 314105,
@@ -2651,9 +2581,31 @@
    "feedAt": "2026-12-07T08:35:36.764Z",
    "counts": null,
    "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed"
+  },
+  {
+   "at": 1796647457749,
+   "ms": 111683,
+   "outcome": "upstream",
+   "failed": [
+    "facades"
+   ],
+   "feedAt": "2026-12-07T08:35:36.764Z",
+   "counts": null,
+   "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}"
   }
  ],
  "incidents": [
+  {
+   "at": 1796647569413,
+   "lastAt": 1796647569413,
+   "lane": "hourly",
+   "source": "facades",
+   "status": 500,
+   "error": "500: {\"message\":\"Internal error: please include code 5a5455c7-b4f3-491a-8843-9c20bbee9328 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5a5455c7-b4f3-491a-8843-9c20bbee9328\"}}",
+   "count": 1,
+   "resolvedAt": null,
+   "clockApart": true
+  },
   {
    "at": 1796644934840,
    "lastAt": 1796644934840,
@@ -3298,17 +3250,6 @@
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
    "count": 1,
    "resolvedAt": 1794220735854
-  },
-  {
-   "at": 1794208935138,
-   "lastAt": 1794220387338,
-   "lane": "hourly",
-   "source": "hpdContacts",
-   "status": 503,
-   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 2,
-   "resolvedAt": 1794221630958,
-   "clockApart": true
   }
  ],
  "carry": {
