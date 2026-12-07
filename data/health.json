@@ -1,10 +1,10 @@
 {
- "updatedAt": 1796619457153,
+ "updatedAt": 1796622389115,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796618406937,
-  "finishedAt": 1796619457153,
-  "ms": 1050216,
+  "startedAt": 1796621918367,
+  "finishedAt": 1796622389115,
+  "ms": 470748,
   "outcome": "upstream",
   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
   "counts": null,
@@ -13,32 +13,23 @@
    "facades": {
     "ok": true,
     "calls": 1,
-    "retries": 2,
+    "retries": 1,
     "failures": 0,
     "rows": 34321,
-    "ms": 25973,
-    "lastOkAt": 1796618432912
+    "ms": 17688,
+    "lastOkAt": 1796621936055
    },
    "hpd": {
-    "ok": true,
-    "calls": 44,
-    "retries": 32,
-    "failures": 0,
-    "rows": 1728,
-    "ms": 527742,
-    "lastOkAt": 1796618960747
-   },
-   "hpdContacts": {
     "ok": false,
-    "calls": 33,
-    "retries": 23,
+    "calls": 26,
+    "retries": 25,
     "failures": 1,
-    "rows": 4649,
-    "ms": 496364,
-    "lastOkAt": 1796619348693,
+    "rows": 988,
+    "ms": 452953,
+    "lastOkAt": 1796622301378,
     "status": 503,
     "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796619457122
+    "failedAt": 1796622389089
    },
    "contacts": {
     "ok": true,
@@ -62,40 +53,11 @@
      "fullPassAt": 1796600881596,
      "summary": "451 confirmed · 0 changed · 18 withdrawn · 38 unreachable · 13 unconfirmed · 6 held off the cards"
     },
-    "lastOkAt": 1796619459588
+    "lastOkAt": 1796622390695
    }
   }
  },
  "runs": [
-  {
-   "at": 1796253847409,
-   "ms": 528457,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-12-02T23:24:07.409Z",
-   "counts": {
-    "facades": 800,
-    "gas": 397,
-    "carbon": 800,
-    "elevators": 543,
-    "contracts": 158,
-    "openings": 400,
-    "permits": 72,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 3,
-     "contracts": 41,
-     "openings": 127,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1796257260582,
    "ms": 662319,
@@ -2700,9 +2662,31 @@
    "feedAt": "2026-12-06T23:48:26.553Z",
    "counts": null,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
+  },
+  {
+   "at": 1796621918367,
+   "ms": 470748,
+   "outcome": "upstream",
+   "failed": [
+    "hpd"
+   ],
+   "feedAt": "2026-12-06T23:48:26.553Z",
+   "counts": null,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
   }
  ],
  "incidents": [
+  {
+   "at": 1796622389089,
+   "lastAt": 1796622389089,
+   "lane": "hourly",
+   "source": "hpd",
+   "status": 503,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+   "count": 1,
+   "resolvedAt": null,
+   "clockApart": true
+  },
   {
    "at": 1796619457153,
    "lastAt": 1796619457153,
@@ -3346,17 +3330,6 @@
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
    "count": 1,
    "resolvedAt": 1794208536646,
-   "clockApart": true
-  },
-  {
-   "at": 1794206545949,
-   "lastAt": 1794206545949,
-   "lane": "hourly",
-   "source": "mandates",
-   "status": 500,
-   "error": "500: {\"message\":\"Internal error: please include code 255327af-e2b4-440a-a782-206f133deb29 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"255327af-e2b4-440a-a782-206f133deb29\"}}",
-   "count": 1,
-   "resolvedAt": 1794219232915,
    "clockApart": true
   }
  ],
