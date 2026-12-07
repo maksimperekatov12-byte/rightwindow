@@ -1,83 +1,65 @@
 {
- "updatedAt": 1796610821605,
+ "updatedAt": 1796613452850,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796608102583,
-  "finishedAt": 1796610821605,
-  "ms": 2719022,
+  "startedAt": 1796611417278,
+  "finishedAt": 1796613452850,
+  "ms": 2035572,
   "outcome": "upstream",
-  "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+  "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed",
   "counts": null,
   "feedAt": "2026-12-06T23:48:26.553Z",
   "sources": {
    "facades": {
     "ok": true,
     "calls": 1,
-    "retries": 0,
+    "retries": 4,
     "failures": 0,
     "rows": 34321,
-    "ms": 19305,
-    "lastOkAt": 1796608121888
+    "ms": 45032,
+    "lastOkAt": 1796611462311
    },
    "hpd": {
     "ok": true,
     "calls": 44,
-    "retries": 19,
+    "retries": 32,
     "failures": 0,
     "rows": 1728,
-    "ms": 378845,
-    "lastOkAt": 1796608500836
+    "ms": 536843,
+    "lastOkAt": 1796611999248
    },
    "hpdContacts": {
     "ok": true,
     "calls": 35,
-    "retries": 19,
+    "retries": 17,
     "failures": 0,
     "rows": 5007,
-    "ms": 286766,
-    "lastOkAt": 1796608787613
+    "ms": 284868,
+    "lastOkAt": 1796612284125
    },
    "ecb": {
-    "ok": true,
-    "calls": 44,
-    "retries": 29,
-    "failures": 0,
-    "rows": 6255,
-    "ms": 562899,
-    "lastOkAt": 1796609350543
+    "ok": false,
+    "calls": 12,
+    "retries": 18,
+    "failures": 1,
+    "rows": 1089,
+    "ms": 293049,
+    "lastOkAt": 1796612460885,
+    "status": 500,
+    "error": "500: {\"message\":\"Internal error: please include code 1b438ce2-9941-4cfa-ba00-c5bac34cfc88 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"1b438ce2-9941-4cfa-ba00-c5bac34cfc88\"}}",
+    "failedAt": 1796612577183
    },
    "acris": {
     "ok": false,
-    "calls": 4,
-    "retries": 12,
+    "calls": 14,
+    "retries": 23,
     "failures": 1,
-    "rows": 124567,
-    "ms": 564730,
-    "lastOkAt": 1796609603402,
-    "status": 503,
-    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796609915295
-   },
-   "elevators": {
-    "ok": true,
-    "calls": 44,
-    "retries": 33,
-    "failures": 0,
-    "rows": 6017,
-    "ms": 604016,
-    "lastOkAt": 1796610519330
-   },
-   "permits": {
-    "ok": false,
-    "calls": 17,
-    "retries": 17,
-    "failures": 1,
-    "rows": 33,
-    "ms": 302239,
-    "lastOkAt": 1796610732295,
-    "status": 503,
-    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796610821573
+    "rows": 578981,
+    "ms": 875518,
+    "lastOkAt": 1796613264060,
+    "status": null,
+    "error": "The operation was aborted due to timeout",
+    "failedAt": 1796613452821
    },
    "contacts": {
     "ok": true,
@@ -101,40 +83,11 @@
      "fullPassAt": 1796600881596,
      "summary": "451 confirmed · 0 changed · 18 withdrawn · 38 unreachable · 13 unconfirmed · 6 held off the cards"
     },
-    "lastOkAt": 1796610823405
+    "lastOkAt": 1796613454665
    }
   }
  },
  "runs": [
-  {
-   "at": 1796243549615,
-   "ms": 746885,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-12-02T20:32:29.615Z",
-   "counts": {
-    "facades": 800,
-    "gas": 397,
-    "carbon": 800,
-    "elevators": 542,
-    "contracts": 158,
-    "openings": 400,
-    "permits": 74,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 3,
-     "contracts": 41,
-     "openings": 111,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1796247017951,
    "ms": 581383,
@@ -2791,9 +2744,32 @@
    "feedAt": "2026-12-06T23:48:26.553Z",
    "counts": null,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
+  },
+  {
+   "at": 1796611417278,
+   "ms": 2035572,
+   "outcome": "upstream",
+   "failed": [
+    "ecb",
+    "acris"
+   ],
+   "feedAt": "2026-12-06T23:48:26.553Z",
+   "counts": null,
+   "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed"
   }
  ],
  "incidents": [
+  {
+   "at": 1796612577183,
+   "lastAt": 1796612577183,
+   "lane": "hourly",
+   "source": "ecb",
+   "status": 500,
+   "error": "500: {\"message\":\"Internal error: please include code 1b438ce2-9941-4cfa-ba00-c5bac34cfc88 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"1b438ce2-9941-4cfa-ba00-c5bac34cfc88\"}}",
+   "count": 1,
+   "resolvedAt": null,
+   "clockApart": true
+  },
   {
    "at": 1796610821573,
    "lastAt": 1796610821573,
@@ -2807,12 +2783,12 @@
   },
   {
    "at": 1796609915295,
-   "lastAt": 1796609915295,
+   "lastAt": 1796613452821,
    "lane": "hourly",
    "source": "acris",
    "status": 503,
-   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 1,
+   "error": "The operation was aborted due to timeout",
+   "count": 2,
    "resolvedAt": null,
    "clockApart": true
   },
@@ -3438,17 +3414,6 @@
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
    "count": 10,
    "resolvedAt": 1794249449373,
-   "clockApart": true
-  },
-  {
-   "at": 1794159915034,
-   "lastAt": 1794166028726,
-   "lane": "hourly",
-   "source": "acris",
-   "status": null,
-   "error": "The operation was aborted due to timeout",
-   "count": 2,
-   "resolvedAt": 1794169339301,
    "clockApart": true
   }
  ],
