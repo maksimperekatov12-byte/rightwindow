@@ -1,10 +1,10 @@
 {
- "updatedAt": 1796710364511,
+ "updatedAt": 1796713056463,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796709855231,
-  "finishedAt": 1796710364511,
-  "ms": 509280,
+  "startedAt": 1796712597064,
+  "finishedAt": 1796713056463,
+  "ms": 459399,
   "outcome": "upstream",
   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
   "counts": null,
@@ -13,23 +13,23 @@
    "facades": {
     "ok": true,
     "calls": 1,
-    "retries": 6,
+    "retries": 1,
     "failures": 0,
     "rows": 34323,
-    "ms": 124792,
-    "lastOkAt": 1796709980024
+    "ms": 8467,
+    "lastOkAt": 1796712605532
    },
    "hpd": {
     "ok": false,
-    "calls": 11,
-    "retries": 28,
+    "calls": 20,
+    "retries": 31,
     "failures": 1,
-    "rows": 435,
-    "ms": 384366,
-    "lastOkAt": 1796710267539,
+    "rows": 773,
+    "ms": 450807,
+    "lastOkAt": 1796712967732,
     "status": 503,
     "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796710364484
+    "failedAt": 1796713056434
    },
    "contacts": {
     "ok": true,
@@ -53,40 +53,11 @@
      "fullPassAt": 1796693554406,
      "summary": "405 confirmed · 0 changed · 17 withdrawn · 39 unreachable · 34 unconfirmed · 5 held off the cards · 8 not yet checked"
     },
-    "lastOkAt": 1796710366183
+    "lastOkAt": 1796713058281
    }
   }
  },
  "runs": [
-  {
-   "at": 1796321781520,
-   "ms": 842304,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-12-03T18:16:21.520Z",
-   "counts": {
-    "facades": 800,
-    "gas": 397,
-    "carbon": 800,
-    "elevators": 543,
-    "contracts": 158,
-    "openings": 400,
-    "permits": 72,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 3,
-     "contracts": 45,
-     "openings": 130,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1796325193544,
    "ms": 806907,
@@ -2573,17 +2544,28 @@
    "feedAt": "2026-12-08T03:34:41.166Z",
    "counts": null,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
+  },
+  {
+   "at": 1796712597064,
+   "ms": 459399,
+   "outcome": "upstream",
+   "failed": [
+    "hpd"
+   ],
+   "feedAt": "2026-12-08T03:34:41.166Z",
+   "counts": null,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
   }
  ],
  "incidents": [
   {
    "at": 1796710364484,
-   "lastAt": 1796710364484,
+   "lastAt": 1796713056434,
    "lane": "hourly",
    "source": "hpd",
    "status": 503,
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 1,
+   "count": 2,
    "resolvedAt": null,
    "clockApart": true
   },
