@@ -1,12 +1,12 @@
 {
- "updatedAt": 1796799034935,
+ "updatedAt": 1796801524041,
  "last": {
   "lane": "hourly",
-  "startedAt": 1796797592009,
-  "finishedAt": 1796799034935,
-  "ms": 1442926,
+  "startedAt": 1796801102870,
+  "finishedAt": 1796801524041,
+  "ms": 421171,
   "outcome": "upstream",
-  "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed",
+  "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
   "counts": null,
   "feedAt": "2026-12-09T04:41:58.919Z",
   "sources": {
@@ -16,50 +16,20 @@
     "retries": 0,
     "failures": 0,
     "rows": 34333,
-    "ms": 13955,
-    "lastOkAt": 1796797605966
+    "ms": 22371,
+    "lastOkAt": 1796801125242
    },
    "hpd": {
-    "ok": true,
-    "calls": 44,
-    "retries": 0,
-    "failures": 0,
-    "rows": 1727,
-    "ms": 76266,
-    "lastOkAt": 1796797682324
-   },
-   "hpdContacts": {
-    "ok": true,
+    "ok": false,
     "calls": 35,
-    "retries": 15,
-    "failures": 0,
-    "rows": 5004,
-    "ms": 319289,
-    "lastOkAt": 1796798001621
-   },
-   "ecb": {
-    "ok": false,
-    "calls": 21,
-    "retries": 36,
+    "retries": 21,
     "failures": 1,
-    "rows": 2681,
-    "ms": 593856,
-    "lastOkAt": 1796798505726,
+    "rows": 1326,
+    "ms": 398660,
+    "lastOkAt": 1796801434382,
     "status": 503,
     "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796798595490
-   },
-   "acris": {
-    "ok": false,
-    "calls": 10,
-    "retries": 18,
-    "failures": 1,
-    "rows": 419746,
-    "ms": 439342,
-    "lastOkAt": 1796798899389,
-    "status": 503,
-    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-    "failedAt": 1796799034910
+    "failedAt": 1796801524011
    },
    "contacts": {
     "ok": true,
@@ -83,40 +53,11 @@
      "fullPassAt": 1796797567594,
      "summary": "392 confirmed · 0 changed · 16 withdrawn · 59 unreachable · 28 unconfirmed · 5 held off the cards · 6 not yet checked"
     },
-    "lastOkAt": 1796799037174
+    "lastOkAt": 1796801525795
    }
   }
  },
  "runs": [
-  {
-   "at": 1796393779968,
-   "ms": 3062599,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-12-04T14:16:19.968Z",
-   "counts": {
-    "facades": 800,
-    "gas": 397,
-    "carbon": 800,
-    "elevators": 544,
-    "contracts": 158,
-    "openings": 400,
-    "permits": 71,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 3,
-     "contracts": 44,
-     "openings": 101,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1796397200592,
    "ms": 2525647,
@@ -2506,9 +2447,31 @@
    "feedAt": "2026-12-09T04:41:58.919Z",
    "counts": null,
    "error": "2 enrichment stages degraded (ecb, acris) — refusing to publish a hollow feed"
+  },
+  {
+   "at": 1796801102870,
+   "ms": 421171,
+   "outcome": "upstream",
+   "failed": [
+    "hpd"
+   ],
+   "feedAt": "2026-12-09T04:41:58.919Z",
+   "counts": null,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
   }
  ],
  "incidents": [
+  {
+   "at": 1796801524011,
+   "lastAt": 1796801524011,
+   "lane": "hourly",
+   "source": "hpd",
+   "status": 503,
+   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+   "count": 1,
+   "resolvedAt": null,
+   "clockApart": true
+  },
   {
    "at": 1796798595490,
    "lastAt": 1796798595490,
@@ -3153,17 +3116,6 @@
    "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
    "count": 1,
    "resolvedAt": 1795607687374,
-   "clockApart": true
-  },
-  {
-   "at": 1795572873057,
-   "lastAt": 1795572873057,
-   "lane": "hourly",
-   "source": "acris",
-   "status": null,
-   "error": "The operation was aborted due to timeout",
-   "count": 1,
-   "resolvedAt": 1795575963874,
    "clockApart": true
   }
  ],
