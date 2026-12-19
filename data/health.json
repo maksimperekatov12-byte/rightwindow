@@ -1,10 +1,10 @@
 {
- "updatedAt": 1797719683806,
+ "updatedAt": 1797723175412,
  "last": {
   "lane": "hourly",
-  "startedAt": 1797719596207,
-  "finishedAt": 1797719683806,
-  "ms": 87599,
+  "startedAt": 1797723087187,
+  "finishedAt": 1797723175412,
+  "ms": 88225,
   "outcome": "upstream",
   "error": "503: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n    <ti",
   "counts": null,
@@ -16,10 +16,10 @@
     "retries": 6,
     "failures": 1,
     "rows": 0,
-    "ms": 87584,
+    "ms": 88208,
     "status": 503,
     "error": "503: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  ",
-    "failedAt": 1797719683791
+    "failedAt": 1797723175397
    },
    "contacts": {
     "ok": true,
@@ -43,40 +43,11 @@
      "fullPassAt": 1797709863953,
      "summary": "428 confirmed · 0 changed · 18 withdrawn · 54 unreachable · 13 unconfirmed · 5 held off the cards"
     },
-    "lastOkAt": 1797719684978
+    "lastOkAt": 1797723176656
    }
   }
  },
  "runs": [
-  {
-   "at": 1797394783729,
-   "ms": 651731,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-12-16T04:19:43.729Z",
-   "counts": {
-    "facades": 800,
-    "gas": 429,
-    "carbon": 800,
-    "elevators": 541,
-    "contracts": 164,
-    "openings": 400,
-    "permits": 75,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 3,
-     "contracts": 33,
-     "openings": 104,
-     "gas": 0,
-     "carbon": 0,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1797398176126,
    "ms": 659831,
@@ -2813,17 +2784,28 @@
    "feedAt": "2026-12-19T21:34:33.981Z",
    "counts": null,
    "error": "503: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n    <ti"
+  },
+  {
+   "at": 1797723087187,
+   "ms": 88225,
+   "outcome": "upstream",
+   "failed": [
+    "facades"
+   ],
+   "feedAt": "2026-12-19T21:34:33.981Z",
+   "counts": null,
+   "error": "503: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n    <ti"
   }
  ],
  "incidents": [
   {
    "at": 1797719683791,
-   "lastAt": 1797719683791,
+   "lastAt": 1797723175397,
    "lane": "hourly",
    "source": "facades",
    "status": 503,
    "error": "503: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  ",
-   "count": 1,
+   "count": 2,
    "resolvedAt": null,
    "clockApart": true
   },
