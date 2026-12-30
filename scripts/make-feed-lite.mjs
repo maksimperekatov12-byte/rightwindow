@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { readAppRules } from './app-rules.mjs';
+import { freshSignals } from '../lib/trade-filters.mjs';
 
 const SRC = new URL('../src/data/feed.json', import.meta.url);
 const OUT = new URL('../src/data/feed-lite.json', import.meta.url);
@@ -60,6 +61,8 @@ export function buildLite(d, { PROFILES, COHORTS, REG_COHORTS } = readAppRules()
       // trade pages and the coverage table all weigh these.
       ...Object.fromEntries(SLICED.map((k) => [k, d[k].feed.length])),
       facadeFines: Math.round(d.facades.feed.reduce((s, c) => s + (c.finesOwed || 0), 0)),
+      // "N fresh signals" on the news line.
+      signals: freshSignals(d),
       // The facade register as each trade sees it (equipment, property
       // management and code attorneys filter it).
       facadesFor: Object.fromEntries(withFacade.map(([k, p]) => [k, facadePool(p).length])),

@@ -13,6 +13,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { buildLite, ROWS } from './make-feed-lite.mjs';
 import { readAppRules } from './app-rules.mjs';
+import { freshSignals } from '../lib/trade-filters.mjs';
 
 const feed = JSON.parse(readFileSync(new URL('../src/data/feed.json', import.meta.url)));
 const rules = readAppRules();
@@ -63,6 +64,8 @@ const CHECKS = {
   // App.jsx facadeFines
   facadeFines: () =>
     assert.equal(meta.facadeFines, Math.round(feed.facades.feed.reduce((s, c) => s + (c.finesOwed || 0), 0)), 'facadeFines'),
+  // App.jsx newSignals
+  signals: () => assert.equal(meta.signals, freshSignals(feed), 'fresh signals'),
   // App.jsx vertSize.facades and tradeVolume's facade count; lite reads
   // meta.facadesFor[trade] ?? meta.facades.
   facadesFor: () => {

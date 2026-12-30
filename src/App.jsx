@@ -11,6 +11,7 @@ import DataPage from './Data.jsx';
 import { NO_LESSON, reasonsFor, reasonsForFeed, rulesFrom, taughtAway as taughtBy, describeRules, title } from './learn.js';
 import { resolveMoney, defaultCapacity, medianOf } from '../lib/deal-basis.mjs';
 import { SOURCES, newestStamp } from '../lib/sources.mjs';
+import { ENABLED_REGISTERS, freshOf, freshSignals, isOn, tradeOn } from '../lib/trade-filters.mjs';
 import TradesPage from './Trades.jsx';
 
 const YEAR = new Date().getFullYear();
@@ -603,7 +604,7 @@ const MANDATES = {
         : `Re: ${title(c.address)} — DOB has an open Local Law 97 violation on this building for an unfiled emissions report. We can get the report filed and scope what it takes to get under the cap.`,
   },
 };
-const mandateKeys = Object.keys(MANDATES);
+const mandateKeys = Object.keys(MANDATES).filter((k) => isOn(k));
 
 // Nobody buys this for the three-dimensional block of buildings, so it must
 // never sit between opening the page and reaching the first card. Three gates
@@ -657,7 +658,7 @@ const HEROES = {
   elevators: { Scene: Massing, variant: 'elevators', cap: 'CAT1 cycle skipped · Dec 31 still open' },
   carbon: { Scene: Massing, variant: 'carbon', cap: 'Emissions report owed · cited this summer' },
   contracts: { Scene: CivicWorks, cap: 'Bid window open · winner not named' },
-  openings: { Scene: Storefronts, cap: 'Licence pending · vendors not chosen' },
+  openings: { Scene: Storefronts, cap: 'License pending · vendors not chosen' },
 };
 
 // three.js cannot read CSS variables, so the live theme is handed over by hand.
@@ -928,7 +929,7 @@ const COHORTS = {
   openBid: { label: 'Still open', of: (c) => c.kind === 'SOLICITATION' || c.kind === 'INTENT' },
   buildWork: { label: 'Construction', of: (c) => /construction|architect|engineer/i.test(c.category || '') },
   notOpenYet: { label: 'Not open yet', of: (c) => c.src === 'dohmh' },
-  pouring: { label: 'Liquour licence', of: (c) => c.src === 'sla' },
+  pouring: { label: 'Liquor license', of: (c) => c.src === 'sla' },
 };
 // Which cohorts a register offers. The trade's own list wins on facades.
 const REG_COHORTS = {
@@ -992,12 +993,12 @@ const TICKET = {
 };
 const homeVertical = (k) => {
   const p = PROFILES[k];
-  if (p?.facade) return 'facades';
-  if (p?.cNeed) return 'contracts';
-  if (p?.oNeed) return 'openings';
+  if (p?.facade && isOn('facades')) return 'facades';
+  if (p?.cNeed && isOn('contracts')) return 'contracts';
+  if (p?.oNeed && isOn('openings')) return 'openings';
   // A mandates-only trade (elevator, plumber, retrofit) lives in its register,
   // not in facades — this used to seed the elevator trade's ticket with 25000.
-  return Object.keys(p?.mandates || {})[0] || 'facades';
+  return Object.keys(p?.mandates || {}).find((r) => isOn(r)) || ENABLED_REGISTERS[0];
 };
 // Exact, with no fallback in either direction. Borrowing another profile's
 // number would put a restoration contractor's figure in front of an inspector;
@@ -1019,6 +1020,9 @@ const SIGNALS_OFF = {
   restoration: ['ELEV_DUE'],
   equipment: ['ELEV_DUE'],
 };
+// With the elevator register off the lift test speaks to nobody on a closed
+// card. The open card keeps its elevator row, and the ranking is untouched.
+const signalsOff = (k) => (isOn('elevators') ? SIGNALS_OFF[k] || [] : ['ELEV_DUE']);
 
 const BADGE = {
   NON_FILER: 'No Cycle 10 filing',
@@ -1050,10 +1054,17 @@ const VERTICALS = [
   { key: 'carbon', label: 'Carbon' },
   { key: 'contracts', label: 'City contracts' },
   { key: 'openings', label: 'New openings' },
-];
-// The register each kind of card link (#b/…, #g/…) belongs to.
+].filter((v) => isOn(v.key));
+const REG_COUNT = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'][ENABLED_REGISTERS.length];
+// The register each kind of card link (#b/…, #g/…) belongs to. A link into a
+// register that is switched off is no card link: it opens the front page.
 const CARD_REG = { b: 'facades', g: 'gas', e: 'elevators', k: 'carbon', c: 'contracts', o: 'openings' };
-const cardLinkReg = () => CARD_REG[(location.hash.match(/^#(b|c|g|e|k|o)\//) || [])[1]] || null;
+const cardLinkReg = () => {
+  const reg = CARD_REG[(location.hash.match(/^#(b|c|g|e|k|o)\//) || [])[1]];
+  return isOn(reg) ? reg : null;
+};
+// A trade the page can open on: one it knows, with a register switched on.
+const offered = (k) => Boolean(PROFILES[k]) && tradeOn(k);
 
 function CountUp({ value, prefix = '' }) {
   const ref = useRef(null);
@@ -1302,13 +1313,12 @@ export default function App() {
   const invite = useRef(readInvite()).current;
   const hashTrade = (location.hash.match(/^#t\/([a-z]+)$/) || [])[1] || null;
   const [route, setRoute] = useState(initialRoute);
-  const deepLinked = useRef(Boolean(location.hash.match(/^#(b|c|g|e|k|o)\//)));
-  const [profileKey, setProfileKey] = useState(() =>
-    invite.trade && PROFILES[invite.trade]
-      ? invite.trade
-      : hashTrade && PROFILES[hashTrade]
-        ? hashTrade
-        : loadLS('rw.profile', null),
+  const deepLinked = useRef(Boolean(cardLinkReg()));
+  // A trade whose registers are all off (an old #t/plumber link, or one saved
+  // on this device) opens the front page. What was saved stays saved, so the
+  // trade comes back with its register.
+  const [profileKey, setProfileKey] = useState(
+    () => [invite.trade, hashTrade, loadLS('rw.profile', null)].find(offered) || null,
   );
   // Never open on arrival. A stranger gives this page twenty seconds, and a
   // modal over a blurred feed asks them to classify themselves before showing
@@ -1337,7 +1347,7 @@ export default function App() {
   // page is Gas piping), and a card link names its own. Seeded here so the
   // first paint is already right — a #g/ link whose card is past the lite
   // slice used to paint the facade register until the full feed arrived.
-  const [vertical, setVertical] = useState(() => cardLinkReg() || invite.reg || 'facades');
+  const [vertical, setVertical] = useState(() => cardLinkReg() || invite.reg || ENABLED_REGISTERS[0]);
   // Six tabs of equal weight is an unmade decision. With no trade chosen the
   // row holds the three registers that pass the bar — figure rests on a city
   // record, buyer is a building-services contractor, deadline is real and
@@ -1627,7 +1637,7 @@ export default function App() {
     const onHash = () => {
       setRoute(routeFromHash());
       const t = (location.hash.match(/^#t\/([a-z]+)$/) || [])[1];
-      if (t && PROFILES[t]) {
+      if (offered(t)) {
         setProfileKey(t);
         saveLS('rw.profile', t);
         setShowOnboard(false);
@@ -1654,7 +1664,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (hashTrade && PROFILES[hashTrade]) saveLS('rw.profile', hashTrade);
+    if (offered(hashTrade)) saveLS('rw.profile', hashTrade);
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     const onChange = (e) => setSystemDark(e.matches);
     mq.addEventListener('change', onChange);
@@ -1788,11 +1798,10 @@ export default function App() {
 
   const forcedVert = useRef(null);
   if (forcedVert.current === null) {
-    const m = location.hash.match(/^#(b|c|g|e|k|o)\//);
     // A card link pins its register; so does an invitation that names one —
     // otherwise the "open where the work is" rule would bounce a plumber off
     // the gas register the email promised him.
-    forcedVert.current = m ? CARD_REG[m[1]] : invite.reg || '';
+    forcedVert.current = cardLinkReg() || invite.reg || '';
   }
   // "No facade, no contracts, no openings" used to mean "exploring" — until
   // the elevator trade became mandates-only and got classified as a tourist.
@@ -2022,7 +2031,7 @@ export default function App() {
       if (onlyWorking && !['contacted', 'won'].includes(fb['b:' + c.bin]?.s)) return false;
       if (onlyPortfolio && !portfolio.includes(c.bin)) return false;
       if (onlyWatch && !isWatched('b:' + c.bin)) return false;
-      if (onlyNew && !(c.isNew || c.fresh?.length)) return false;
+      if (onlyNew && !(c.isNew || freshOf(c).length)) return false;
       if (!q) return true;
       if (zips) return Boolean(c.zip) && zips.includes(c.zip);
       return [c.address, c.owner, c.priorQewi, c.agent?.company, c.agent?.name, c.zip]
@@ -2378,9 +2387,9 @@ export default function App() {
   const bigEnough = matchedVerts.filter((v) => v.key === forcedVert.current || vertSize[v.key] >= MIN_LIST);
   const matchedVertKeys = (bigEnough.length ? bigEnough : matchedVerts).map((v) => v.key);
   // A chosen trade sees ONLY its own registers (a marketing shop never gets
-  // the facade register). With no trade, the default row is facades · carbon ·
-  // elevators, the rest behind "+3 more" for the session.
-  const DEFAULT_ROW = ['facades', 'carbon', 'elevators'];
+  // the facade register). With no trade, the default row is the first three
+  // registers switched on, the rest behind "+N more" for the session.
+  const DEFAULT_ROW = ENABLED_REGISTERS.slice(0, 3);
   const allMatched = bigEnough.length ? bigEnough : matchedVerts.length ? matchedVerts.slice(0, 1) : VERTICALS.slice(0, 1);
   const visibleVerts =
     isExplore && !rowOpen
@@ -2400,7 +2409,8 @@ export default function App() {
     }
     // Otherwise open where the work is. Property management matched on facades
     // and landed on seven cards while its twelve hundred sat two tabs away.
-    const best = [...visibleVerts].sort((a, b) => (vertSize[b.key] || 0) - (vertSize[a.key] || 0))[0];
+    // Somebody who named no trade starts on the first tab.
+    const best = isExplore ? null : [...visibleVerts].sort((a, b) => (vertSize[b.key] || 0) - (vertSize[a.key] || 0))[0];
     const next = (best || visibleVerts[0]).key;
     if (next !== vertical) setVertical(next);
   }, [profileKey, vertical, visibleVerts.map((v) => v.key).join()]);
@@ -2414,13 +2424,13 @@ export default function App() {
       const p = PROFILES[k];
       // A sliced facade register is counted from meta, as each trade filters it
       // — the trade pages used to read "24 buildings" and "nothing open today".
-      const f = !p.facade
+      const f = !p.facade || !isOn('facades')
         ? 0
         : sliced('facades')
           ? (data.meta.facadesFor[k] ?? data.meta.facades)
           : data.facades.feed.filter(p.facade.fFilter || (() => true)).length;
-      const c = p.cNeed ? liveContracts.filter(p.cFilter || (() => true)).length : 0;
-      const o = p.oNeed ? liveOpenings.filter(p.oFilter || (() => true)).length : 0;
+      const c = p.cNeed && isOn('contracts') ? liveContracts.filter(p.cFilter || (() => true)).length : 0;
+      const o = p.oNeed && isOn('openings') ? liveOpenings.filter(p.oFilter || (() => true)).length : 0;
       // The building registers count too, or the picker ranks a trade by the
       // one register it happens to share with everyone else.
       const mand = mandateKeys.reduce((n, key) => n + (p.mandates?.[key] ? regSize(key) : 0), 0);
@@ -2435,7 +2445,7 @@ export default function App() {
   // "Just exploring" is offered as its own row below rather than buried at the
   // end of fifteen tiles, so a visitor who does not want to classify themselves
   // can see a way in without expanding anything.
-  const pickable = orderedTrades.filter((k) => k !== 'explore');
+  const pickable = orderedTrades.filter((k) => k !== 'explore' && tradeOn(k));
   // Facade engineering leads the grid by hand: it is the product's deepest
   // register and the trade a first visitor most likely is. Everything else
   // keeps the measured-volume order.
@@ -2459,11 +2469,12 @@ export default function App() {
   // an awards-only broker was told 27 contracts were new when its base held 25.
   const myVerts = new Set(matchedVertKeys);
   const newContracts = contractsBase.filter((c) => c.isNew).length;
+  const newSignals = data.lite ? data.meta.signals : freshSignals(data);
   const newParts = [
     myVerts.has('facades') && wn.buildings && wn.buildings < regSize('facades')
       ? `${wn.buildings} building${wn.buildings > 1 ? 's' : ''}`
       : null,
-    myVerts.has('facades') && wn.signals ? `${wn.signals} fresh signal${wn.signals > 1 ? 's' : ''}` : null,
+    myVerts.has('facades') && newSignals ? `${newSignals} fresh signal${newSignals > 1 ? 's' : ''}` : null,
     // A register cannot be a hundred per cent new in forty-eight hours. If the
     // count equals the register, it is a first build being announced as news.
     ...mandateKeys.map((k) => {
@@ -2477,6 +2488,9 @@ export default function App() {
     myVerts.has('openings') && wn.openings ? `${wn.openings} venue filing${wn.openings > 1 ? 's' : ''}` : null,
   ].filter(Boolean);
   const hasNew = newParts.length > 0;
+  // "Show only new" is offered when there is a new card to show, not when the
+  // only news in the line is on another tab.
+  const canShowNew = vertical === 'facades' && Boolean(wn.buildings || newSignals);
   const pulled = new Date(data.generatedAt);
   const ago = (t) => {
     const m = Math.max(0, Math.round((now - t) / 60000));
@@ -2513,7 +2527,10 @@ export default function App() {
   const cityClock = newestStamp({ ...(data.sourcesAt || {}), ...(live?.sourcesAt || {}) });
   const dataAt = cityClock?.at || live?.changedAt || pulled.getTime();
   const agoLabel = ago(dataAt);
-  const cityByLabel = cityClock ? SOURCES[cityClock.key]?.label || cityClock.key : null;
+  // The clock runs on every record we read; one that only a switched-off
+  // register shows is not named on hover.
+  const clockRegs = { awards: ['contracts'], mandates: ['gas', 'carbon'], elevators: ['elevators'] }[cityClock?.key];
+  const cityByLabel = cityClock && (!clockRegs || clockRegs.some(isOn)) ? SOURCES[cityClock.key]?.label || cityClock.key : null;
   // What the greeting line counts: the rows actually on screen for the ZIPs the
   // invitation named. Computed from the same list the feed renders, so the
   // sentence cannot disagree with the page under it — and it names the ZIPs in
@@ -2581,7 +2598,7 @@ export default function App() {
   const liteLink = useRef(null);
   useEffect(() => {
     const m = location.hash.match(/^#(b|c|g|e|k|o)\/(.+)$/);
-    if (!m) {
+    if (!m || !cardLinkReg()) {
       lastDeepLink.current = null;
       return;
     }
@@ -3095,7 +3112,7 @@ export default function App() {
           ? awardsOnly
             ? 'Awards from the City Record with the winning vendor and the agency named on every notice. Each winner has about two weeks to line up bonding, working capital, subs and crews before mobilization.'
             : 'Open solicitations with a filed deadline and the agency officer named on the notice — plus the awards that just landed, where the winner has two weeks to line up subs and bonding.'
-          : 'Two records, both public. A liquor licence often comes before an opening — about a third of new licences are issued before the doors open. A Health Department permit with no inspection against it names one that has not opened at all — and prints the number to ring.';
+          : 'Two records, both public. A liquor license often comes before an opening — about a third of new licenses are issued before the doors open. A Health Department permit with no inspection against it names one that has not opened at all — and prints the number to ring.';
 
   // The 30-second hook: a hard city deadline with a countdown, not a product pitch.
   const deadlineIso = '2027-02-21';
@@ -3437,7 +3454,7 @@ export default function App() {
             >
               <h2>What do you do?</h2>
               <p>
-                Six registers of New York City public records where somebody has a legal deadline — and the firm to
+                {REG_COUNT} registers of New York City public records where somebody has a legal deadline — and the firm to
                 call about it. Pick your trade and we will show the ones that are yours this week.
               </p>
               <div className="tiles">
@@ -3692,7 +3709,7 @@ export default function App() {
             <span
               title={
                 `We check every 5 minutes and sweep the buildings hourly; the second figure is when a public record we read was last updated by its publisher, which is their cadence and not ours.` +
-                (cityClock ? ` Newest: ${cityByLabel}, ${new Date(cityClock.at).toLocaleString('en-US', { timeZone: 'America/New_York' })} ET.` : '') +
+                (cityClock ? ` Newest: ${cityByLabel ? `${cityByLabel}, ` : ''}${new Date(cityClock.at).toLocaleString('en-US', { timeZone: 'America/New_York' })} ET.` : '') +
                 ` Last build: ${pulled.toLocaleString('en-US')}`
               }
             >
@@ -3716,8 +3733,9 @@ export default function App() {
           Right Window turns public data into <em>timing-based sales opportunities</em>.
         </p>
         <p className="thesis-sub">
-          Right Window turns public compliance data into actionable sales signals for contractors, engineers,
-          inspectors, and other service providers. Know who may need your service, why they need it, and why now.
+          Two New York registers built from public records: buildings that still owe a facade report, and venues that
+          have a permit but haven't opened yet. Each card says why now and who to call, with a number wherever one is
+          published.
         </p>
       </motion.section>
 
@@ -4150,8 +4168,8 @@ export default function App() {
       <h2 className="sr-only">{(VERTICALS.find((v) => v.key === vertical) || VERTICALS[0]).label}: the register</h2>
       <motion.div className="livestrip" {...fade(0.08)}>
         <button
-          className={'news' + (onlyNew ? ' on' : '') + (vertical !== 'facades' || !hasNew ? ' plain' : '')}
-          onClick={() => vertical === 'facades' && hasNew && setOnlyNew((v) => !v)}
+          className={'news' + (onlyNew ? ' on' : '') + (canShowNew ? '' : ' plain')}
+          onClick={() => canShowNew && setOnlyNew((v) => !v)}
         >
           <span className="news-dot" aria-hidden="true" />
           <span>
@@ -4169,7 +4187,7 @@ export default function App() {
               </>
             )}
           </span>
-          {vertical === 'facades' && hasNew && <span className="news-cta">{onlyNew ? 'show all' : 'show only new'}</span>}
+          {canShowNew && <span className="news-cta">{onlyNew ? 'show all' : 'show only new'}</span>}
         </button>
         <div className="pulseline">
           <span title="Every check writes a timestamp, whether the city published anything or not">
@@ -4436,7 +4454,7 @@ export default function App() {
               // about any of them. Lead with the signal that is rare in the list
               // you are actually looking at, and fall back to urgency to break
               // ties.
-              const spoken = c.signals.filter((sg) => !(SIGNALS_OFF[profileKey] || []).includes(sg.kind));
+              const spoken = c.signals.filter((sg) => !signalsOff(profileKey).includes(sg.kind));
               const sigs = spoken.length ? spoken : c.signals;
               const topSignal = [...sigs].sort(
                 (a, b) => (signalFreq[a.kind] || 0) - (signalFreq[b.kind] || 0) || b.urgency - a.urgency,
@@ -4485,7 +4503,7 @@ export default function App() {
                           mail={Boolean(contacts[c.bin]?.email || c.email || c.contact?.email || c.agent?.contactKnown)}
                         />
                         {c.isNew && <span className="badge new">New</span>}
-                        {!c.isNew && c.fresh?.length > 0 && <span className="badge new">New signal</span>}
+                        {!c.isNew && freshOf(c).length > 0 && <span className="badge new">New signal</span>}
                         {statusOf('b:' + c.bin) === 'personal' && (
                           <span className="badge pers">Yours · {hoursLeft('b:' + c.bin)}h left</span>
                         )}
@@ -5285,7 +5303,7 @@ export default function App() {
                     {c.county} {c.zip && <span className="zip">{c.zip}</span>}
                   </span>
                   <span className="badge">
-                    {c.src === 'dohmh' ? 'Permitted, not yet inspected' : `${c.kind} · licence pending`}
+                    {c.src === 'dohmh' ? 'Permitted, not yet inspected' : `${c.kind} · license pending`}
                   </span>
                   <ContactHint phone={c.phone} mail={Boolean(c.email)} />
                 </span>
@@ -5309,7 +5327,7 @@ export default function App() {
                       </>
                     ) : (
                       <>
-                        {c.kind} license filed{c.daysAgo != null ? ` ${c.daysAgo}d ago` : ''} — about a third of new licences
+                        {c.kind} license filed{c.daysAgo != null ? ` ${c.daysAgo}d ago` : ''} — about a third of new licenses
                         come before the venue opens, while its vendors are still being chosen.
                       </>
                     )}
@@ -5501,7 +5519,9 @@ export default function App() {
             fetch('/api/prefs', {
               method: 'POST',
               headers: { 'content-type': 'application/json' },
-              body: JSON.stringify({ uid: uid.current, secret: secret.current, data: { channels: { email: v } } }),
+              // "explore", not nothing: the server keeps a saved trade it is not
+              // told about, and one that is switched off is mailed nothing.
+              body: JSON.stringify({ uid: uid.current, secret: secret.current, data: { profile: profileKey || 'explore', channels: { email: v } } }),
             }).catch(() => {});
           }}
         >
@@ -5558,6 +5578,12 @@ export default function App() {
                     saveLS('rw.slack', v);
                     setSlackState('ok');
                     setTimeout(() => setSlackState('idle'), 3000);
+                    // Same as the digest form above.
+                    fetch('/api/prefs', {
+                      method: 'POST',
+                      headers: { 'content-type': 'application/json' },
+                      body: JSON.stringify({ uid: uid.current, secret: secret.current, data: { profile: profileKey || 'explore' } }),
+                    }).catch(() => {});
                   }
                 })
                 .catch(() => setSlackState('error'));
@@ -5669,8 +5695,9 @@ export default function App() {
         </div>
         {showSources && (
           <p className="foot-detail">
-            DOB {data.sources?.facades} · ECB {data.sources?.ecb} · elevators {data.sources?.elevators} · awards{' '}
-            {live?.sources?.awards || data.sources?.awards} · SLA {data.sources?.sla} · HPD {data.sources?.hpd} ·
+            DOB {data.sources?.facades} · ECB {data.sources?.ecb}
+            {isOn('elevators') && <> · elevators {data.sources?.elevators}</>}
+            {isOn('contracts') && <> · awards {live?.sources?.awards || data.sources?.awards}</>} · SLA {data.sources?.sla} · HPD {data.sources?.hpd} ·
             ACRIS deeds through {data.sources?.acrisThrough}. Every source passes a written license gate before
             collection; the ACRIS portal prohibits robots, so deeds come from the city's open-data batch. The same
             engine runs in production for government procurement and film/TV music licensing. Built by{' '}

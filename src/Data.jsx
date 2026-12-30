@@ -1,6 +1,7 @@
 import React from 'react';
 import policy from '../data/source-policy.json';
 import corrections from '../data/corrections.json';
+import { isOn } from '../lib/trade-filters.mjs';
 
 // Local, because usShort lives in App.jsx and is not exported; a correction is
 // dated to the day it shipped.
@@ -16,7 +17,12 @@ const onDate = (iso) => {
 // written by hand, so it cannot drift from the gate the collectors actually enforce.
 export default function DataPage({ data, live, onBack, isDark, onTheme }) {
   const freshness = { ...(data.sources || {}), ...(live?.sources || {}) };
-  const allowed = policy.filter((p) => p.verdict === 'ALLOWED' && p.datasets?.length);
+  // Each dataset names the registers that use it; one that only a switched-off
+  // register uses is not in use.
+  const allowed = policy
+    .filter((p) => p.verdict === 'ALLOWED')
+    .map((p) => ({ ...p, datasets: (p.datasets || []).filter(([, , , , regs]) => regs.some((r) => isOn(r))) }))
+    .filter((p) => p.datasets.length);
   const denied = policy.filter((p) => p.verdict !== 'ALLOWED');
   const noCall = policy.filter((p) => p.verdict === 'ALLOWED' && !p.datasets?.length);
   // Read off the shipped feed, so this cannot drift from what the cards show.
@@ -25,7 +31,7 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
     ['carbon', 'Carbon (LL97)'],
     ['elevators', 'Elevators'],
     ['gas', 'Gas piping (LL152)'],
-  ];
+  ].filter(([key]) => isOn(key));
   // A register the lite shell holds only the first rows of is read from its
   // register-wide meta until the full feed lands: counted off the slice, every
   // row read 24 cards and the order contradicted the paragraph under it.
@@ -35,12 +41,16 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
       const rows = data[key]?.feed || [];
       return { key, label, cards: rows.length, reached: rows.filter((c) => c.agent?.contactKnown).length };
     }),
-    {
-      key: 'openings',
-      label: 'New openings',
-      cards: (data.openings || []).length,
-      reached: (data.openings || []).filter((o) => o.phone || o.email).length,
-    },
+    ...(isOn('openings')
+      ? [
+          {
+            key: 'openings',
+            label: 'New openings',
+            cards: (data.openings || []).length,
+            reached: (data.openings || []).filter((o) => o.phone || o.email).length,
+          },
+        ]
+      : []),
   ].sort((a, b) => b.reached / (b.cards || 1) - a.reached / (a.cards || 1));
 
   return (
@@ -70,7 +80,7 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
       <h1>Data, sources and privacy</h1>
       <p className="lead">
         Every source is checked against <code>data/source-policy.json</code> before a request is made. A source with no
-        recorded verdict and licence is not collected — the collector throws rather than guesses. This page is
+        recorded verdict and license is not collected — the collector throws rather than guesses. This page is
         generated from that same file.
       </p>
 
@@ -113,7 +123,7 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
       </p>
       {allowed.map((p) => (
         <p className="fine" key={p.id}>
-          <b>{p.publisher} licence.</b> {p.license}
+          <b>{p.publisher} license.</b> {p.license}
         </p>
       ))}
       <p className="fine">
@@ -189,15 +199,15 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
           repository, only through the private store. The card says so rather than pretending there is no number.
         </li>
         <li>
-          <span className="conf alt">from the food permit at this address</span> A venue applying for a liquor licence
+          <span className="conf alt">from the food permit at this address</span> A venue applying for a liquor license
           usually holds a food permit too, and that record prints a number. The premises address alone is not enough —
           the previous tenant sat at the same storefront — so the names have to corroborate as well. The label always
           says which record the number came from.
         </li>
         <li>
           <span className="conf ok">published on the permit</span> A record the city publishes with the number on it —
-          a Health Department food permit, or the officer named on a City Record notice. No lookup, no provider, no
-          guesswork: it is printed where the city printed it, for exactly this purpose.
+          a Health Department food permit{isOn('contracts') && ', or the officer named on a City Record notice'}. No
+          lookup, no provider, no guesswork: it is printed where the city printed it, for exactly this purpose.
         </li>
         <li>
           <span className="conf low">no direct line on file</span> We have the company and the role, not a number. No
@@ -226,7 +236,7 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
       </div>
       <p className="fine">
         Coverage is uneven for a reason. New openings sits highest because the city prints the number on the food permit
-        itself — nothing is looked up at all. Every card in the building registers names a firm rather than a person,
+        itself — nothing is looked up at all. Every building card names a firm rather than a person,
         which is a condition of appearing at all; what separates them is whether that firm publishes a line we can read
         off its own site. Small management companies often do not, and those are the cards still showing a company and a
         role with no number against them.
@@ -292,7 +302,7 @@ export default function DataPage({ data, live, onBack, isDark, onTheme }) {
 
       <p className="fine">
         A question your vendor review needs answered that isn't here? Write to{' '}
-        <a href="mailto:maxim122090@gmail.com">maxim122090@gmail.com</a> and it gets added to this page.
+        <a href="mailto:hello@rightwindow.nyc">hello@rightwindow.nyc</a> and it gets added to this page.
       </p>
     </div>
   );

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-09-24T07:05:38.276Z",
-  "asOf": "2026-09-22",
+  "generatedAt": "2026-12-30T08:21:51.732Z",
+  "asOf": "2026-12-29",
   "script": "scripts/backtest.mjs",
   "question": "When the public record says a building's facade window is open, does the building then buy the work?",
   "sources": [
@@ -8,13 +8,13 @@
       "id": "xubg-57si",
       "name": "DOB NOW: Safety – Facades Compliance Filings",
       "host": "data.cityofnewyork.us",
-      "rowsUpdatedAt": "2026-09-22T17:32:43.000Z",
-      "fetchedAt": "2026-09-23T10:07:58.319Z",
+      "rowsUpdatedAt": "2026-12-29T18:31:18.000Z",
+      "fetchedAt": "2026-12-30T08:15:44.631Z",
       "queries": [
         {
           "label": "facade filings, cycles 8-10",
           "where": "cycle in('8','9','10')",
-          "rows": 55575,
+          "rows": 56547,
           "requests": 1
         }
       ]
@@ -23,19 +23,19 @@
       "id": "rbx6-tga4",
       "name": "DOB NOW: Build – Approved Permits",
       "host": "data.cityofnewyork.us",
-      "rowsUpdatedAt": "2026-09-22T18:42:28.000Z",
-      "fetchedAt": "2026-09-23T10:08:14.282Z",
+      "rowsUpdatedAt": "2026-12-29T19:50:16.000Z",
+      "fetchedAt": "2026-12-30T08:15:55.935Z",
       "queries": [
         {
           "label": "facade Initial Permits, General Construction",
           "where": "work_type='General Construction' and filing_reason='Initial Permit' and (work_on_floor like '%Facade%' or upper(job_description) like '%FACADE%' or upper(job_description) like '%FISP%' or upper(job_description) like '%LOCAL LAW 11%' or upper(job_description) like '%LL11%' or upper(job_description) like '%LL 11%' or upper(job_description) like '%PARAPET%' or upper(job_description) like '%EXTERIOR WALL%' or upper(job_description) like '%POINTING%' or upper(job_description) like '%LINTEL%' or upper(job_description) like '%TERRA COTTA%' or upper(job_description) like '%CORNICE%')",
-          "rows": 19761,
+          "rows": 20708,
           "requests": 1
         },
         {
           "label": "sidewalk-shed permits issued before 2024-03-22, every filing reason and status",
           "where": "work_type='Sidewalk Shed' and issued_date < '2024-03-22'",
-          "rows": 76170,
+          "rows": 76171,
           "requests": 1
         }
       ]
@@ -44,26 +44,26 @@
       "id": "w9ak-ipjd",
       "name": "DOB NOW: Build – Job Application Filings",
       "host": "data.cityofnewyork.us",
-      "rowsUpdatedAt": "2026-09-22T20:37:02.000Z",
-      "fetchedAt": "2026-09-23T10:10:25.404Z",
+      "rowsUpdatedAt": "2026-12-29T21:59:51.000Z",
+      "fetchedAt": "2026-12-30T08:16:28.462Z",
       "queries": [
         {
           "label": "sidewalk-shed jobs first permitted before 2024-03-22",
           "where": "shed='YES' and first_permit_date < '2024-03-22'",
-          "rows": 39807,
+          "rows": 39806,
           "requests": 1
         },
         {
           "label": "jobs behind the UNSAFE cohort's facade-related permits",
           "where": "job_filing_number in (the jobs of those permits, 100 per request)",
-          "rows": 1272,
+          "rows": 1275,
           "requests": 13
         },
         {
           "label": "job applications at the open fresh-report buildings",
-          "where": "bin in (the open buildings, 100 per request) and filing_date >= '2025-03-26'",
-          "rows": 3021,
-          "requests": 7
+          "where": "bin in (the open buildings, 100 per request) and filing_date >= '2025-07-02'",
+          "rows": 3619,
+          "requests": 8
         }
       ]
     }
@@ -115,38 +115,38 @@
   },
   "headline": [
     {
-      "claim": "Of 2,523 NYC buildings whose first cycle-9 facade report was filed UNSAFE, 40.3–50.4% had a facade-related GC permit in DOB NOW issued within 24 months (28.8–34.7% within 12), against 3.4–4.9% of buildings reported SAFE. That gap is what the law requires (an UNSAFE building must repair, a SAFE one need not): it sizes the repair wave and its timing, it does not show that anything predicts it. The 49.6% (1,251 of 2,523) with no such permit in two years mix repairs the permit record misses, repairs that slipped past two years and buildings not yet repaired; the record cannot tell them apart.",
-      "value": "50.4%",
+      "claim": "Of 2,523 NYC buildings whose first cycle-9 facade report was filed UNSAFE, 40.4–50.5% had a facade-related GC permit in DOB NOW issued within 24 months (28.8–34.8% within 12), against 3.4–4.9% of buildings reported SAFE. That gap is what the law requires (an UNSAFE building must repair, a SAFE one need not): it sizes the repair wave and its timing, it does not show that anything predicts it. The 49.5% (1,248 of 2,523) with no such permit in two years mix repairs the permit record misses, repairs that slipped past two years and buildings not yet repaired; the record cannot tell them apart.",
+      "value": "50.5%",
       "denominator": "2,523 buildings",
       "window": "first cycle-9 report filed 2022-02-01..2024-09-21, followed 730 days",
       "definition": "regex definition; the lower bound of each range is the work_on_floor-only definition. A facade-related permit is not necessarily a repair (definitions.facadePermit)"
     },
     {
-      "claim": "The permit comes months after the work is filed. The job behind it was filed with DOB a median 129 days after the UNSAFE report (IQR 24–269), 18.9% of them before it, and the permit was issued a median 231 days after the report (IQR 119–416); 10.3% of UNSAFE buildings already had such a permit in the 180 days before their report. A job is filed by its applicant of record, usually the engineer or architect, and the permit names the contractor, so the report-to-permit lag overstates the time there is to sell into; for that 18.9% the work was already filed before the report.",
+      "claim": "The permit comes months after the work is filed. The job behind it was filed with DOB a median 129 days after the UNSAFE report (IQR 24–271), 18.8% of them before it, and the permit was issued a median 231 days after the report (IQR 119–417); 10.3% of UNSAFE buildings already had such a permit in the 180 days before their report. A job is filed by its applicant of record, usually the engineer or architect, and the permit names the contractor, so the report-to-permit lag overstates the time there is to sell into; for that 18.8% the work was already filed before the report.",
       "value": "129 days",
-      "denominator": "1,272 jobs behind the first permits (2,523 buildings for the look-back share)",
+      "denominator": "1,275 jobs behind the first permits (2,523 buildings for the look-back share)",
       "window": "first cycle-9 UNSAFE report filed 2022-02-01..2024-09-21; first permit within 730 days",
       "definition": "w9ak-ipjd filing_date of the job behind the first facade-related permit (regex definition), minus the report filing_date"
     },
     {
-      "claim": "Applicants declared a median $227k (IQR $100k–$540k) on those first permits: their own estimate for the whole job, some of it not facade work. It is neither a contract value nor, summed, the size of a market.",
-      "value": "$227k",
-      "denominator": "1,272 permits declaring a cost",
+      "claim": "Applicants declared a median $231k (IQR $100k–$545k) on those first permits: their own estimate for the whole job, some of it not facade work. It is neither a contract value nor, summed, the size of a market.",
+      "value": "$231k",
+      "denominator": "1,275 permits declaring a cost",
       "window": "first cycle-9 UNSAFE report filed 2022-02-01..2024-09-21; first permit within 730 days",
       "definition": "estimated_job_costs on the permit application; a permit is the lagging trace of a hired contractor, not a contract"
     },
     {
-      "claim": "398 different permittee licences pulled those 1,272 permits; the ten busiest hold 18.9%.",
-      "value": "18.9%",
-      "denominator": "1,272 jobs",
+      "claim": "400 different permittee licenses pulled those 1,275 permits; the ten busiest hold 19%.",
+      "value": "19%",
+      "denominator": "1,275 jobs",
       "window": "first cycle-9 UNSAFE report filed 2022-02-01..2024-09-21",
       "definition": "distinct applicant_license on the first facade-related permit"
     },
     {
-      "claim": "Facade work is not a concentrated market: 2,176 GC licences pulled facade-related permits since 2022; by job count the top 10 hold 10.2% and the busiest 1.5% (3,114 GCs and 8.9% on the wider definition). By declared cost the top 10 hold 23.1% (19%) and the largest 4.8% (3.6%), 2.3x (2.1x) their share by count, and the dollar HHI is 93 (76).",
-      "value": "10.2% of jobs, 23.1% of dollars",
-      "denominator": "12,041 facade-related jobs with a GC permittee",
-      "window": "Initial Permits issued 2022-01-01..2026-09-22",
+      "claim": "Facade work is not a concentrated market: 2,259 GC licenses pulled facade-related permits since 2022; by job count the top 10 hold 10% and the busiest 1.5% (3,219 GCs and 8.7% on the wider definition). By declared cost the top 10 hold 23.1% (19.4%) and the largest 4.8% (3.5%), 2.3x (2.2x) their share by count, and the dollar HHI is 92 (76).",
+      "value": "10% of jobs, 23.1% of dollars",
+      "denominator": "12,724 facade-related jobs with a GC permittee",
+      "window": "Initial Permits issued 2022-01-01..2026-12-29",
       "definition": "work_on_floor definition (the wider regex definition in parentheses); one job counted once, its -I1 and -S# filings merged under the base job number; dollars are estimated_job_costs"
     },
     {
@@ -157,17 +157,17 @@
       "definition": "first cycle-9 Initial report filed after the replay date; a building's cycle-8 record includes auto-generated 'No Report Filed' rows"
     },
     {
-      "claim": "64.5% of sidewalk sheds at FISP buildings had a facade-related GC permit in DOB NOW at the same building between 90 days before the shed went up and its removal (not linked to that shed). Counting the 1,294 still up, a shed stands a median 632 days (460 among those taken down). Among sheds with no such permit in the two years before, one standing over a year converted at 31–34.9% within 24 months, one under a year old at 49.2–53.9%; all sheds under a year old, permit before or not, at 30–34.5%.",
-      "value": "64.5%",
-      "denominator": "5,367 shed jobs",
+      "claim": "64.8% of sidewalk sheds at FISP buildings had a facade-related GC permit in DOB NOW at the same building between 90 days before the shed went up and its removal (not linked to that shed). Counting the 1,220 still up, a shed stands a median 632 days (468 among those taken down). Among sheds with no such permit in the two years before, one standing over a year converted at 30.9–34.9% within 24 months, one under a year old at 49.3–54.2%; all sheds under a year old, permit before or not, at 30–34.7%.",
+      "value": "64.8%",
+      "denominator": "5,368 shed jobs",
       "window": "first permitted 2021-08-01..2023-09-21; replays at 2023-09-21, 2024-03-21",
       "definition": "regex definition; sign-off is w9ak-ipjd signoff_date; the shed life is a Kaplan-Meier median"
     },
     {
-      "claim": "Today 258 buildings have a cycle-10 report filed UNSAFE in the last 12 months and no facade-related GC permit in DOB NOW issued since (nor in the six months before). They are not all untouched: 126 already have a facade-related job application filed in DOB NOW, awaiting or beside its permit, and 109 of the reports are under 180 days old. 132 have nothing facade-related filed (Manhattan 75, Brooklyn 27, Bronx 25, Queens 5), 55 of them reported under 180 days ago and 48 under 129 days, the median time from an UNSAFE report to the filing of its facade job. None is on the register today, which is how it ranks rather than a guarantee: all 800 of its cards are buildings with no cycle-10 filing, though a building whose cycle-9 report was SWARMP can still qualify with a fresh UNSAFE report.",
-      "value": "132",
-      "denominator": "355 UNSAFE first reports",
-      "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22",
+      "claim": "As of 2026-12-29, 257 buildings have a cycle-10 report filed UNSAFE in the last 12 months and no facade-related GC permit in DOB NOW issued since (nor in the six months before). They are not all untouched: 118 already have a facade-related job application filed in DOB NOW, awaiting or beside its permit, and 143 of the reports are under 180 days old. 139 have nothing facade-related filed (Manhattan 59, Brooklyn 43, Queens 22, Bronx 15), 90 of them reported under 180 days ago and 81 under 129 days, the median time from an UNSAFE report to the filing of its facade job. None is on the register committed 2026-12-30, which is how it ranks rather than a guarantee: all 800 of its cards are buildings with no cycle-10 filing, though a building whose cycle-9 report was SWARMP can still qualify with a fresh UNSAFE report.",
+      "value": "139",
+      "denominator": "326 UNSAFE first reports",
+      "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29",
       "definition": "a window the register does not read as a signal today: a fresh cycle-10 UNSAFE report with no facade-related permit issued and no facade-related job application filed from 180 days before the report"
     }
   ],
@@ -177,15 +177,15 @@
         "UNSAFE": {
           "buildings": 2523,
           "within12": {
-            "value": 34.7,
-            "num": 876,
+            "value": 34.8,
+            "num": 877,
             "den": 2523,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; permit issued 0-365 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
-            "value": 50.4,
-            "num": 1272,
+            "value": 50.5,
+            "num": 1275,
             "den": 2523,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; permit issued 0-730 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -198,40 +198,40 @@
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "lagDays": {
-            "n": 1272,
+            "n": 1275,
             "median": 231,
             "p25": 119,
-            "p75": 416,
+            "p75": 417,
             "unit": "days",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; buildings with a permit within 730 days",
             "definition": "report filing_date to the first facade-related GC permit in DOB NOW (definitions.facadePermit.regex) issued on or after it"
           },
           "jobCost": {
-            "n": 1272,
-            "median": 227107,
-            "p25": 100000,
-            "p75": 539869,
-            "total": 630562881,
+            "n": 1275,
+            "median": 231250,
+            "p25": 100004,
+            "p75": 544575,
+            "total": 633773906,
             "unit": "USD",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; that first permit, when it declares a cost",
             "definition": "estimated_job_costs: the applicant's own estimate for the whole job, some of it not facade work; not a contract value, and the total is not a market size"
           },
           "contractors": {
-            "jobs": 1272,
-            "distinct": 398,
-            "withOneJob": 209,
+            "jobs": 1275,
+            "distinct": 400,
+            "withOneJob": 210,
             "unattributed": 0,
             "top10": {
-              "value": 18.9,
-              "num": 241,
-              "den": 1272,
+              "value": 19,
+              "num": 242,
+              "den": 1275,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; that first permit",
               "definition": "jobs held by the ten busiest of permittees (applicant_license)"
             },
             "top1": {
               "value": 2.8,
               "num": 36,
-              "den": 1272,
+              "den": 1275,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; that first permit",
               "definition": "jobs held by the single busiest of permittees (applicant_license)"
             },
@@ -248,22 +248,22 @@
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "Brooklyn": {
-              "value": 42.7,
-              "num": 179,
+              "value": 43,
+              "num": 180,
               "den": 419,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE, Brooklyn; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "Manhattan": {
-              "value": 52,
-              "num": 757,
+              "value": 52.1,
+              "num": 758,
               "den": 1456,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE, Manhattan; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "Queens": {
-              "value": 64.4,
-              "num": 186,
+              "value": 64.7,
+              "num": 187,
               "den": 289,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE, Queens; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -280,15 +280,15 @@
         "SWARMP": {
           "buildings": 4529,
           "within12": {
-            "value": 8.6,
-            "num": 391,
+            "value": 8.7,
+            "num": 392,
             "den": 4529,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; permit issued 0-365 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
-            "value": 22.8,
-            "num": 1034,
+            "value": 22.9,
+            "num": 1035,
             "den": 4529,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; permit issued 0-730 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -301,7 +301,7 @@
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "lagDays": {
-            "n": 1034,
+            "n": 1035,
             "median": 427,
             "p25": 231,
             "p75": 553,
@@ -310,31 +310,31 @@
             "definition": "report filing_date to the first facade-related GC permit in DOB NOW (definitions.facadePermit.regex) issued on or after it"
           },
           "jobCost": {
-            "n": 1034,
-            "median": 180500,
+            "n": 1035,
+            "median": 180420,
             "p25": 70000,
-            "p75": 429055,
-            "total": 394926980,
+            "p75": 431668,
+            "total": 398516619,
             "unit": "USD",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit, when it declares a cost",
             "definition": "estimated_job_costs: the applicant's own estimate for the whole job, some of it not facade work; not a contract value, and the total is not a market size"
           },
           "contractors": {
-            "jobs": 1034,
-            "distinct": 352,
-            "withOneJob": 197,
+            "jobs": 1035,
+            "distinct": 353,
+            "withOneJob": 199,
             "unattributed": 0,
             "top10": {
               "value": 22.1,
               "num": 229,
-              "den": 1034,
+              "den": 1035,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit",
               "definition": "jobs held by the ten busiest of permittees (applicant_license)"
             },
             "top1": {
               "value": 4.7,
               "num": 49,
-              "den": 1034,
+              "den": 1035,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit",
               "definition": "jobs held by the single busiest of permittees (applicant_license)"
             },
@@ -359,7 +359,7 @@
             },
             "Manhattan": {
               "value": 25.9,
-              "num": 722,
+              "num": 723,
               "den": 2790,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP, Manhattan; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -417,7 +417,7 @@
             "median": 78394,
             "p25": 21950,
             "p75": 364214,
-            "total": 86665968,
+            "total": 86662868,
             "unit": "USD",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SAFE; that first permit, when it declares a cost",
             "definition": "estimated_job_costs: the applicant's own estimate for the whole job, some of it not facade work; not a contract value, and the total is not a market size"
@@ -484,7 +484,7 @@
           }
         },
         "liftUnsafeOverSafe": {
-          "within12": 16.1,
+          "within12": 16.2,
           "within24": 10.2,
           "definition": "UNSAFE share divided by SAFE share, same window and permit definition. This is what the law requires (an UNSAFE report obliges a repair, a SAFE one does not), not evidence that anything predicts a purchase."
         }
@@ -494,14 +494,14 @@
           "buildings": 2523,
           "within12": {
             "value": 28.8,
-            "num": 726,
+            "num": 727,
             "den": 2523,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; permit issued 0-365 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
           },
           "within24": {
-            "value": 40.3,
-            "num": 1018,
+            "value": 40.4,
+            "num": 1020,
             "den": 2523,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; permit issued 0-730 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
@@ -514,40 +514,40 @@
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
           },
           "lagDays": {
-            "n": 1018,
+            "n": 1020,
             "median": 229,
-            "p25": 124,
-            "p75": 396,
+            "p25": 125,
+            "p75": 397,
             "unit": "days",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; buildings with a permit within 730 days",
             "definition": "report filing_date to the first facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor) issued on or after it"
           },
           "jobCost": {
-            "n": 1018,
+            "n": 1020,
             "median": 225000,
             "p25": 105000,
-            "p75": 500646,
-            "total": 484817052,
+            "p75": 501975,
+            "total": 487174824,
             "unit": "USD",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; that first permit, when it declares a cost",
             "definition": "estimated_job_costs: the applicant's own estimate for the whole job, some of it not facade work; not a contract value, and the total is not a market size"
           },
           "contractors": {
-            "jobs": 1018,
-            "distinct": 349,
-            "withOneJob": 177,
+            "jobs": 1020,
+            "distinct": 351,
+            "withOneJob": 178,
             "unattributed": 0,
             "top10": {
               "value": 15.8,
               "num": 161,
-              "den": 1018,
+              "den": 1020,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; that first permit",
               "definition": "jobs held by the ten busiest of permittees (applicant_license)"
             },
             "top1": {
               "value": 2.1,
               "num": 21,
-              "den": 1018,
+              "den": 1020,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; that first permit",
               "definition": "jobs held by the single busiest of permittees (applicant_license)"
             },
@@ -571,15 +571,15 @@
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
             },
             "Manhattan": {
-              "value": 42.5,
-              "num": 619,
+              "value": 42.6,
+              "num": 620,
               "den": 1456,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE, Manhattan; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
             },
             "Queens": {
-              "value": 49.1,
-              "num": 142,
+              "value": 49.5,
+              "num": 143,
               "den": 289,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE, Queens; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
@@ -604,7 +604,7 @@
           },
           "within24": {
             "value": 19.2,
-            "num": 868,
+            "num": 869,
             "den": 4529,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; permit issued 0-730 days after the report",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
@@ -617,7 +617,7 @@
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
           },
           "lagDays": {
-            "n": 868,
+            "n": 869,
             "median": 433,
             "p25": 234,
             "p75": 554,
@@ -626,35 +626,35 @@
             "definition": "report filing_date to the first facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor) issued on or after it"
           },
           "jobCost": {
-            "n": 868,
-            "median": 199806,
+            "n": 869,
+            "median": 200000,
             "p25": 80000,
-            "p75": 441990,
-            "total": 332526748,
+            "p75": 448800,
+            "total": 336236507,
             "unit": "USD",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit, when it declares a cost",
             "definition": "estimated_job_costs: the applicant's own estimate for the whole job, some of it not facade work; not a contract value, and the total is not a market size"
           },
           "contractors": {
-            "jobs": 868,
-            "distinct": 293,
-            "withOneJob": 158,
+            "jobs": 869,
+            "distinct": 294,
+            "withOneJob": 159,
             "unattributed": 0,
             "top10": {
               "value": 22.8,
               "num": 198,
-              "den": 868,
+              "den": 869,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit",
               "definition": "jobs held by the ten busiest of permittees (applicant_license)"
             },
             "top1": {
               "value": 4.3,
               "num": 37,
-              "den": 868,
+              "den": 869,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit",
               "definition": "jobs held by the single busiest of permittees (applicant_license)"
             },
-            "hhi": 99,
+            "hhi": 98,
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP; that first permit",
             "definition": "permittees (applicant_license)"
           },
@@ -674,8 +674,8 @@
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
             },
             "Manhattan": {
-              "value": 21.5,
-              "num": 601,
+              "value": 21.6,
+              "num": 602,
               "den": 2790,
               "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SWARMP, Manhattan; permit within 730 days",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.workOnFloor)"
@@ -733,7 +733,7 @@
             "median": 70939,
             "p25": 17563,
             "p75": 245611,
-            "total": 55225041,
+            "total": 55221941,
             "unit": "USD",
             "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status SAFE; that first permit, when it declares a cost",
             "definition": "estimated_job_costs: the applicant's own estimate for the whole job, some of it not facade work; not a contract value, and the total is not a market size"
@@ -800,7 +800,7 @@
           }
         },
         "liftUnsafeOverSafe": {
-          "within12": 22.7,
+          "within12": 22.8,
           "within24": 11.8,
           "definition": "UNSAFE share divided by SAFE share, same window and permit definition. This is what the law requires (an UNSAFE report obliges a repair, a SAFE one does not), not evidence that anything predicts a purchase."
         }
@@ -809,38 +809,38 @@
     "jobTiming": {
       "joined": {
         "value": 100,
-        "num": 1272,
-        "den": 1272,
+        "num": 1275,
+        "den": 1275,
         "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; its first facade-related GC permit in DOB NOW within 730 days (regex definition)",
         "definition": "permits whose job_filing_number is found in w9ak-ipjd"
       },
       "jobFiledBeforeReport": {
-        "value": 18.9,
+        "value": 18.8,
         "num": 240,
-        "den": 1272,
+        "den": 1275,
         "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; its first facade-related GC permit in DOB NOW within 730 days (regex definition)",
         "definition": "the job behind the permit filed (w9ak-ipjd filing_date) before the UNSAFE report was filed"
       },
       "reportToJobFiledSigned": {
-        "n": 1272,
+        "n": 1275,
         "median": 129,
         "p25": 24,
-        "p75": 269,
+        "p75": 271,
         "unit": "days",
         "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; its first facade-related GC permit in DOB NOW within 730 days (regex definition)",
         "definition": "report filing_date to the job filing_date, negative when the job was filed before the report"
       },
       "reportToJobFiled": {
-        "n": 1032,
+        "n": 1035,
         "median": 172,
-        "p25": 84,
-        "p75": 311,
+        "p25": 83,
+        "p75": 313,
         "unit": "days",
         "window": "citywide, each building's first cycle-9 report filed 2022-02-01..2024-09-21, report status UNSAFE; its first facade-related GC permit in DOB NOW within 730 days (regex definition); job filed on or after the report",
         "definition": "report filing_date to the job filing_date"
       },
       "jobFiledToPermit": {
-        "n": 1272,
+        "n": 1275,
         "median": 83,
         "p25": 35,
         "p75": 178,
@@ -851,111 +851,111 @@
     },
     "market": {
       "regex": {
-        "jobs": 16780,
+        "jobs": 17692,
         "gcPermittee": {
           "value": 99.9,
-          "num": 16764,
-          "den": 16780,
-          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-          "definition": "permittee_s_license_type 'GC': the licence on the permit is the contractor's, not the filing engineer's"
+          "num": 17676,
+          "den": 17692,
+          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+          "definition": "permittee_s_license_type 'GC': the license on the permit is the contractor's, not the filing engineer's"
         },
         "contractors": {
-          "jobs": 16764,
-          "distinct": 3114,
-          "withOneJob": 1474,
+          "jobs": 17676,
+          "distinct": 3219,
+          "withOneJob": 1496,
           "unattributed": 0,
           "top10": {
-            "value": 8.9,
-            "num": 1484,
-            "den": 16764,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "jobs held by the ten busiest of GC licences (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number"
+            "value": 8.7,
+            "num": 1534,
+            "den": 17676,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "jobs held by the ten busiest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number"
           },
           "top1": {
             "value": 1.4,
-            "num": 235,
-            "den": 16764,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "jobs held by the single busiest of GC licences (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number"
+            "num": 239,
+            "den": 17676,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "jobs held by the single busiest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number"
           },
-          "hhi": 22,
-          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-          "definition": "GC licences (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number"
+          "hhi": 21,
+          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+          "definition": "GC licenses (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number"
         },
         "contractorsByDeclaredCost": {
-          "usd": 7813012238,
-          "distinct": 3113,
+          "usd": 8147050065,
+          "distinct": 3217,
           "top10": {
-            "value": 19,
-            "num": 1487129791,
-            "den": 7813012238,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "declared cost held by the ten largest of GC licences (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
+            "value": 19.4,
+            "num": 1580433231,
+            "den": 8147050065,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "declared cost held by the ten largest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
           },
           "top1": {
-            "value": 3.6,
-            "num": 279658659,
-            "den": 7813012238,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "declared cost held by the single largest of GC licences (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
+            "value": 3.5,
+            "num": 288263773,
+            "den": 8147050065,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "declared cost held by the single largest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
           },
           "hhi": 76,
-          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-          "definition": "GC licences (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
+          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+          "definition": "GC licenses (applicant_license) on permits meeting definitions.facadePermit.regex; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
         }
       },
       "workOnFloor": {
-        "jobs": 12047,
+        "jobs": 12730,
         "gcPermittee": {
           "value": 100,
-          "num": 12041,
-          "den": 12047,
-          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-          "definition": "permittee_s_license_type 'GC': the licence on the permit is the contractor's, not the filing engineer's"
+          "num": 12724,
+          "den": 12730,
+          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+          "definition": "permittee_s_license_type 'GC': the license on the permit is the contractor's, not the filing engineer's"
         },
         "contractors": {
-          "jobs": 12041,
-          "distinct": 2176,
-          "withOneJob": 1039,
+          "jobs": 12724,
+          "distinct": 2259,
+          "withOneJob": 1066,
           "unattributed": 0,
           "top10": {
-            "value": 10.2,
-            "num": 1231,
-            "den": 12041,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "jobs held by the ten busiest of GC licences (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number"
+            "value": 10,
+            "num": 1275,
+            "den": 12724,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "jobs held by the ten busiest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number"
           },
           "top1": {
             "value": 1.5,
-            "num": 186,
-            "den": 12041,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "jobs held by the single busiest of GC licences (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number"
+            "num": 189,
+            "den": 12724,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "jobs held by the single busiest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number"
           },
-          "hhi": 28,
-          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-          "definition": "GC licences (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number"
+          "hhi": 27,
+          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+          "definition": "GC licenses (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number"
         },
         "contractorsByDeclaredCost": {
-          "usd": 4951093012,
-          "distinct": 2176,
+          "usd": 5159439624,
+          "distinct": 2259,
           "top10": {
             "value": 23.1,
-            "num": 1142340768,
-            "den": 4951093012,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "declared cost held by the ten largest of GC licences (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
+            "num": 1191869454,
+            "den": 5159439624,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "declared cost held by the ten largest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
           },
           "top1": {
             "value": 4.8,
-            "num": 237656799,
-            "den": 4951093012,
-            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-            "definition": "declared cost held by the single largest of GC licences (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
+            "num": 246261913,
+            "den": 5159439624,
+            "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+            "definition": "declared cost held by the single largest of GC licenses (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
           },
-          "hhi": 93,
-          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-09-22",
-          "definition": "GC licences (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
+          "hhi": 92,
+          "window": "citywide, facade-related Initial Permits issued 2022-01-01..2026-12-29",
+          "definition": "GC licenses (applicant_license) on permits meeting definitions.facadePermit.workOnFloor; one job counted once, its -I1 and -S# filings merged under the base job number; weighted by estimated_job_costs on the job's first permit (the applicant's own estimate for the whole job)"
         }
       }
     }
@@ -1163,7 +1163,7 @@
           },
           "within24": {
             "value": 22.8,
-            "num": 2728,
+            "num": 2730,
             "den": 11952,
             "window": "FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1214,42 +1214,42 @@
           },
           "within24": {
             "value": 23,
-            "num": 2124,
+            "num": 2126,
             "den": 9249,
             "window": "NON_FILER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "SWARMP_CARRYOVER": {
-          "n": 5176,
+          "n": 5177,
           "within12": {
             "value": 13.4,
             "num": 696,
-            "den": 5176,
+            "den": 5177,
             "window": "SWARMP_CARRYOVER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 365 days after 2021-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 27.9,
-            "num": 1444,
-            "den": 5176,
+            "num": 1445,
+            "den": 5177,
             "window": "SWARMP_CARRYOVER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "UNSAFE_PRIOR": {
-          "n": 1261,
+          "n": 1259,
           "within12": {
             "value": 8.6,
             "num": 108,
-            "den": 1261,
+            "den": 1259,
             "window": "UNSAFE_PRIOR, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 365 days after 2021-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
-            "value": 14.4,
+            "value": 14.5,
             "num": 182,
-            "den": 1261,
+            "den": 1259,
             "window": "UNSAFE_PRIOR, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
@@ -1275,18 +1275,18 @@
       "ranking": {
         "byScore": {
           "2": {
-            "n": 3963,
+            "n": 3964,
             "within12": {
               "value": 9.4,
               "num": 373,
-              "den": 3963,
+              "den": 3964,
               "window": "flagged buildings with a facade score of 2, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 365 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 21,
-              "num": 833,
-              "den": 3963,
+              "num": 834,
+              "den": 3964,
               "window": "flagged buildings with a facade score of 2, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1326,18 +1326,18 @@
             }
           },
           "5": {
-            "n": 1004,
+            "n": 1003,
             "within12": {
               "value": 8.1,
               "num": 81,
-              "den": 1004,
+              "den": 1003,
               "window": "flagged buildings with a facade score of 5, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 365 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 15.5,
+              "value": 15.6,
               "num": 156,
-              "den": 1004,
+              "den": 1003,
               "window": "flagged buildings with a facade score of 5, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1353,7 +1353,7 @@
             },
             "within24": {
               "value": 26.1,
-              "num": 594,
+              "num": 595,
               "den": 2277,
               "window": "flagged buildings with a facade score of 6, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1373,7 +1373,7 @@
             },
             "within24": {
               "value": 26.1,
-              "num": 594,
+              "num": 595,
               "den": 2277,
               "window": "every flagged building at the top facade score (6), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1390,7 +1390,7 @@
             },
             "within24": {
               "value": 22.1,
-              "num": 2134,
+              "num": 2135,
               "den": 9675,
               "window": "the rest of the flagged pool, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1409,7 +1409,7 @@
               },
               "within24": {
                 "value": 26.1,
-                "num": 594,
+                "num": 595,
                 "den": 2277,
                 "window": "top-tier buildings 6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2021-08-21; permit issued within 730 days after 2021-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1422,8 +1422,8 @@
           "draws": 500,
           "gapWithin24": {
             "n": 500,
-            "median": 1.8,
-            "p5": -0.1,
+            "median": 1.9,
+            "p5": 0,
             "p95": 3.8,
             "unit": "percentage points",
             "window": "2021-08-21; permit issued within 730 days after",
@@ -1436,35 +1436,35 @@
       "at": "2022-08-21",
       "groups": {
         "FLAGGED": {
-          "n": 10525,
+          "n": 10526,
           "within12": {
-            "value": 12.1,
-            "num": 1277,
-            "den": 10525,
+            "value": 12.2,
+            "num": 1279,
+            "den": 10526,
             "window": "FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 23.6,
-            "num": 2482,
-            "den": 10525,
+            "num": 2483,
+            "den": 10526,
             "window": "FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "NOT_FLAGGED": {
-          "n": 4441,
+          "n": 4440,
           "within12": {
             "value": 9.2,
             "num": 410,
-            "den": 4441,
+            "den": 4440,
             "window": "NOT_FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 17.5,
             "num": 777,
-            "den": 4441,
+            "den": 4440,
             "window": "NOT_FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
@@ -1490,7 +1490,7 @@
           "n": 9507,
           "within12": {
             "value": 11.3,
-            "num": 1074,
+            "num": 1075,
             "den": 9507,
             "window": "NON_FILER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1504,35 +1504,35 @@
           }
         },
         "SWARMP_CARRYOVER": {
-          "n": 4682,
+          "n": 4683,
           "within12": {
             "value": 16.3,
-            "num": 762,
-            "den": 4682,
+            "num": 763,
+            "den": 4683,
             "window": "SWARMP_CARRYOVER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 29.9,
             "num": 1398,
-            "den": 4682,
+            "den": 4683,
             "window": "SWARMP_CARRYOVER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "UNSAFE_PRIOR": {
-          "n": 894,
+          "n": 892,
           "within12": {
-            "value": 7.9,
+            "value": 8,
             "num": 71,
-            "den": 894,
+            "den": 892,
             "window": "UNSAFE_PRIOR, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 12.6,
-            "num": 113,
-            "den": 894,
+            "num": 112,
+            "den": 892,
             "window": "UNSAFE_PRIOR, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
@@ -1575,18 +1575,18 @@
             }
           },
           "3": {
-            "n": 3203,
+            "n": 3206,
             "within12": {
               "value": 13.4,
-              "num": 428,
-              "den": 3203,
+              "num": 430,
+              "den": 3206,
               "window": "flagged buildings with a facade score of 3, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 24.5,
-              "num": 784,
-              "den": 3203,
+              "num": 787,
+              "den": 3206,
               "window": "flagged buildings with a facade score of 3, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1626,18 +1626,18 @@
             }
           },
           "6": {
-            "n": 2709,
+            "n": 2707,
             "within12": {
               "value": 14,
               "num": 380,
-              "den": 2709,
+              "den": 2707,
               "window": "flagged buildings with a facade score of 6, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 25.3,
-              "num": 685,
-              "den": 2709,
+              "value": 25.2,
+              "num": 683,
+              "den": 2707,
               "window": "flagged buildings with a facade score of 6, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1646,35 +1646,35 @@
         "topTier": {
           "score": 6,
           "top": {
-            "n": 2709,
+            "n": 2707,
             "within12": {
               "value": 14,
               "num": 380,
-              "den": 2709,
+              "den": 2707,
               "window": "every flagged building at the top facade score (6), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 25.3,
-              "num": 685,
-              "den": 2709,
+              "value": 25.2,
+              "num": 683,
+              "den": 2707,
               "window": "every flagged building at the top facade score (6), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
           },
           "rest": {
-            "n": 7816,
+            "n": 7819,
             "within12": {
               "value": 11.5,
-              "num": 897,
-              "den": 7816,
+              "num": 899,
+              "den": 7819,
               "window": "the rest of the flagged pool, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 23,
-              "num": 1797,
-              "den": 7816,
+              "num": 1800,
+              "den": 7819,
               "window": "the rest of the flagged pool, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1682,36 +1682,36 @@
           "byMonthsLeft": [
             {
               "monthsLeft": -6,
-              "n": 892,
+              "n": 891,
               "within12": {
                 "value": 10.3,
                 "num": 92,
-                "den": 892,
+                "den": 891,
                 "window": "top-tier buildings -6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               },
               "within24": {
-                "value": 21.4,
-                "num": 191,
-                "den": 892,
+                "value": 21.2,
+                "num": 189,
+                "den": 891,
                 "window": "top-tier buildings -6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               }
             },
             {
               "monthsLeft": 6,
-              "n": 1817,
+              "n": 1816,
               "within12": {
                 "value": 15.9,
                 "num": 288,
-                "den": 1817,
+                "den": 1816,
                 "window": "top-tier buildings 6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 365 days after 2022-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               },
               "within24": {
                 "value": 27.2,
                 "num": 494,
-                "den": 1817,
+                "den": 1816,
                 "window": "top-tier buildings 6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2022-08-21; permit issued within 730 days after 2022-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               }
@@ -1719,12 +1719,12 @@
           ]
         },
         "shownWithRandomTies": {
-          "tiedAtTop": 2709,
+          "tiedAtTop": 2707,
           "draws": 500,
           "gapWithin24": {
             "n": 500,
             "median": -2.3,
-            "p5": -3.6,
+            "p5": -3.7,
             "p95": -0.9,
             "unit": "percentage points",
             "window": "2022-08-21; permit issued within 730 days after",
@@ -1737,35 +1737,35 @@
       "at": "2023-08-21",
       "groups": {
         "FLAGGED": {
-          "n": 7621,
+          "n": 7622,
           "within12": {
             "value": 12.7,
-            "num": 971,
-            "den": 7621,
+            "num": 970,
+            "den": 7622,
             "window": "FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 24.4,
-            "num": 1856,
-            "den": 7621,
+            "num": 1857,
+            "den": 7622,
             "window": "FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "NOT_FLAGGED": {
-          "n": 7573,
+          "n": 7572,
           "within12": {
             "value": 9.1,
             "num": 691,
-            "den": 7573,
+            "den": 7572,
             "window": "NOT_FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 16.9,
             "num": 1279,
-            "den": 7573,
+            "den": 7572,
             "window": "NOT_FLAGGED, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
@@ -1780,8 +1780,8 @@
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
-            "value": 28.9,
-            "num": 324,
+            "value": 28.8,
+            "num": 323,
             "den": 1121,
             "window": "NOT_FLAGGED_FILED_UNSAFE, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1791,49 +1791,49 @@
           "n": 5825,
           "within12": {
             "value": 11.3,
-            "num": 661,
+            "num": 660,
             "den": 5825,
             "window": "NON_FILER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
             "value": 22.6,
-            "num": 1318,
+            "num": 1317,
             "den": 5825,
             "window": "NON_FILER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "SWARMP_CARRYOVER": {
-          "n": 4005,
+          "n": 4006,
           "within12": {
-            "value": 16.2,
-            "num": 647,
-            "den": 4005,
+            "value": 16.1,
+            "num": 646,
+            "den": 4006,
             "window": "SWARMP_CARRYOVER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
-            "value": 28.6,
-            "num": 1147,
-            "den": 4005,
+            "value": 28.7,
+            "num": 1148,
+            "den": 4006,
             "window": "SWARMP_CARRYOVER, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
         },
         "UNSAFE_PRIOR": {
-          "n": 571,
+          "n": 570,
           "within12": {
             "value": 4.9,
             "num": 28,
-            "den": 571,
+            "den": 570,
             "window": "UNSAFE_PRIOR, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           },
           "within24": {
-            "value": 26.3,
-            "num": 150,
-            "den": 571,
+            "value": 26,
+            "num": 148,
+            "den": 570,
             "window": "UNSAFE_PRIOR, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
             "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
           }
@@ -1859,18 +1859,18 @@
       "ranking": {
         "byScore": {
           "3": {
-            "n": 4012,
+            "n": 4014,
             "within12": {
               "value": 13.7,
               "num": 548,
-              "den": 4012,
+              "den": 4014,
               "window": "flagged buildings with a facade score of 3, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 24.9,
-              "num": 997,
-              "den": 4012,
+              "num": 1001,
+              "den": 4014,
               "window": "flagged buildings with a facade score of 3, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1893,18 +1893,18 @@
             }
           },
           "6": {
-            "n": 2780,
+            "n": 2779,
             "within12": {
               "value": 13.1,
-              "num": 365,
-              "den": 2780,
+              "num": 364,
+              "den": 2779,
               "window": "flagged buildings with a facade score of 6, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 27.3,
-              "num": 759,
-              "den": 2780,
+              "value": 27.2,
+              "num": 756,
+              "den": 2779,
               "window": "flagged buildings with a facade score of 6, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1913,35 +1913,35 @@
         "topTier": {
           "score": 6,
           "top": {
-            "n": 2780,
+            "n": 2779,
             "within12": {
               "value": 13.1,
-              "num": 365,
-              "den": 2780,
+              "num": 364,
+              "den": 2779,
               "window": "every flagged building at the top facade score (6), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 27.3,
-              "num": 759,
-              "den": 2780,
+              "value": 27.2,
+              "num": 756,
+              "den": 2779,
               "window": "every flagged building at the top facade score (6), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
           },
           "rest": {
-            "n": 4841,
+            "n": 4843,
             "within12": {
               "value": 12.5,
               "num": 606,
-              "den": 4841,
+              "den": 4843,
               "window": "the rest of the flagged pool, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 22.7,
-              "num": 1097,
-              "den": 4841,
+              "num": 1101,
+              "den": 4843,
               "window": "the rest of the flagged pool, four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -1949,18 +1949,18 @@
           "byMonthsLeft": [
             {
               "monthsLeft": -18,
-              "n": 563,
+              "n": 562,
               "within12": {
                 "value": 10.5,
                 "num": 59,
-                "den": 563,
+                "den": 562,
                 "window": "top-tier buildings -18 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               },
               "within24": {
-                "value": 22,
-                "num": 124,
-                "den": 563,
+                "value": 21.9,
+                "num": 123,
+                "den": 562,
                 "window": "top-tier buildings -18 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               }
@@ -1976,8 +1976,8 @@
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               },
               "within24": {
-                "value": 25.3,
-                "num": 171,
+                "value": 25.1,
+                "num": 170,
                 "den": 677,
                 "window": "top-tier buildings -6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -1987,15 +1987,15 @@
               "monthsLeft": 6,
               "n": 1540,
               "within12": {
-                "value": 15.1,
-                "num": 232,
+                "value": 15,
+                "num": 231,
                 "den": 1540,
                 "window": "top-tier buildings 6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 365 days after 2023-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
               },
               "within24": {
                 "value": 30.1,
-                "num": 464,
+                "num": 463,
                 "den": 1540,
                 "window": "top-tier buildings 6 months from their sub-cycle deadline (negative: overdue), four register boroughs, buildings with a cycle-8 or dated cycle-9 filing on 2023-08-21; permit issued within 730 days after 2023-08-21",
                 "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -2004,7 +2004,7 @@
           ]
         },
         "shownWithRandomTies": {
-          "tiedAtTop": 2780,
+          "tiedAtTop": 2779,
           "draws": 500,
           "gapWithin24": {
             "n": 500,
@@ -2021,59 +2021,59 @@
   ],
   "sheds": {
     "cohort": {
-      "jobs": 5367,
+      "jobs": 5368,
       "signedOff": {
-        "value": 75.9,
-        "num": 4073,
-        "den": 5367,
+        "value": 77.3,
+        "num": 4148,
+        "den": 5368,
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs",
-        "definition": "signoff_date recorded by 2026-09-22"
+        "definition": "signoff_date recorded by 2026-12-29"
       },
       "daysToSignoff": {
-        "n": 4073,
-        "median": 460,
-        "p25": 264,
-        "p75": 751,
-        "p90": 1049,
+        "n": 4148,
+        "median": 468,
+        "p25": 267,
+        "p75": 772,
+        "p90": 1091,
         "unit": "days",
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs; signed off",
         "definition": "first_permit_date to signoff_date, signed-off sheds only"
       },
       "shedLifeDays": {
-        "n": 5367,
+        "n": 5368,
         "median": 632,
-        "stillStanding": 1294,
+        "stillStanding": 1220,
         "unit": "days",
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs",
-        "definition": "Kaplan-Meier median from first_permit_date to signoff_date; a shed with no sign-off by 2026-09-22 counts as still standing on that day, not dropped"
+        "definition": "Kaplan-Meier median from first_permit_date to signoff_date; a shed with no sign-off by 2026-12-29 counts as still standing on that day, not dropped"
       },
       "withFacadePermit": {
-        "value": 64.5,
-        "num": 3462,
-        "den": 5367,
+        "value": 64.8,
+        "num": 3476,
+        "den": 5368,
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs",
-        "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex) issued at the same building from 90 days before the shed's first permit to its sign-off, or to 2026-09-22 if never signed off. Not linked to this shed: any such permit at the building in that span counts."
+        "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex) issued at the same building from 90 days before the shed's first permit to its sign-off, or to 2026-12-29 if never signed off. Not linked to this shed: any such permit at the building in that span counts."
       },
       "shedToFacadePermitDays": {
-        "n": 3462,
-        "median": 83,
+        "n": 3476,
+        "median": 84,
         "p25": 22,
-        "p75": 272,
+        "p75": 273,
         "unit": "days",
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs; with such a permit",
         "definition": "shed's first permit to the facade-related permit (negative: the permit came first)"
       },
       "signedOffWithNoFacadePermit": {
-        "value": 27.3,
-        "num": 1463,
-        "den": 5367,
+        "value": 27.5,
+        "num": 1474,
+        "den": 5368,
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs",
         "definition": "signed off with no such permit"
       },
       "standingWithNoFacadePermit": {
-        "value": 8.2,
-        "num": 442,
-        "den": 5367,
+        "value": 7.8,
+        "num": 418,
+        "den": 5368,
         "window": "sidewalk-shed jobs (w9ak-ipjd shed='YES') first permitted 2021-08-01..2023-09-21 at FISP buildings, four register boroughs",
         "definition": "no sign-off and no such permit"
       }
@@ -2083,18 +2083,18 @@
         "at": "2023-09-21",
         "groups": {
           "SHED_NO_REPAIR": {
-            "n": 1103,
+            "n": 1104,
             "within12": {
               "value": 15.4,
               "num": 170,
-              "den": 1103,
+              "den": 1104,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for 365+ days, no facade-related GC permit in DOB NOW in the 730 days before (SHED_NO_REPAIR as the rule should read, not as the collector computes it today); permit issued within 365 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 31,
-              "num": 342,
-              "den": 1103,
+              "value": 30.9,
+              "num": 341,
+              "den": 1104,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for 365+ days, no facade-related GC permit in DOB NOW in the 730 days before (SHED_NO_REPAIR as the rule should read, not as the collector computes it today); permit issued within 730 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -2109,8 +2109,8 @@
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 9,
-              "num": 78,
+              "value": 8.9,
+              "num": 77,
               "den": 863,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for 365+ days, such a permit already in the 730 days before; permit issued within 730 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
@@ -2119,33 +2119,33 @@
           "NEW_NO_REPAIR": {
             "n": 989,
             "within12": {
-              "value": 38,
-              "num": 376,
+              "value": 38.1,
+              "num": 377,
               "den": 989,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for under 365 days, no facade-related GC permit in DOB NOW in the 730 days before; permit issued within 365 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 49.2,
-              "num": 487,
+              "value": 49.3,
+              "num": 488,
               "den": 989,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for under 365 days, no facade-related GC permit in DOB NOW in the 730 days before; permit issued within 730 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
           },
           "NEW_ANY": {
-            "n": 1893,
+            "n": 1895,
             "within12": {
-              "value": 22.2,
-              "num": 421,
-              "den": 1893,
+              "value": 22.3,
+              "num": 422,
+              "den": 1895,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for under 365 days, with or without such a permit before; permit issued within 365 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 30,
-              "num": 568,
-              "den": 1893,
+              "num": 569,
+              "den": 1895,
               "window": "FISP buildings, four register boroughs, shed permit live on 2023-09-21 for under 365 days, with or without such a permit before; permit issued within 730 days after 2023-09-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -2156,69 +2156,69 @@
         "at": "2024-03-21",
         "groups": {
           "SHED_NO_REPAIR": {
-            "n": 1155,
+            "n": 1156,
             "within12": {
-              "value": 19.6,
-              "num": 226,
-              "den": 1155,
+              "value": 19.5,
+              "num": 225,
+              "den": 1156,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for 365+ days, no facade-related GC permit in DOB NOW in the 730 days before (SHED_NO_REPAIR as the rule should read, not as the collector computes it today); permit issued within 365 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
               "value": 34.9,
               "num": 403,
-              "den": 1155,
+              "den": 1156,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for 365+ days, no facade-related GC permit in DOB NOW in the 730 days before (SHED_NO_REPAIR as the rule should read, not as the collector computes it today); permit issued within 730 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
           },
           "LONG_WITH_REPAIR": {
-            "n": 875,
+            "n": 877,
             "within12": {
-              "value": 4.3,
-              "num": 38,
-              "den": 875,
+              "value": 4.2,
+              "num": 37,
+              "den": 877,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for 365+ days, such a permit already in the 730 days before; permit issued within 365 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 8.7,
-              "num": 76,
-              "den": 875,
+              "value": 8.6,
+              "num": 75,
+              "den": 877,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for 365+ days, such a permit already in the 730 days before; permit issued within 730 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
           },
           "NEW_NO_REPAIR": {
-            "n": 953,
+            "n": 955,
             "within12": {
-              "value": 41.4,
-              "num": 395,
-              "den": 953,
+              "value": 41.7,
+              "num": 398,
+              "den": 955,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for under 365 days, no facade-related GC permit in DOB NOW in the 730 days before; permit issued within 365 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 53.9,
-              "num": 514,
-              "den": 953,
+              "value": 54.2,
+              "num": 518,
+              "den": 955,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for under 365 days, no facade-related GC permit in DOB NOW in the 730 days before; permit issued within 730 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
           },
           "NEW_ANY": {
-            "n": 1718,
+            "n": 1719,
             "within12": {
-              "value": 25.2,
-              "num": 433,
-              "den": 1718,
+              "value": 25.4,
+              "num": 436,
+              "den": 1719,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for under 365 days, with or without such a permit before; permit issued within 365 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             },
             "within24": {
-              "value": 34.5,
-              "num": 593,
-              "den": 1718,
+              "value": 34.7,
+              "num": 597,
+              "den": 1719,
               "window": "FISP buildings, four register boroughs, shed permit live on 2024-03-21 for under 365 days, with or without such a permit before; permit issued within 730 days after 2024-03-21",
               "definition": "facade-related GC permit in DOB NOW (definitions.facadePermit.regex)"
             }
@@ -2229,251 +2229,251 @@
   },
   "openNow": {
     "UNSAFE": {
-      "reports": 355,
+      "reports": 326,
       "open": {
-        "value": 72.7,
-        "num": 258,
-        "den": 355,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22",
-        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+        "value": 78.8,
+        "num": 257,
+        "den": 326,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29",
+        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
       },
       "openByBorough": {
         "Manhattan": {
-          "value": 72.7,
-          "num": 152,
-          "den": 209,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Manhattan",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 75.6,
+          "num": 130,
+          "den": 172,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Manhattan",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         },
         "Brooklyn": {
-          "value": 65.8,
-          "num": 52,
-          "den": 79,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Brooklyn",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 72.7,
+          "num": 64,
+          "den": 88,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Brooklyn",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         },
         "Queens": {
-          "value": 79.2,
-          "num": 19,
-          "den": 24,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Queens",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 94.7,
+          "num": 36,
+          "den": 38,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Queens",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         },
         "Bronx": {
-          "value": 81.4,
-          "num": 35,
-          "den": 43,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Bronx",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 96.4,
+          "num": 27,
+          "den": 28,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Bronx",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         }
       },
       "facadeJobFiled": {
-        "value": 48.8,
-        "num": 126,
-        "den": 258,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22; open",
-        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22, passing the same facade test on its work_on_floor or job_description: the work is already filed and the permit not yet issued"
+        "value": 45.9,
+        "num": 118,
+        "den": 257,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29; open",
+        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29, passing the same facade test on its work_on_floor or job_description: the work is already filed and the permit not yet issued"
       },
       "shedJobFiled": {
-        "value": 50.8,
-        "num": 131,
-        "den": 258,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22; open",
-        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22, with a sidewalk shed (shed='YES')"
+        "value": 54.5,
+        "num": 140,
+        "den": 257,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29; open",
+        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29, with a sidewalk shed (shed='YES')"
       },
       "reportUnder180Days": {
-        "value": 42.2,
-        "num": 109,
-        "den": 258,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22; open",
-        "definition": "report filed less than 180 days before 2026-09-22; for comparison, the median time from an UNSAFE report to the filing of the job behind its first facade-related permit is 129 days (facades.jobTiming.reportToJobFiledSigned)"
+        "value": 55.6,
+        "num": 143,
+        "den": 257,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29; open",
+        "definition": "report filed less than 180 days before 2026-12-29; for comparison, the median time from an UNSAFE report to the filing of the job behind its first facade-related permit is 129 days (facades.jobTiming.reportToJobFiledSigned)"
       },
       "nothingFiled": {
-        "value": 37.2,
-        "num": 132,
-        "den": 355,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22",
-        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+        "value": 42.6,
+        "num": 139,
+        "den": 326,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29",
+        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
       },
       "nothingFiledByBorough": {
         "Manhattan": {
-          "value": 35.9,
-          "num": 75,
-          "den": 209,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Manhattan",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 34.3,
+          "num": 59,
+          "den": 172,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Manhattan",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         },
         "Brooklyn": {
-          "value": 34.2,
-          "num": 27,
-          "den": 79,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Brooklyn",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 48.9,
+          "num": 43,
+          "den": 88,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Brooklyn",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         },
         "Queens": {
-          "value": 20.8,
-          "num": 5,
-          "den": 24,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Queens",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 57.9,
+          "num": 22,
+          "den": 38,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Queens",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         },
         "Bronx": {
-          "value": 58.1,
-          "num": 25,
-          "den": 43,
-          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22, Bronx",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 53.6,
+          "num": 15,
+          "den": 28,
+          "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29, Bronx",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         }
       },
       "nothingFiledReportUnder180Days": {
-        "value": 41.7,
-        "num": 55,
-        "den": 132,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22; nothing facade-related filed",
-        "definition": "report filed less than 180 days before 2026-09-22"
+        "value": 64.7,
+        "num": 90,
+        "den": 139,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29; nothing facade-related filed",
+        "definition": "report filed less than 180 days before 2026-12-29"
       },
       "nothingFiledReportUnderJobFiling": {
-        "value": 36.4,
-        "num": 48,
-        "den": 132,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22; nothing facade-related filed",
-        "definition": "report filed less than 129 days before 2026-09-22, the median time from an UNSAFE report to the filing of the job behind its first facade-related permit (facades.jobTiming.reportToJobFiledSigned)"
+        "value": 58.3,
+        "num": 81,
+        "den": 139,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29; nothing facade-related filed",
+        "definition": "report filed less than 129 days before 2026-12-29, the median time from an UNSAFE report to the filing of the job behind its first facade-related permit (facades.jobTiming.reportToJobFiledSigned)"
       },
       "inRegister": {
         "value": 0,
         "num": 0,
-        "den": 258,
-        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-09-22..2026-09-22; open",
-        "definition": "on the facade register committed at 2026-09-23T23:35:32.375Z. The register ranks its candidates and keeps the top ones, and a building whose cycle-9 report was SWARMP can qualify with a fresh cycle-10 UNSAFE report (SWARMP_CARRYOVER), so a zero here is how it ranks today, not a guarantee: see openNow.register"
+        "den": 257,
+        "window": "four register boroughs, first cycle-10 report filed UNSAFE 2025-12-29..2026-12-29; open",
+        "definition": "on the facade register committed at 2026-12-30T07:34:42.587Z. The register ranks its candidates and keeps the top ones, and a building whose cycle-9 report was SWARMP can qualify with a fresh cycle-10 UNSAFE report (SWARMP_CARRYOVER), so a zero here is how it ranks today, not a guarantee: see openNow.register"
       }
     },
     "SWARMP": {
-      "reports": 463,
+      "reports": 521,
       "open": {
-        "value": 91.8,
-        "num": 425,
-        "den": 463,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22",
-        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+        "value": 94.6,
+        "num": 493,
+        "den": 521,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29",
+        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
       },
       "openByBorough": {
         "Manhattan": {
-          "value": 88.8,
-          "num": 261,
-          "den": 294,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Manhattan",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 92.9,
+          "num": 316,
+          "den": 340,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Manhattan",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         },
         "Brooklyn": {
-          "value": 96.4,
-          "num": 54,
-          "den": 56,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Brooklyn",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 96.9,
+          "num": 63,
+          "den": 65,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Brooklyn",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         },
         "Queens": {
-          "value": 98.2,
-          "num": 56,
-          "den": 57,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Queens",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 98.3,
+          "num": 57,
+          "den": 58,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Queens",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         },
         "Bronx": {
-          "value": 96.4,
-          "num": 54,
-          "den": 56,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Bronx",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22"
+          "value": 98.3,
+          "num": 57,
+          "den": 58,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Bronx",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29"
         }
       },
       "facadeJobFiled": {
-        "value": 24.5,
-        "num": 104,
-        "den": 425,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22; open",
-        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22, passing the same facade test on its work_on_floor or job_description: the work is already filed and the permit not yet issued"
+        "value": 21.5,
+        "num": 106,
+        "den": 493,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29; open",
+        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29, passing the same facade test on its work_on_floor or job_description: the work is already filed and the permit not yet issued"
       },
       "shedJobFiled": {
-        "value": 5.9,
-        "num": 25,
-        "den": 425,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22; open",
-        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22, with a sidewalk shed (shed='YES')"
+        "value": 5.3,
+        "num": 26,
+        "den": 493,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29; open",
+        "definition": "a job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29, with a sidewalk shed (shed='YES')"
       },
       "reportUnder180Days": {
-        "value": 50.8,
-        "num": 216,
-        "den": 425,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22; open",
-        "definition": "report filed less than 180 days before 2026-09-22"
+        "value": 71.6,
+        "num": 353,
+        "den": 493,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29; open",
+        "definition": "report filed less than 180 days before 2026-12-29"
       },
       "nothingFiled": {
-        "value": 69.3,
-        "num": 321,
-        "den": 463,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22",
-        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+        "value": 74.3,
+        "num": 387,
+        "den": 521,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29",
+        "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
       },
       "nothingFiledByBorough": {
         "Manhattan": {
-          "value": 63.6,
-          "num": 187,
-          "den": 294,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Manhattan",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 73.8,
+          "num": 251,
+          "den": 340,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Manhattan",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         },
         "Brooklyn": {
-          "value": 80.4,
-          "num": 45,
-          "den": 56,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Brooklyn",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 67.7,
+          "num": 44,
+          "den": 65,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Brooklyn",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         },
         "Queens": {
-          "value": 84.2,
-          "num": 48,
-          "den": 57,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Queens",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 84.5,
+          "num": 49,
+          "den": 58,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Queens",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         },
         "Bronx": {
-          "value": 73.2,
-          "num": 41,
-          "den": 56,
-          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22, Bronx",
-          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-09-22, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-09-22"
+          "value": 74.1,
+          "num": 43,
+          "den": 58,
+          "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29, Bronx",
+          "definition": "no facade-related GC permit in DOB NOW (definitions.facadePermit.regex) of any filing, -S# included, issued from 180 days before the report to 2026-12-29, and no facade-related job application in DOB NOW (w9ak-ipjd, any work type, not withdrawn) filed from 180 days before the report to 2026-12-29"
         }
       },
       "nothingFiledReportUnder180Days": {
-        "value": 56.4,
-        "num": 181,
-        "den": 321,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22; nothing facade-related filed",
-        "definition": "report filed less than 180 days before 2026-09-22"
+        "value": 74.9,
+        "num": 290,
+        "den": 387,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29; nothing facade-related filed",
+        "definition": "report filed less than 180 days before 2026-12-29"
       },
       "inRegister": {
         "value": 0,
         "num": 0,
-        "den": 425,
-        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-09-22..2026-09-22; open",
-        "definition": "on the facade register committed at 2026-09-23T23:35:32.375Z. The register ranks its candidates and keeps the top ones, and a building whose cycle-9 report was SWARMP can qualify with a fresh cycle-10 SWARMP report (SWARMP_CARRYOVER), so a zero here is how it ranks today, not a guarantee: see openNow.register"
+        "den": 493,
+        "window": "four register boroughs, first cycle-10 report filed SWARMP 2025-12-29..2026-12-29; open",
+        "definition": "on the facade register committed at 2026-12-30T07:34:42.587Z. The register ranks its candidates and keeps the top ones, and a building whose cycle-9 report was SWARMP can qualify with a fresh cycle-10 SWARMP report (SWARMP_CARRYOVER), so a zero here is how it ranks today, not a guarantee: see openNow.register"
       }
     },
     "register": {
-      "committedAt": "2026-09-23T23:35:32.375Z",
+      "committedAt": "2026-12-30T07:34:42.587Z",
       "cards": 800,
       "noCycle10Filing": {
         "value": 100,
         "num": 800,
         "den": 800,
-        "window": "the facade register committed at 2026-09-23T23:35:32.375Z",
+        "window": "the facade register committed at 2026-12-30T07:34:42.587Z",
         "definition": "cards whose building has no cycle-10 filing (lastCycle 9)"
       },
       "unsafePrior": {
-        "value": 12.3,
-        "num": 98,
+        "value": 11.6,
+        "num": 93,
         "den": 800,
-        "window": "the facade register committed at 2026-09-23T23:35:32.375Z",
+        "window": "the facade register committed at 2026-12-30T07:34:42.587Z",
         "definition": "cards carrying the UNSAFE_PRIOR signal (scripts/collect.mjs): the building's cycle-9 report is UNSAFE and it has filed nothing in cycle 10, so the report is a cycle old; replay.*.groups.UNSAFE_PRIOR tests the rule"
       }
     }
@@ -2482,13 +2482,13 @@
     {
       "claim": "The register's facade score puts the buyers on top.",
       "holds": false,
-      "evidence": "Replayed without the points it cannot see on a past date, the score ties at its maximum for 2,277 / 2,709 / 2,780 buildings. Facade-related permit within 24 months, the whole top tier against the rest of the flagged pool: 2021-08-21 26.1% vs 22.1% (+4 pts); 2022-08-21 25.3% vs 23% (+2.3 pts); 2023-08-21 27.3% vs 22.7% (+4.6 pts). The register breaks that tie by months left, most overdue first, and inside the top tier the overdue buildings convert worse: 2022-08-21 -6 months: 21.4%, 6 months: 27.2%; 2023-08-21 -18 months: 22%, -6 months: 25.3%, 6 months: 30.1%. So the 800 it would show, remaining ties drawn at random 500 times, against the rest of the pool: median +1.8 / -2.3 / -1.2 pts (5th–95th percentile -0.1 to +3.8 / -3.6 to -0.9 / -2.4 to -0.3). Conversion does not rise steadily with the score: 2021-08-21 score 2: 21%, 3: 23.1%, 4: 25.8%, 5: 15.5%, 6: 26.1% (lowest: 5); 2022-08-21 score 2: 20.5%, 3: 24.5%, 4: 25.6%, 5: 17%, 6: 25.3% (lowest: 5); 2023-08-21 score 3: 24.9%, 5: 12.1%, 6: 27.3% (lowest: 5). Fair statement: the top score tier converts 2.3–4.6 points above the rest of the flagged pool, conversion does not rise steadily with the score, and the 800 the register would show, most overdue first, did no better than the rest of the flagged pool at one date (2021-08-21) and worse than the rest at two dates (2022-08-21, 2023-08-21).",
+      "evidence": "Replayed without the points it cannot see on a past date, the score ties at its maximum for 2,277 / 2,707 / 2,779 buildings. Facade-related permit within 24 months, the whole top tier against the rest of the flagged pool: 2021-08-21 26.1% vs 22.1% (+4 pts); 2022-08-21 25.2% vs 23% (+2.2 pts); 2023-08-21 27.2% vs 22.7% (+4.5 pts). The register breaks that tie by months left, most overdue first, and inside the top tier the overdue buildings convert worse: 2022-08-21 -6 months: 21.2%, 6 months: 27.2%; 2023-08-21 -18 months: 21.9%, -6 months: 25.1%, 6 months: 30.1%. So the 800 it would show, remaining ties drawn at random 500 times, against the rest of the pool: median +1.9 / -2.3 / -1.2 pts (5th–95th percentile +0 to +3.8 / -3.7 to -0.9 / -2.4 to -0.3). Conversion does not rise steadily with the score: 2021-08-21 score 2: 21%, 3: 23.1%, 4: 25.8%, 5: 15.6%, 6: 26.1% (lowest: 5); 2022-08-21 score 2: 20.5%, 3: 24.5%, 4: 25.6%, 5: 17%, 6: 25.2% (lowest: 5); 2023-08-21 score 3: 24.9%, 5: 12.1%, 6: 27.2% (lowest: 5). Fair statement: the top score tier converts 2.2–4.5 points above the rest of the flagged pool, conversion does not rise steadily with the score, and the 800 the register would show, most overdue first, did no better than the rest of the flagged pool at one date (2021-08-21) and worse than the rest at two dates (2022-08-21, 2023-08-21).",
       "rule": "counted as holding only if the top score tier, and the median random draw of the 800 shown, both beat the rest of the flagged pool by at least 3 percentage points at every replay date"
     },
     {
       "claim": "UNSAFE_PRIOR buildings (UNSAFE last cycle, nothing filed this cycle) buy more than the unflagged baseline.",
       "holds": false,
-      "evidence": "Against the NOT_FLAGGED baseline: 2021-08-21 14.4% vs 13.9% (+0.5 pts); 2022-08-21 12.6% vs 17.5% (-4.9 pts); 2023-08-21 26.3% vs 16.9% (+9.4 pts).",
+      "evidence": "Against the NOT_FLAGGED baseline: 2021-08-21 14.5% vs 13.9% (+0.6 pts); 2022-08-21 12.6% vs 17.5% (-4.9 pts); 2023-08-21 26% vs 16.9% (+9.1 pts).",
       "rule": "holds only if above the baseline at every replay date"
     },
     {
@@ -2500,18 +2500,18 @@
     {
       "claim": "A long-standing shed with no facade permit (SHED_NO_REPAIR) is the best facade lead.",
       "holds": false,
-      "evidence": "2023-09-21: 31% within 24 months vs 49.2% for a shed under a year old with no such permit before it (30% for every shed under a year old); 2024-03-21: 34.9% within 24 months vs 53.9% for a shed under a year old with no such permit before it (34.5% for every shed under a year old). Like for like, the long-standing shed converts worse at every replay date: it reads more like a stuck owner than a ready buyer.",
+      "evidence": "2023-09-21: 30.9% within 24 months vs 49.3% for a shed under a year old with no such permit before it (30% for every shed under a year old); 2024-03-21: 34.9% within 24 months vs 54.2% for a shed under a year old with no such permit before it (34.7% for every shed under a year old). Like for like, the long-standing shed converts worse at every replay date: it reads more like a stuck owner than a ready buyer.",
       "rule": "holds only if it converts at least as well as a new shed with no prior facade permit at every replay date"
     },
     {
       "claim": "The UNSAFE buildings' lift over SAFE ones shows that the record predicts a purchase.",
       "holds": false,
-      "evidence": "The lift (10.2x at 24 months, 16.1x at 12, regex definition) restates the law: an UNSAFE report obliges a repair and a SAFE one does not. What the record adds is timing and size, not foresight."
+      "evidence": "The lift (10.2x at 24 months, 16.2x at 12, regex definition) restates the law: an UNSAFE report obliges a repair and a SAFE one does not. What the record adds is timing and size, not foresight."
     },
     {
       "claim": "A fresh UNSAFE building with no facade permit is an untouched lead.",
       "holds": false,
-      "evidence": "Of 258 such buildings, 126 (48.8%) already have a facade-related job application filed in DOB NOW and 131 a shed job; 109 reports are under 180 days old. A permit trails the job filing by months (a median 83 days in the UNSAFE cohort), so \"no permit\" is an upper bound on the open leads."
+      "evidence": "Of 257 such buildings, 118 (45.9%) already have a facade-related job application filed in DOB NOW and 140 a shed job; 143 reports are under 180 days old. A permit trails the job filing by months (a median 83 days in the UNSAFE cohort), so \"no permit\" is an upper bound on the open leads."
     },
     {
       "claim": "A facade permit is a signed contract, and its declared cost is the contract value.",
@@ -2519,14 +2519,14 @@
       "evidence": "A permit is the lagging public trace of a hired contractor: in the UNSAFE cohort the job was filed a median 83 days before its permit issued. The cost is the applicant's own estimate for the whole job on the permit application."
     },
     {
-      "claim": "Venue openings (SLA licences, DOHMH) or City Record award timing are backtested here.",
+      "claim": "Venue openings (SLA licenses, DOHMH) or City Record award timing are backtested here.",
       "holds": false,
-      "evidence": "This script measures facades and sheds only. A pending liquor application has no key to the licence it becomes, so its lag can only be logged going forward; make no timing claim for venues or awards from this file."
+      "evidence": "This script measures facades and sheds only. A pending liquor application has no key to the license it becomes, so its lag can only be logged going forward; make no timing claim for venues or awards from this file."
     }
   ],
   "caveats": [
-    "The outcome is a facade-related GC permit in DOB NOW, not necessarily a repair: any General Construction Initial Permit whose work location says Facade or whose description names a facade word. It includes mixed-scope and non-repair jobs that mention a facade, and misses repairs filed under suspended-scaffold or shed jobs, work filed in BIS, and minor work pulled with no GC permit. Every UNSAFE building must repair, yet only 50.4% show such a permit within 24 months: the measure undercounts, some repairs slip past two years, and some buildings have not repaired yet. The record cannot tell these apart.",
-    "A permit is a lagging proxy for a purchase: it shows a licensed contractor was hired, not when or for how much. In the UNSAFE cohort the job was filed a median 129 days after the report and 18.9% before it, so the report-to-permit lag (231 days) overstates the selling window. The declared cost is the applicant's estimate for the whole job.",
+    "The outcome is a facade-related GC permit in DOB NOW, not necessarily a repair: any General Construction Initial Permit whose work location says Facade or whose description names a facade word. It includes mixed-scope and non-repair jobs that mention a facade, and misses repairs filed under suspended-scaffold or shed jobs, work filed in BIS, and minor work pulled with no GC permit. Every UNSAFE building must repair, yet only 50.5% show such a permit within 24 months: the measure undercounts, some repairs slip past two years, and some buildings have not repaired yet. The record cannot tell these apart.",
+    "A permit is a lagging proxy for a purchase: it shows a licensed contractor was hired, not when or for how much. In the UNSAFE cohort the job was filed a median 129 days after the report and 18.8% before it, so the report-to-permit lag (231 days) overstates the selling window. The declared cost is the applicant's estimate for the whole job.",
     "The UNSAFE-over-SAFE lift is what the law requires, not a prediction: SAFE buildings are a comparison group, not a control.",
     "DOB NOW General Construction permits begin 2020-12-27; work permitted in the older BIS system before that is invisible, which is why every look-back starts in 2021-08 or later.",
     "Outcomes join on BIN. An earlier hand check, on a slightly different UNSAFE cohort than the one counted here (81 of its 2,543 buildings), found that joining on BBL as well would add about 3 percentage points. This script does not re-derive it and leaves the BBL join out, so the conversion shares are slightly low rather than high.",
@@ -2536,11 +2536,11 @@
     "Market concentration is given by job count and by declared cost: by cost the largest firms hold a larger share than by count, and both views belong in any claim about how split the market is.",
     "The engineering firm count depends on how names are folded (401–443 across the folds in engineers.marketByFold); the top-10 share barely moves.",
     "The replays use each filing's own filing_status as of its date, not current_status. The register's enrichment points (ECB, HPD, deeds, sheds, fines) cannot be replayed as they stood on a past date, so the ranking test uses the facade score alone, and without them the score ties at its maximum for thousands of buildings: the 800 the register would show are judged with the tie drawn at random, never by the dataset's row order. Cycle-9 auto-generated \"No Report Filed\" rows carry no date, so the replay cannot tell when one appeared and ignores them; the collector, reading them today, stops calling a building a NON_FILER once one does. Cycle 8 was closed by every replay date, so its auto-generated rows are read as they stand (CHRONIC_NON_FILER).",
-    "The unflagged baseline includes buildings that filed this cycle and came back UNSAFE (NOT_FLAGGED_FILED_UNSAFE, 28.9–32.9% within 24 months): the strongest buyers, and no register rule flags them.",
+    "The unflagged baseline includes buildings that filed this cycle and came back UNSAFE (NOT_FLAGGED_FILED_UNSAFE, 28.8–32.9% within 24 months): the strongest buyers, and no register rule flags them.",
     "Shed removal is the job's sign-off (Letter of Completion); a job never signed off is treated as standing, and its life is counted to the data date (Kaplan-Meier), not dropped. The shed replay reads shed permits live on the date, aged from the first permit of the live job; a permit's expired_date is the end of its term, not the day the shed came down, and a shed permit with no job number is left out because it cannot be joined to a sign-off.",
     "A facade-related permit \"with\" a shed is any such permit at the same building from 90 days before the shed went up to its sign-off; it is not linked to that shed.",
     "The shed replay is SHED_NO_REPAIR as it should read, not as the collector computes it today: the collector also counts scaffolds, dates a shed from the earliest job the building ever had (so a shed re-erected after a gap looks years old), and treats a wider set of permits (masonry, brick, waterproofing) or a filed job as \"repair\".",
-    "Open windows (openNow) are a snapshot on 2026-09-22. \"Open\" means no facade-related permit yet; the facade-related job applications already filed at those buildings, and the reports too young to show a permit, are counted beside it (facadeJobFiled, reportUnder180Days, nothingFiled).",
+    "Open windows (openNow) are a snapshot on 2026-12-29. \"Open\" means no facade-related permit yet; the facade-related job applications already filed at those buildings, and the reports too young to show a permit, are counted beside it (facadeJobFiled, reportUnder180Days, nothingFiled).",
     "The shed reads stop at the day after the last shed replay date, in the query itself: the row counts in sources are those of the cut, not of the whole datasets.",
     "Open data is revised: rerun `npm run backtest` before quoting a figure, and quote it with the dataset loads in `sources`."
   ]
