@@ -1,80 +1,44 @@
 {
- "updatedAt": 1798777055189,
+ "updatedAt": 1798780166537,
  "last": {
   "lane": "hourly",
-  "startedAt": 1798776102054,
-  "finishedAt": 1798777055189,
-  "ms": 953135,
+  "startedAt": 1798779626162,
+  "finishedAt": 1798780166537,
+  "ms": 540375,
   "outcome": "upstream",
-  "error": "500: {\"message\":\"Internal error: please include code 5ae64fa5-3848-4e8e-8a25-3194aef045d5 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5ae64fa5-3848-4e8e-8a25-3194aef045d5\"}}",
+  "error": "500: {\"message\":\"Internal error: please include code a2594881-4541-40a8-93db-211ce0d0effb if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"a2594881-4541-40a8-93db-211ce0d0effb\"}}",
   "counts": null,
   "feedAt": "2027-01-01T03:04:20.678Z",
   "sources": {
    "facades": {
     "ok": true,
     "calls": 1,
-    "retries": 0,
+    "retries": 5,
     "failures": 0,
     "rows": 34654,
-    "ms": 6318,
-    "lastOkAt": 1798776108374
+    "ms": 48795,
+    "lastOkAt": 1798779674959
    },
    "hpd": {
     "ok": true,
     "calls": 44,
-    "retries": 0,
+    "retries": 23,
     "failures": 0,
     "rows": 1739,
-    "ms": 10282,
-    "lastOkAt": 1798776118727
+    "ms": 268525,
+    "lastOkAt": 1798779943553
    },
    "hpdContacts": {
-    "ok": true,
-    "calls": 35,
-    "retries": 0,
-    "failures": 0,
-    "rows": 5044,
-    "ms": 9420,
-    "lastOkAt": 1798776128155
-   },
-   "ecb": {
-    "ok": true,
-    "calls": 44,
-    "retries": 0,
-    "failures": 0,
-    "rows": 6317,
-    "ms": 55739,
-    "lastOkAt": 1798776183917
-   },
-   "acris": {
-    "ok": true,
-    "calls": 69,
-    "retries": 17,
-    "failures": 0,
-    "rows": 2770403,
-    "ms": 556528,
-    "lastOkAt": 1798776740989
-   },
-   "elevators": {
-    "ok": true,
-    "calls": 44,
-    "retries": 12,
-    "failures": 0,
-    "rows": 5967,
-    "ms": 159423,
-    "lastOkAt": 1798776900434
-   },
-   "permits": {
     "ok": false,
-    "calls": 14,
-    "retries": 10,
+    "calls": 8,
+    "retries": 19,
     "failures": 1,
-    "rows": 1067,
-    "ms": 154732,
-    "lastOkAt": 1798776950413,
+    "rows": 1033,
+    "ms": 222968,
+    "lastOkAt": 1798780078877,
     "status": 500,
-    "error": "500: {\"message\":\"Internal error: please include code 5ae64fa5-3848-4e8e-8a25-3194aef045d5 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5ae64fa5-3848-4e8e-8a25-3194aef045d5\"}}",
-    "failedAt": 1798777055172
+    "error": "500: {\"message\":\"Internal error: please include code a2594881-4541-40a8-93db-211ce0d0effb if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"a2594881-4541-40a8-93db-211ce0d0effb\"}}",
+    "failedAt": 1798780166522
    },
    "contacts": {
     "ok": true,
@@ -82,7 +46,7 @@
     "retries": 0,
     "failures": 0,
     "rows": 0,
-    "ms": 2,
+    "ms": 1,
     "detail": {
      "contacts": 480,
      "confirmed": 374,
@@ -98,40 +62,11 @@
      "fullPassAt": 1798762700864,
      "summary": "374 confirmed · 0 changed · 18 withdrawn · 61 unreachable · 40 unconfirmed · 5 held off the cards"
     },
-    "lastOkAt": 1798777056843
+    "lastOkAt": 1798780168227
    }
   }
  },
  "runs": [
-  {
-   "at": 1798454534500,
-   "ms": 325386,
-   "outcome": "ok",
-   "failed": [
-    "enrichment"
-   ],
-   "feedAt": "2026-12-28T10:42:14.500Z",
-   "counts": {
-    "facades": 800,
-    "gas": 436,
-    "carbon": 800,
-    "elevators": 538,
-    "contracts": 163,
-    "openings": 400,
-    "permits": 79,
-    "new": {
-     "windowHours": 168,
-     "buildings": 0,
-     "signals": 2,
-     "contracts": 34,
-     "openings": 64,
-     "gas": 0,
-     "carbon": 12,
-     "elevators": 0
-    }
-   },
-   "error": null
-  },
   {
    "at": 1798457942124,
    "ms": 283363,
@@ -2868,9 +2803,41 @@
    "feedAt": "2027-01-01T03:04:20.678Z",
    "counts": null,
    "error": "500: {\"message\":\"Internal error: please include code 5ae64fa5-3848-4e8e-8a25-3194aef045d5 if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"5ae64fa5-3848-4e8e-8a25-3194aef045d5\"}}"
+  },
+  {
+   "at": 1798779626162,
+   "ms": 540375,
+   "outcome": "upstream",
+   "failed": [
+    "hpdContacts"
+   ],
+   "feedAt": "2027-01-01T03:04:20.678Z",
+   "counts": null,
+   "error": "500: {\"message\":\"Internal error: please include code a2594881-4541-40a8-93db-211ce0d0effb if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"a2594881-4541-40a8-93db-211ce0d0effb\"}}"
   }
  ],
  "incidents": [
+  {
+   "at": 1798780166537,
+   "lastAt": 1798780166537,
+   "lane": "hourly",
+   "source": "run",
+   "status": null,
+   "error": "500: {\"message\":\"Internal error: please include code a2594881-4541-40a8-93db-211ce0d0effb if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"a2594881-4541-40a8-93db-211ce0d0effb\"}}",
+   "count": 1,
+   "resolvedAt": null
+  },
+  {
+   "at": 1798780166522,
+   "lastAt": 1798780166522,
+   "lane": "hourly",
+   "source": "hpdContacts",
+   "status": 500,
+   "error": "500: {\"message\":\"Internal error: please include code a2594881-4541-40a8-93db-211ce0d0effb if you report the error\",\"errorCode\":\"internal-error\",\"data\":{\"tag\":\"a2594881-4541-40a8-93db-211ce0d0effb\"}}",
+   "count": 1,
+   "resolvedAt": null,
+   "clockApart": true
+  },
   {
    "at": 1798777055172,
    "lastAt": 1798777055172,
@@ -3505,28 +3472,6 @@
    "error": "The operation was aborted due to timeout",
    "count": 1,
    "resolvedAt": 1796368492560,
-   "clockApart": true
-  },
-  {
-   "at": 1796278227599,
-   "lastAt": 1796278227599,
-   "lane": "hourly",
-   "source": "hpd",
-   "status": 503,
-   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 1,
-   "resolvedAt": 1796284723861,
-   "clockApart": true
-  },
-  {
-   "at": 1796272542739,
-   "lastAt": 1796272542739,
-   "lane": "hourly",
-   "source": "elevators",
-   "status": 503,
-   "error": "503: {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-   "count": 1,
-   "resolvedAt": 1796276412087,
    "clockApart": true
   }
  ],
