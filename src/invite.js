@@ -6,6 +6,8 @@
 // place that reads and writes it. Nothing here touches storage: `for` is a
 // greeting we render once and never keep, because a name pulled from a
 // prospect list has no business persisting on somebody's device.
+import { isOn, tradeOn } from '../lib/trade-filters.mjs';
+
 export const TRADE_ALIASES = {
   'facade-engineer': 'qewi',
   facade: 'qewi',
@@ -44,7 +46,10 @@ const clean = (s, max = 80) =>
 export function readInvite(search = location.search) {
   const q = new URLSearchParams(search);
   const rawTrade = clean(q.get('trade'), 24).toLowerCase();
-  const trade = TRADE_ALIASES[rawTrade] || null;
+  // A link naming a trade or a register that is switched off opens the front
+  // page; its ZIPs, greeting and ref still apply.
+  const named = TRADE_ALIASES[rawTrade] || null;
+  const trade = tradeOn(named) ? named : null;
   const zips = (clean(q.get('zips'), 120).match(/\d{5}/g) || []).slice(0, 12);
   const regParam = clean(q.get('reg'), 16).toLowerCase();
   const reg = REGS.has(regParam) ? regParam : REG_FOR_TRADE[rawTrade] || null;
@@ -52,7 +57,7 @@ export function readInvite(search = location.search) {
     trade,
     rawTrade: rawTrade || null,
     zips,
-    reg,
+    reg: isOn(reg) ? reg : null,
     // Shown once, above the strip; never stored.
     for: clean(q.get('for'), 60) || null,
     // Attribution rides the whole session and lands on the subscriber record.

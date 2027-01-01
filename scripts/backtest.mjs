@@ -770,10 +770,10 @@ async function main() {
   for (const def of ['regex', 'workOnFloor']) {
     const jobs = idx[def].jobs.filter((p) => p.t >= ymd(MARKET_FROM) && p.t <= asOf);
     const gc = jobs.filter((p) => p.gc);
-    const who = `GC licences (applicant_license) on permits meeting definitions.facadePermit.${def}; one job counted once, its -I1 and -S# filings merged under the base job number`;
+    const who = `GC licenses (applicant_license) on permits meeting definitions.facadePermit.${def}; one job counted once, its -I1 and -S# filings merged under the base job number`;
     market[def] = {
       jobs: jobs.length,
-      gcPermittee: share(gc.length, jobs.length, WM, "permittee_s_license_type 'GC': the licence on the permit is the contractor's, not the filing engineer's"),
+      gcPermittee: share(gc.length, jobs.length, WM, "permittee_s_license_type 'GC': the license on the permit is the contractor's, not the filing engineer's"),
       contractors: concentration(gc.map((p) => p.lic), WM, who),
       contractorsByDeclaredCost: valueConcentration(
         gc.map((p) => [p.lic, p.cost]),
@@ -1135,7 +1135,7 @@ async function main() {
       definition: 'estimated_job_costs on the permit application; a permit is the lagging trace of a hired contractor, not a contract',
     },
     {
-      claim: `${fmt(R.UNSAFE.contractors.distinct)} different permittee licences pulled those ${fmt(R.UNSAFE.contractors.jobs)} permits; the ten busiest hold ${R.UNSAFE.contractors.top10.value}%.`,
+      claim: `${fmt(R.UNSAFE.contractors.distinct)} different permittee licenses pulled those ${fmt(R.UNSAFE.contractors.jobs)} permits; the ten busiest hold ${R.UNSAFE.contractors.top10.value}%.`,
       value: `${R.UNSAFE.contractors.top10.value}%`,
       denominator: `${fmt(R.UNSAFE.contractors.jobs)} jobs`,
       window: `first cycle-9 UNSAFE report filed ${COHORT.from}..${COHORT.to}`,
@@ -1143,7 +1143,7 @@ async function main() {
     },
     {
       claim:
-        `Facade work is not a concentrated market: ${fmt(mk.distinct)} GC licences pulled facade-related permits since 2022; by job count the top 10 hold ${mk.top10.value}% and the busiest ${mk.top1.value}% ` +
+        `Facade work is not a concentrated market: ${fmt(mk.distinct)} GC licenses pulled facade-related permits since 2022; by job count the top 10 hold ${mk.top10.value}% and the busiest ${mk.top1.value}% ` +
         `(${fmt(mw.distinct)} GCs and ${mw.top10.value}% on the wider definition). By declared cost the top 10 hold ${mkd.top10.value}% (${mwd.top10.value}%) and the largest ${mkd.top1.value}% (${mwd.top1.value}%), ` +
         `${round1(mkd.top10.value / mk.top10.value)}x (${round1(mwd.top10.value / mw.top10.value)}x) their share by count, and the dollar HHI is ${mkd.hhi} (${mwd.hhi}).`,
       value: `${mk.top10.value}% of jobs, ${mkd.top10.value}% of dollars`,
@@ -1174,7 +1174,7 @@ async function main() {
     },
     {
       claim:
-        `Today ${fmt(U.open.num)} buildings have a cycle-10 report filed UNSAFE in the last 12 months and no ${PERMIT} issued since (nor in the six months before). ` +
+        `As of ${iso(asOf)}, ${fmt(U.open.num)} buildings have a cycle-10 report filed UNSAFE in the last 12 months and no ${PERMIT} issued since (nor in the six months before). ` +
         `They are not all untouched: ${fmt(U.facadeJobFiled.num)} already have a facade-related job application filed in DOB NOW, awaiting or beside its permit, ` +
         `and ${fmt(U.reportUnder180Days.num)} of the reports are under ${LOOKBACK} days old. ` +
         `${fmt(U.nothingFiled.num)} have nothing facade-related filed (${byCount(U.nothingFiledByBorough)}), ${fmt(U.nothingFiledReportUnder180Days.num)} of them reported under ${LOOKBACK} days ago ` +
@@ -1182,7 +1182,7 @@ async function main() {
         (!openNow.register
           ? ''
           : openNow.register.noCycle10Filing.num === openNow.register.cards && !U.inRegister.num
-            ? `None is on the register today, which is how it ranks rather than a guarantee: all ${fmt(openNow.register.cards)} of its cards are buildings with no cycle-10 filing, though a building whose cycle-9 report was SWARMP can still qualify with a fresh UNSAFE report.`
+            ? `None is on the register committed ${openNow.register.committedAt.slice(0, 10)}, which is how it ranks rather than a guarantee: all ${fmt(openNow.register.cards)} of its cards are buildings with no cycle-10 filing, though a building whose cycle-9 report was SWARMP can still qualify with a fresh UNSAFE report.`
             : `${fmt(U.inRegister.num)} are on the register.`),
       value: fmt(U.nothingFiled.num),
       denominator: `${fmt(U.reports)} UNSAFE first reports`,
@@ -1266,9 +1266,9 @@ async function main() {
         "The cost is the applicant's own estimate for the whole job on the permit application.",
     },
     {
-      claim: 'Venue openings (SLA licences, DOHMH) or City Record award timing are backtested here.',
+      claim: 'Venue openings (SLA licenses, DOHMH) or City Record award timing are backtested here.',
       holds: false,
-      evidence: 'This script measures facades and sheds only. A pending liquor application has no key to the licence it becomes, so its lag can only be logged going forward; make no timing claim for venues or awards from this file.',
+      evidence: 'This script measures facades and sheds only. A pending liquor application has no key to the license it becomes, so its lag can only be logged going forward; make no timing claim for venues or awards from this file.',
     },
   ];
 

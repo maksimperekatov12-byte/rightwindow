@@ -76,6 +76,12 @@ const feed = {
 
 // ---- 1. the matcher agrees with the shared table --------------------------
 
+// Checked with every register switched on, so one that comes back later comes
+// back tested. What ships today is section 4.
+const shipped = [...TF.ENABLED_REGISTERS];
+const switchOn = (regs) => TF.ENABLED_REGISTERS.splice(0, TF.ENABLED_REGISTERS.length, ...regs);
+switchOn(REGISTERS);
+
 // The rows a register lists before any trade filter, written the way the page
 // writes them (App.jsx liveContracts / liveOpenings), not through the helper
 // the matcher uses.
@@ -264,6 +270,37 @@ for (const i of matchFor(feed, 'explore', { onlyNew: false })) {
   assert.ok(i.title && !/undefined|\$0\b/.test(`${i.title} ${i.why}`), `broken copy: ${i.title} — ${i.why}`);
 }
 assert.match(matchFor(feed, 'fnb', { onlyNew: false }).find((i) => i.id === 'o2').why, /often before it opens/);
+
+// ---- 4. the switch as it ships ----------------------------------------------
+
+switchOn(shipped);
+assert.ok(shipped.length && shipped.every((r) => REGISTERS.includes(r)), `unknown register in ENABLED_REGISTERS: ${shipped}`);
+const shippedKinds = new Set(shipped.map((r) => REGISTER_KIND[r]));
+for (const p of Object.keys(TRADE_REGISTERS)) {
+  const got = matchFor(feed, p, { onlyNew: false });
+  assert.ok(got.every((i) => shippedKinds.has(i.kind)), `${p} is mailed a card from a register that is off`);
+  assert.equal(TF.tradeOn(p), Object.keys(TRADE_REGISTERS[p]).some((r) => shipped.includes(r)), `${p}: offered or not`);
+  if (!TF.tradeOn(p)) assert.equal(got.length, 0, `${p} has no register on and must get silence, not other cards`);
+}
+assert.deepEqual(kinds(matchFor(feed, 'explore', { onlyNew: false })), shippedKinds, 'exploring sees every register that is on');
+for (const reg of REGISTERS)
+  assert.equal(
+    pilotMatch(feed, { trade: null, reg, zips: [] }, { onlyNew: false }).length > 0,
+    shipped.includes(reg),
+    `a pilot saved on ${reg}`,
+  );
+for (const t of [undefined, null, 'nonsense', 'constructor', '__proto__']) assert.equal(TF.tradeOn(t), false, `tradeOn(${t})`);
+
+// A lift test falling due is the elevator register's news: with that register
+// off it is not a fresh signal and brings no facade card into the mail.
+const lifts = { facades: { feed: [bldg('1000008', '10001', { fresh: ['ELEV_DUE'] }), bldg('1000009', '10001', { fresh: ['SOLD', 'ELEV_DUE'] })] } };
+const news = (regs) => {
+  switchOn(regs);
+  return [TF.freshSignals(lifts), matchFor(lifts, 'explore', { register: 'facades' }).map((i) => i.id)];
+};
+assert.deepEqual(news(['facades', 'openings']), [1, ['1000009']], 'elevators off: a lift test is not news');
+assert.deepEqual(news(REGISTERS), [3, ['1000008', '1000009']], 'elevators on: a lift test is news');
+switchOn(shipped);
 
 for (const s of skipped) console.warn(`test-trade-filters: skipped — ${s}`);
 console.log('test-trade-filters: ok');

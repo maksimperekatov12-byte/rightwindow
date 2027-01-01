@@ -362,13 +362,13 @@ function Body() {
             <Mo k={m24} /> right after they filed their report, while it was fresh.{' '}
             {registerHasNoFiler ? (
               <>
-                Today's register (the snapshot committed <F src="openNow.register.committedAt" fmt={day} />) carries no
-                building that has filed its current report: all <F src="openNow.register.cards" /> of its cards are
-                buildings with no cycle-10 filing.
+                The register as of <F src="openNow.register.committedAt" fmt={day} /> carries no building that has filed
+                its current report: all <F src="openNow.register.cards" /> of its cards are buildings with no cycle-10
+                filing.
               </>
             ) : reg ? (
               <>
-                On today's register (the snapshot committed <F src="openNow.register.committedAt" fmt={day} />),{' '}
+                On the register as of <F src="openNow.register.committedAt" fmt={day} />,{' '}
                 <Share src="openNow.register.noCycle10Filing" /> of the cards are buildings with no cycle-10 filing.
               </>
             ) : null}
@@ -577,13 +577,13 @@ function Body() {
         <p>
           The work is spread across many firms. From{' '}
           <D from={`${mk}.contractors.window`}>{between(e.facades.market.workOnFloor.contractors.window, ' to ')}</D>,{' '}
-          <F src={`${mk}.contractors.distinct`} /> general-contractor licences pulled facade-related permits on the
+          <F src={`${mk}.contractors.distinct`} /> general-contractor licenses pulled facade-related permits on the
           narrower definition (<F src="facades.market.regex.contractors.distinct" /> on the wider one). Counted by jobs,
           the ten busiest hold <Share src={`${mk}.contractors.top10`} unit="jobs" /> and the busiest one{' '}
           <Share src={`${mk}.contractors.top1`} />.
         </p>
         <p>
-          Weighted by what applicants declared their jobs would cost, the split is less even: the ten largest licences
+          Weighted by what applicants declared their jobs would cost, the split is less even: the ten largest licenses
           hold <F src={`${mk}.contractorsByDeclaredCost.top10.value`} fmt={pct} /> of the declared dollars and the
           largest one <F src={`${mk}.contractorsByDeclaredCost.top1.value`} fmt={pct} />. Those dollars are a sum of
           applicants' whole-job estimates, some of it not facade work, and their total is not a market size, so it is
@@ -593,9 +593,9 @@ function Body() {
           views belong in any claim about how split the work is.
         </p>
         <p>
-          The UNSAFE buildings above went to <F src={`${R}.UNSAFE.contractors.distinct`} /> different licences for their{' '}
+          The UNSAFE buildings above went to <F src={`${R}.UNSAFE.contractors.distinct`} /> different licenses for their{' '}
           <F src={`${R}.UNSAFE.contractors.jobs`} /> first permits. <F src={`${R}.UNSAFE.contractors.withOneJob`} /> of
-          those licences pulled just one, and the ten busiest held <Share src={`${R}.UNSAFE.contractors.top10`} />.
+          those licenses pulled just one, and the ten busiest held <Share src={`${R}.UNSAFE.contractors.top10`} />.
         </p>
 
         <h3>Engineers who file the reports</h3>
@@ -839,17 +839,16 @@ function Body() {
         <p>
           {!reg || !O.inRegister ? null : O.inRegister.num === 0 && registerHasNoFiler ? (
             <>
-              None of these buildings is on today's register (the snapshot committed{' '}
-              <F src="openNow.register.committedAt" fmt={day} />
-              ). That is how the register ranks today, not a guarantee: all <F src="openNow.register.cards" /> of its
-              cards are buildings with no cycle-10 filing, but a building whose cycle-9 report was SWARMP can still
-              qualify with a fresh UNSAFE report.
+              None of these buildings is on the register as of <F src="openNow.register.committedAt" fmt={day} />. That
+              is how the register ranks, not a guarantee: all <F src="openNow.register.cards" /> of its cards are
+              buildings with no cycle-10 filing, but a building whose cycle-9 report was SWARMP can still qualify with a
+              fresh UNSAFE report.
             </>
           ) : (
             <>
-              <Share src="openNow.UNSAFE.inRegister" /> of the buildings with no permit are on today's register (the
-              snapshot committed <F src="openNow.register.committedAt" fmt={day} />
-              ); <Share src="openNow.register.noCycle10Filing" /> of its cards are buildings with no cycle-10 filing.
+              <Share src="openNow.UNSAFE.inRegister" /> of the buildings with no permit are on the register as of{' '}
+              <F src="openNow.register.committedAt" fmt={day} />;{' '}
+              <Share src="openNow.register.noCycle10Filing" /> of its cards are buildings with no cycle-10 filing.
             </>
           )}{' '}
           A fresh UNSAFE report with nothing filed behind it is a signal the register does not read today.
